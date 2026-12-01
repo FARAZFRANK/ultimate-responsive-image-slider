@@ -343,9 +343,29 @@ The plugin comes localized and translation-ready. Included translation files:
 
 ## 🖼️ Screenshots & Previews
 
-| Header Slider Example | Inline Slider Within Content |
+| 1. 16:9 Classic Fashion Showcase | 2. Full-Width E-Commerce Product Slider |
 | :---: | :---: |
-| ![Header Slider Example](screenshots/screenshot-1.jpg) | ![Inline Slider Within Content](screenshots/screenshot-2.jpg) |
+| ![16:9 Classic Fashion Showcase](screenshots/screenshot-1.jpg)<br>*Boxed slider with bottom-center caption card, circular chevron arrows, blue-bordered thumbnails & bullets.* | ![Full-Width E-Commerce Product Slider](screenshots/screenshot-2.jpg)<br>*Edge-to-edge full-width showcase with centered caption overlay, caret arrows & borderless thumbnails.* |
+
+| 3. Wide Architectural Skyline Slider | 4. Title-Only Overlay & Fullscreen Slider |
+| :---: | :---: |
+| ![Wide Architectural Skyline Slider](screenshots/screenshot-3.jpg)<br>*Panoramic cityscape with bottom-left dark caption card, sharp square arrows & active-bordered thumbnails.* | ![Title-Only Overlay & Fullscreen Slider](screenshots/screenshot-4.jpg)<br>*Compact title-only badge overlay, top-right fullscreen toggle, circular arrows & bottom thumbnails.* |
+
+| 5. Top-Left Caption & Fullscreen Slider | 6. Compact Portrait & Fullscreen Slider |
+| :---: | :---: |
+| ![Top-Left Caption & Fullscreen Slider](screenshots/screenshot-5.jpg)<br>*Top-left teal caption card, top-right fullscreen button & teal-bordered bottom thumbnails.* | ![Compact Portrait & Fullscreen Slider](screenshots/screenshot-6.jpg)<br>*Portrait showcase with bottom-center dark caption card, circular arrows & bold black-bordered thumbnails.* |
+
+| 7. All Image Sliders Admin Dashboard | 8. Slide Content Source & Drag-and-Drop Manager |
+| :---: | :---: |
+| ![All Image Sliders Admin Dashboard](screenshots/screenshot-7.jpg)<br>*Admin list table with live previews, one-click shortcode copy, layout badges & slide counts.* | ![Slide Content Source & Drag-and-Drop Manager](screenshots/screenshot-8.jpg)<br>*Bulk image uploader, ascending/descending sort controls, slide cards & Live Preview trigger.* |
+
+| 9. General & Layout Configuration Panel | 10. Live Slider Preview Modal |
+| :---: | :---: |
+| ![General & Layout Configuration Panel](screenshots/screenshot-9.jpg)<br>*Visual Layout 3 Thumbnails selector, Skin Preset cards & Auto Play Slide Show controls.* | ![Live Slider Preview Modal](screenshots/screenshot-10.jpg)<br>*Real-time interactive preview modal inside the editor with top-right caption card & thumbnail strip.* |
+
+| 11. Built-in Plugin Documentation Center | 12. Automotive Showcase with Minimal Title Badge |
+| :---: | :---: |
+| ![Built-in Plugin Documentation Center](screenshots/screenshot-11.jpg)<br>*Searchable in-plugin Documentation (v4.0.1) with Quick Start Guide & builder embed instructions.* | ![Automotive Showcase with Minimal Title Badge](screenshots/screenshot-12.jpg)<br>*Clean automotive gallery with minimal bottom-center title badge, bottom thumbnails & bullets.* |
 
 ---
 

@@ -132,7 +132,7 @@ function uris_shortcode( $Id ) {
 	$RISP_L3_Title_Transition       = $RISP_L1_Title_Transition;
 	$RISP_L3_Slider_Transition_Effect = $RISP_L1_Slider_Transition_Effect;
 	$RISP_L3_Transition             = $RISP_L1_Slider_Transition_Effect;
-	$RISP_L3_Navigation_Position    = ! empty( $settings['navigation_position'] ) ? $settings['navigation_position'] : 'bottom';
+	$RISP_L3_Navigation_Position    = 'bottom'; // Pro feature: Free version uses bottom by default
 	$RISP_L3_Thumbnail_Style        = ! empty( $settings['thumbnail_style'] ) ? $settings['thumbnail_style'] : 'border';
 	$RISP_L3_Thumbnail_Width        = ! empty( $settings['thumbnail_width'] ) ? $settings['thumbnail_width'] : 120;
 	$RISP_L3_Thumbnail_Height       = ! empty( $settings['thumbnail_height'] ) ? $settings['thumbnail_height'] : 100;

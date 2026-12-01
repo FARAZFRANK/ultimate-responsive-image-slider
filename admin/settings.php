@@ -1418,15 +1418,15 @@ if ( ! function_exists( 'urisp_toggle_html' ) ) {
         
         <div class="urisp-setting-row" data-layouts="3">
             <div class="urisp-setting-label">
-                <h5><i class="dashicons dashicons-align-center"></i> <?php esc_html_e('Thumbnail Position', 'ultimate-responsive-image-slider'); ?></h5>
-                <p><?php esc_html_e('Placement of the thumbnail carousel in Layout 3.', 'ultimate-responsive-image-slider'); ?></p>
+                <h5><i class="dashicons dashicons-align-center"></i> <?php esc_html_e('Thumbnail Position', 'ultimate-responsive-image-slider'); ?> <span style="background: #f59e0b; color: #fff; font-size: 9px; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-left: 4px;">PRO</span></h5>
+                <p><?php esc_html_e('Placement of the thumbnail carousel in Layout 3. Free version uses Bottom by default.', 'ultimate-responsive-image-slider'); ?></p>
             </div>
             <div class="urisp-setting-field">
-                <select name="urisp_settings[navigation_position]">
-                    <option value="bottom" <?php selected($settings['navigation_position'], 'bottom'); ?>><?php esc_html_e('Bottom', 'ultimate-responsive-image-slider'); ?></option>
-                    <option value="top" <?php selected($settings['navigation_position'], 'top'); ?>><?php esc_html_e('Top', 'ultimate-responsive-image-slider'); ?></option>
-                    <option value="left" <?php selected($settings['navigation_position'], 'left'); ?>><?php esc_html_e('Left', 'ultimate-responsive-image-slider'); ?></option>
-                    <option value="right" <?php selected($settings['navigation_position'], 'right'); ?>><?php esc_html_e('Right', 'ultimate-responsive-image-slider'); ?></option>
+                <select name="urisp_settings[navigation_position]" disabled style="cursor: not-allowed; opacity: 0.7;">
+                    <option value="bottom" selected><?php esc_html_e('Bottom (Default)', 'ultimate-responsive-image-slider'); ?></option>
+                    <option value="top" disabled><?php esc_html_e('Top [PRO]', 'ultimate-responsive-image-slider'); ?></option>
+                    <option value="left" disabled><?php esc_html_e('Left [PRO]', 'ultimate-responsive-image-slider'); ?></option>
+                    <option value="right" disabled><?php esc_html_e('Right [PRO]', 'ultimate-responsive-image-slider'); ?></option>
                 </select>
             </div>
         </div>

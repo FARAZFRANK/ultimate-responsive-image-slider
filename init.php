@@ -1054,8 +1054,9 @@ class URIS_Free {
 				$unified_settings[$key] = $val;
 			}
 			
-			// In Free version, only Layout 3 (Thumbnail Slider) is supported
+			// In Free version, only Layout 3 (Thumbnail Slider) is supported and Thumbnail Position is fixed to bottom
 			$unified_settings['slider_layout'] = 3;
+			$unified_settings['navigation_position'] = 'bottom';
 
 			// The editor posts `slide_in_*`, `font_style`, `auto_scale`, ... keys while
 			// the renderer reads their aliases. Keep both in sync on every save.

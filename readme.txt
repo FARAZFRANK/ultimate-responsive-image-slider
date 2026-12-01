@@ -406,16 +406,18 @@ Visit our [upgrade page](http://wpfrank.com/account/signup/ultimate-responsive-i
 
 == Screenshots ==
 
-1. **Header Slider Example** - Showcase stunning full-width sliders at the top of your page content with smooth transitions and professional navigation
-2. **Inline Slider Within Content** - Embed beautiful sliders seamlessly within your posts or pages to enhance content engagement
-3. **Slider Below Content with Bullet Navigation** - Perfect for footers or below-the-fold content with elegant bullet-style navigation
-4. **AutoPlay Slider** - Automatic sliding carousel ideal for showcasing multiple images without manual controls
-5. **Custom Dimension Slider** - Fully adjustable height and width settings to fit any layout or design requirement
-6. **Slider with Text Overlay** - Add compelling captions, titles, or descriptions directly on your slides for better storytelling
-7. **Carousel with Thumbnail Navigation** - Navigate through slides using clickable thumbnail previews for enhanced user experience
-8. **Intuitive Image Uploader** - Easily upload and manage images via WordPress Media Library with drag-and-drop functionality
-9. **Comprehensive Settings Options** - Customize every aspect of your sliders, including transitions, speed, colors, and navigation styles
-10. **Easy Shortcode Generation** - Copy shortcodes directly from the dashboard and paste anywhere on your site
+1. **16:9 Classic Fashion Showcase Slider** - Boxed responsive slider with bottom-center translucent caption card, circular chevron navigation arrows, active blue-bordered bottom thumbnails, and pagination bullets.
+2. **Full-Width E-Commerce Product Slider** - Edge-to-edge full-width product showcase featuring a centered bottom caption overlay, circular caret arrows, borderless bottom thumbnails, and pagination dots.
+3. **Wide Architectural Skyline Slider** - Panoramic cityscape slider with bottom-left dark caption card, sharp square caret navigation arrows, and crisp active-bordered bottom thumbnail strip.
+4. **Title-Only Overlay & Fullscreen Slider** - Scenic sunset slider displaying a compact title-only badge overlay, top-right fullscreen toggle button, circular arrows, bottom thumbnails, and pagination bullets.
+5. **Top-Left Caption & Fullscreen Nature Slider** - Landscape slider with top-left translucent teal caption card, top-right fullscreen toggle, arrow-free navigation, and teal-bordered bottom thumbnails.
+6. **Compact Portrait & Fullscreen Slider** - Portrait showcase featuring a bottom-center dark caption card, circular chevron arrows, fullscreen button, and bold black-bordered bottom thumbnails.
+7. **All Image Sliders Admin Dashboard** - WordPress admin list table with live thumbnail previews, one-click shortcode copy buttons, layout badges, slide counts, and publish dates.
+8. **Slide Content Source & Drag-and-Drop Manager** - Modern slider editor showcasing the Content Source tab, bulk image uploader, ascending/descending sort buttons, slide cards with quick edit/delete actions, and Live Preview button.
+9. **General & Layout Configuration Panel** - Visual layout selector highlighting the active Layout 3 Thumbnails architecture alongside Skin Preset cards and Auto Play Slide Show controls.
+10. **Live Slider Preview Modal** - Real-time interactive preview modal inside the slider editor displaying a top-right caption card, square navigation arrows, bottom thumbnails, and pagination dots.
+11. **Built-in Plugin Documentation Center** - Searchable in-plugin Documentation page (v4.0.1) with Quick Start Guide, Table of Contents, and embedding instructions for Gutenberg, Elementor, Divi, Classic Editor, and PHP templates.
+12. **Automotive Showcase with Minimal Title Badge** - Clean automotive gallery slider featuring a compact bottom-center title badge, active-bordered bottom thumbnail carousel, and pagination bullets.
 
 == Changelog ==
 

@@ -51,12 +51,7 @@ $slider_instance_id = ( $urisp_l3_instance_count > 1 ) ? $post_id . '-' . $urisp
 			//thumbnails
 			thumbnailWidth: <?php echo !empty($RISP_L3_Thumbnail_Width) ? absint($RISP_L3_Thumbnail_Width) : '120'; ?>,
 			thumbnailHeight: <?php echo !empty($RISP_L3_Thumbnail_Height) ? absint($RISP_L3_Thumbnail_Height) : '80'; ?>,
-			<?php if($RISP_L3_Navigation_Position == "top") { ?>
-			thumbnailsPosition: 'top',
-			<?php } ?>
-			<?php if($RISP_L3_Navigation_Position == "bottom") { ?>
 			thumbnailsPosition: 'bottom',
-			<?php } ?>
 			<?php if($RISP_L3_Thumbnail_Style == "pointer") { ?>
 			thumbnailPointer: true, 
 			<?php } ?>
@@ -584,7 +579,6 @@ ob_start();
 <?php } ?>
 
 /* pointer color - bottom */
-<?php if( $RISP_L3_Navigation_Position == "bottom") { ?>
 <?php echo esc_attr( $s_id ); ?> .sp-selected-thumbnail::before,
 <?php echo esc_attr( $s_cls ); ?> .sp-selected-thumbnail::before {
 	border-bottom: 5px solid <?php echo esc_attr($RISP_L3_Thumbnail_Style_Color); ?> !important;
@@ -593,23 +587,6 @@ ob_start();
 <?php echo esc_attr( $s_cls ); ?> .sp-selected-thumbnail::after {
 	border-bottom: 13px solid <?php echo esc_attr($RISP_L3_Thumbnail_Style_Color); ?> !important;
 }
-<?php } ?>
-
-/* pointer color - top */
-<?php if( $RISP_L3_Navigation_Position == "top") { ?>
-<?php echo esc_attr( $s_id ); ?> .sp-top-thumbnails.sp-has-pointer .sp-selected-thumbnail::before,
-<?php echo esc_attr( $s_cls ); ?> .sp-top-thumbnails.sp-has-pointer .sp-selected-thumbnail::before {
-    border-bottom: 5px solid <?php echo esc_attr($RISP_L3_Thumbnail_Style_Color); ?>;
-}
-<?php echo esc_attr( $s_id ); ?> .sp-top-thumbnails,
-<?php echo esc_attr( $s_cls ); ?> .sp-top-thumbnails {
-	right: 0 !important;
-}
-<?php echo esc_attr( $s_id ); ?> .sp-top-thumbnails.sp-has-pointer .sp-selected-thumbnail::after,
-<?php echo esc_attr( $s_cls ); ?> .sp-top-thumbnails.sp-has-pointer .sp-selected-thumbnail::after {
-    border-top: 13px solid <?php echo esc_attr($RISP_L3_Thumbnail_Style_Color); ?> !important;
-}
-<?php } ?>
 
 .fnf{
 	background-color: #272e31;

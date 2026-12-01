@@ -323,12 +323,16 @@ ob_start();
 <?php echo esc_attr( $s_id ); ?> .urisp-slide-caption-card,
 <?php echo esc_attr( $s_cls ); ?> .urisp-slide-caption-card {
 	background: <?php echo esc_attr( function_exists( 'urisp_hex_to_rgba' ) ? urisp_hex_to_rgba( $RISP_Slide_In_Title_BG_Color, $RISP_BG_Color_Opacity ) : $RISP_Slide_In_Title_BG_Color ); ?> !important;
-	max-width: 85% !important;
+	max-width: min(640px, 85%) !important;
 	min-width: 260px;
 	width: auto !important;
 	width: -webkit-fit-content !important;
 	width: -moz-fit-content !important;
 	width: fit-content !important;
+	height: auto !important;
+	height: -webkit-fit-content !important;
+	height: -moz-fit-content !important;
+	height: fit-content !important;
 	white-space: normal !important;
 	word-wrap: break-word !important;
 	overflow-wrap: break-word !important;

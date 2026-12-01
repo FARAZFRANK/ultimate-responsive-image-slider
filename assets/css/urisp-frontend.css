@@ -774,11 +774,15 @@
     box-sizing: border-box !important;
     pointer-events: auto;
     z-index: 20;
-    max-width: 85% !important;
+    max-width: min(640px, 85%) !important;
     width: auto !important;
     width: -webkit-fit-content !important;
     width: -moz-fit-content !important;
     width: fit-content !important;
+    height: auto !important;
+    height: -webkit-fit-content !important;
+    height: -moz-fit-content !important;
+    height: fit-content !important;
     white-space: normal !important;
     word-wrap: break-word !important;
     overflow-wrap: break-word !important;

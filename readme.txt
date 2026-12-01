@@ -5,7 +5,7 @@ Tags: slider, image slider, responsive slider, photo gallery, carousel
 Requires at least: 4.9
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 4.0.0
+Stable tag: 4.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: ultimate-responsive-image-slider
@@ -132,7 +132,7 @@ Highlight your best blog posts, news, or announcements in a rotating slider.
 
 *That's it! Your beautiful responsive slider is live.*
 
-### Complete Settings & Features Guide (v4.0.0 Free Edition)
+### Complete Settings & Features Guide (v4.0.1 Free Edition)
 
 Every single setting in Ultimate Responsive Image Slider is built for maximum flexibility, usability, and speed:
 
@@ -419,6 +419,11 @@ Visit our [upgrade page](http://wpfrank.com/account/signup/ultimate-responsive-i
 
 == Changelog ==
 
+= 4.0.1 =
+* Fix: Resolved slide caption card (`.urisp-slide-caption-card`) stretching to 100% slider height on middle/center text alignments (`centerLeft`, `centerCenter`, `centerRight`) by adding `height: fit-content !important`.
+* Fix: Refined slide caption card maximum width (`max-width: min(640px, 85%) !important`) so caption overlays remain compact and well-proportioned on wide and full-width sliders.
+* Release date: December 1, 2026
+
 = 4.0.0 =
 * Feature: Re-architected Slider Dimensions & Responsive Engine with dedicated Sizing Modes (Boxed, Full Width, Full Screen Window), Height Modes (Responsive Aspect Ratio, Auto Height Dynamic, Fixed Height), and Variable Slide Widths.
 * Feature: Added 1-click Canvas Dimension Quick Presets (16:9 1920x1080, 16:9 1280x720, 4:3 1024x768, Ultrawide Banner 1920x600, Square 800x800) with a live dynamic Aspect Ratio badge and context-aware hints.
@@ -520,6 +525,9 @@ Visit our [upgrade page](http://wpfrank.com/account/signup/ultimate-responsive-i
 For the complete changelog of earlier versions, please visit our [website](http://wpfrank.com/).
 
 == Upgrade Notice ==
+
+= 4.0.1 =
+Fixes slide caption card vertical stretching on center alignments and refines caption box max-width on wide sliders. Recommended update for all v4.0.0 users.
 
 = 4.0.0 =
 Major release: Completely redesigned Slider Dimensions & Responsive Engine, unlocked JSON Import & Export tools, fixed slide transition animations and caption scaling, and modern admin UI. 100% backward compatible.

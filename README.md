@@ -1,6 +1,6 @@
 # Ultimate Responsive Image Slider
 
-[![Version](https://img.shields.io/badge/version-v4.0.0-blue.svg)](https://github.com/FARAZFRANK/ultimate-responsive-image-slider)
+[![Version](https://img.shields.io/badge/version-v4.0.1-blue.svg)](https://github.com/FARAZFRANK/ultimate-responsive-image-slider)
 [![WordPress](https://img.shields.io/badge/WordPress-4.0%20--%206.8%2B-21759b.svg)](https://wordpress.org/plugins/ultimate-responsive-image-slider/)
 [![PHP](https://img.shields.io/badge/PHP-7.0%2B-777bb4.svg)](https://www.php.net/)
 [![License](https://img.shields.io/badge/license-GPLv2%20or%20later-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
@@ -150,7 +150,7 @@ To embed directly within theme templates (such as `header.php`, `front-page.php`
 
 ## ⚙️ Comprehensive Settings & Configuration Guide
 
-Ultimate Responsive Image Slider v4.0.0 provides an exhaustive, granular configuration panel organized into intuitive tabs. Below is the complete reference of every single setting, option, and functionality available in the Free edition.
+Ultimate Responsive Image Slider v4.0.1 provides an exhaustive, granular configuration panel organized into intuitive tabs. Below is the complete reference of every single setting, option, and functionality available in the Free edition.
 
 ---
 
@@ -376,7 +376,11 @@ Whether your theme is a lightweight block theme, multipurpose builder theme, or 
 
 ## 📝 Changelog
 
-### **v4.0.0** *(Current Release - November 13, 2026)*
+### **v4.0.1** *(Current Release - December 1, 2026)*
+- 🛠️ **Caption Card Height Fix**: Resolved an issue where `.urisp-slide-caption-card` stretched vertically across the full slider height when using middle/center text alignments (`centerLeft`, `centerCenter`, `centerRight`) by enforcing `height: fit-content !important`.
+- 📐 **Caption Box Width Refinement**: Updated `.urisp-slide-caption-card` max-width to `min(640px, 85%) !important` so caption overlays stay compact and readable on wide and full-width sliders without obscuring the image.
+
+### **v4.0.0** *(November 13, 2026)*
 - 📐 **Slider Dimensions & Responsive Engine Redesign**: Re-engineered canvas sizing with dedicated Sizing Modes (Boxed, Full Width, Full Screen Window), Height Modes (Responsive Aspect Ratio, Auto Height Dynamic, Fixed Height), and Variable Slide Widths (`autoSlideSize`).
 - ⚡ **Aspect Ratio Presets & Real-Time Badge**: Added 1-click Quick Presets (`1920×1080`, `1280×720`, `1024×768`, `1920×600`, `800×800`) with dynamic live aspect ratio calculation and informative hints.
 - 🛠️ **Full Width Gap Elimination**: Completely eliminated the large blank space between the slide image and thumbnail strip in Full Width mode by properly passing base canvas dimensions and calculated aspect ratios to the SliderPro engine.

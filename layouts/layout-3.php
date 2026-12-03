@@ -25,8 +25,8 @@ if ( ! isset( $GLOBALS['urisp_l3_instance_counts'][ $post_id ] ) ) {
 $GLOBALS['urisp_l3_instance_counts'][ $post_id ]++;
 $urisp_l3_instance_count = $GLOBALS['urisp_l3_instance_counts'][ $post_id ];
 $slider_instance_id = ( $urisp_l3_instance_count > 1 ) ? $post_id . '-' . $urisp_l3_instance_count : $post_id;
+ob_start();
 ?>
-<script type="text/javascript">
 (function() {
 	function initSliderPro_<?php echo esc_js(str_replace('-', '_', $slider_instance_id)); ?>() {
 		if (typeof jQuery === 'undefined' || typeof jQuery.fn.sliderPro === 'undefined') {
@@ -284,8 +284,14 @@ $slider_instance_id = ( $urisp_l3_instance_count > 1 ) ? $post_id . '-' . $urisp
 		initSliderPro_<?php echo esc_js(str_replace('-', '_', $slider_instance_id)); ?>();
 	}
 })();
-</script>
-<?php 
+<?php
+$slider_js = ob_get_clean();
+if ( ! is_admin() && ! wp_doing_ajax() && ! ( defined( 'REST_REQUEST' ) && REST_REQUEST ) && wp_add_inline_script( 'wpfrank-uris-jquery-sliderPro-js', $slider_js ) ) {
+	// Enqueued cleanly in footer via wp_add_inline_script (immune to wptexturize/wpautop).
+} else {
+	// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Pre-escaped inline JS for admin preview / REST block render.
+	echo "<script type=\"text/javascript\">\n" . $slider_js . "\n</script>\n";
+}
 $s_id  = '#slider-pro-3-' . esc_attr($slider_instance_id);
 $s_cls = '.slider-pro-3-' . esc_attr($post_id);
 

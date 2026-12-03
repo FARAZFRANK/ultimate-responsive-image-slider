@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://wordpress.org/plugins/ultimate-responsive-image-slider/"><img src="https://img.shields.io/badge/WordPress.org-Plugin-0073aa?logo=wordpress&logoColor=white" alt="WordPress Plugin" /></a>
-  <a href="https://github.com/FARAZFRANK/ultimate-responsive-image-slider/releases/tag/v4.0.2"><img src="https://img.shields.io/badge/Release-v4.0.2-blue.svg?logo=github" alt="Latest Release" /></a>
-  <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-4.9%20to%207.1-21759b.svg?logo=wordpress" alt="WordPress Compatibility" /></a>
-  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-7.0%2B-777bb4.svg?logo=php&logoColor=white" alt="PHP Compatibility" /></a>
+  <a href="https://github.com/FARAZFRANK/ultimate-responsive-image-slider/releases/tag/v4.0.3"><img src="https://img.shields.io/badge/Release-v4.0.3-blue.svg?logo=github" alt="Latest Release" /></a>
+  <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-5.6%20to%207.1-21759b.svg?logo=wordpress" alt="WordPress Compatibility" /></a>
+  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg?logo=php&logoColor=white" alt="PHP Compatibility" /></a>
   <a href="https://www.gnu.org/licenses/gpl-2.0.html"><img src="https://img.shields.io/badge/License-GPL%20v2%2B-green.svg" alt="License" /></a>
   <a href="https://github.com/FARAZFRANK/ultimate-responsive-image-slider/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen.svg" alt="PRs Welcome" /></a>
 </p>
@@ -105,8 +105,8 @@ Whether you need a **full-width hero banner**, an **e-commerce product showcase*
 ## ⚡ Quick Start
 
 ### Requirements
-* WordPress **4.9** or higher (tested up to **WordPress 7.1**)
-* PHP **7.0** or higher
+* WordPress **5.6** or higher (tested up to **WordPress 7.1**)
+* PHP **7.4** or higher
 * MySQL **5.6+** or MariaDB **10.1+**
 
 ### Installation via WordPress Admin Dashboard
@@ -257,6 +257,10 @@ Ultimate Responsive Image Slider follows WordPress security best practices:
 ## 📋 Changelog
 
 Refer to [readme.txt](readme.txt) for the complete version history.
+
+### Version 4.0.3 (03 Dec 2026)
+* **Fix (Block Theme Compatibility):** Resolved `Uncaught SyntaxError: Invalid or unexpected token` (`&#038;&#038;`) on WordPress Block Themes (e.g., Twenty Twenty-Five) by registering frontend assets in `uris_shortcode()` and outputting slider initialization via `wp_add_inline_script()` in the footer, bypassing `wptexturize()` and `wpautop()`.
+* **WordPress Plugin Check (PCP) Compliance:** Aligned `Requires at least: 5.6` and `Requires PHP: 7.4` in `readme.txt` and `README.md` with `ultimate-responsive-image-slider.php`, and resolved constant prefix warnings on legacy compatibility aliases (`RIS_PLUGIN_URL`, `RIS_PLUGIN_DIR_PATH`).
 
 ### Version 4.0.2 (03 Dec 2026)
 * **Feature:** Added **Tablet (`≤ 1000px`)** and **Mobile & Sidebar (`≤ 500px`) Caption Box** visibility toggles and custom Title/Description font size controls in **Typography & Buttons**.

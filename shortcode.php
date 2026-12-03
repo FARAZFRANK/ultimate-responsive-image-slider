@@ -24,6 +24,11 @@ if ( ! function_exists( 'ResponsiveRISPProShortCode' ) ) {
 function uris_shortcode( $Id ) {
 	ob_start();
 	
+	// Ensure frontend assets are registered even when shortcodes run before wp_enqueue_scripts (e.g. Block Themes).
+	if ( function_exists( 'uris_register_frontend_assets' ) ) {
+		uris_register_frontend_assets();
+	}
+
 	// Enqueue core slider assets (without heavy lightbox overhead)
 	wp_enqueue_style( 'wpfrank-uris-slider-pro-min-css' );
 	wp_enqueue_style( 'wpfrank-uris-frontend-css' );

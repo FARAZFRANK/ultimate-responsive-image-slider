@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ultimate Responsive Image Slider 4.0.2\n"
+"Project-Id-Version: Ultimate Responsive Image Slider 4.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ultimate-responsive-image-slider\n"
 "Last-Translator: WP Frank <support@wpfrank.com>\n"
 "Language-Team: English <support@wpfrank.com>\n"

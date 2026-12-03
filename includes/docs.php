@@ -30,7 +30,7 @@ class URISP_Docs {
 	}
 
 	public static function enqueue_assets() {
-		$ver = defined( 'RISP_PLUGIN_VER' ) ? RISP_PLUGIN_VER : '4.0.1';
+		$ver = defined( 'RISP_PLUGIN_VER' ) ? RISP_PLUGIN_VER : '4.0.2';
 		$css_file = defined( 'RISP_PLUGIN_DIR_PATH' ) ? RISP_PLUGIN_DIR_PATH . 'assets/css/urisp-modern.css' : '';
 		$modern_ver = ( $css_file && file_exists( $css_file ) ) ? filemtime( $css_file ) : $ver;
 		wp_enqueue_style( 'wpfrank-urisp-modern-css', RISP_PLUGIN_URL . 'assets/css/urisp-modern.css', array(), $modern_ver );

@@ -1,3536 +1,3727 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Ultimate Responsive Image Slider 4.0.1\n
-"Report-Msgid-Bugs-To: https://wpfrank.com/\n"
-"POT-Creation-Date: 2026-10-01 09:20+0000\n"
-"PO-Revision-Date: 2026-10-01 09:20+0000\n"
+"Project-Id-Version: Ultimate Responsive Image Slider 4.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ultimate-responsive-image-slider\n"
 "Last-Translator: WP Frank <support@wpfrank.com>\n"
 "Language-Team: Hindi <support@wpfrank.com>\n"
-"Language: hi_IN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03 11:44+0000\n"
+"PO-Revision-Date: 2026-12-03 11:45+0000\n"
+"X-Generator: URIS POT Generator\n"
+"X-Domain: ultimate-responsive-image-slider\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: hi_IN\n"
 
-#: init.php:447
+#. translators: %s: Number of images in slider
+#: init.php:365
 msgid "%s Image"
 msgid_plural "%s Images"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s Image"
+msgstr[1] "%s Images"
 
 #: includes/docs.php:256
 msgid "(Forces Layout 3 without changing saved settings in backend)"
-msgstr ""
+msgstr "(बैकएंड में सहेजी गई सेटिंग्स को बदले बिना लेआउट 3 को बाध्य करता है)"
+
+#: includes/elementor-widget.php:89 includes/global-settings.php:1108
+#: includes/gutenberg-block.php:62
+msgid "(no title)"
+msgstr "(कोई शीर्षक नहीं)"
 
 #: includes/docs.php:252
 msgid "(Replace 123 with your slider ID)"
-msgstr ""
+msgstr "(123 को अपनी स्लाइडर आईडी से बदलें)"
 
-#: includes/elementor-widget.php:101 includes/gutenberg-block.php:68
-msgid "(no title)"
-msgstr ""
-
-#: admin/settings.php:901
+#: admin/settings.php:1050
 msgid "+ Upload Font"
-msgstr ""
+msgstr "+ फ़ॉन्ट अपलोड करें"
 
-#: admin/settings.php:335
+#: admin/settings.php:349
 msgid "-- All Taxonomies / No Filter --"
-msgstr ""
+msgstr "-- सभी वर्गीकरण / कोई फ़िल्टर नहीं --"
 
-#: includes/elementor-widget.php:98
+#: includes/elementor-widget.php:86
 msgid "-- Select Slider --"
-msgstr ""
+msgstr "-- स्लाइडर चुनें --"
 
-#: includes/analytics.php:964
-msgid "1. Impressions"
-msgstr ""
+#: includes/global-settings.php:852
+msgid "/* Global Custom CSS rules are available in Pro version. */&#10;.urisp-slider { margin-bottom: 30px; }"
+msgstr "/* वैश्विक कस्टम सीएसएस नियम प्रो संस्करण में उपलब्ध हैं। */&#10;.urisp-स्लाइडर {मार्जिन-बॉटम: 30px; }"
 
-#: includes/analytics.php:975
-msgid "2. Slide Views"
-msgstr ""
+#: admin/settings.php:2303 admin/upgrade-to-pro.php:421
+msgid "5 Designer Presets"
+msgstr "5 डिज़ाइनर प्रीसेट"
 
-#: includes/analytics.php:986
-msgid "3. CTA & Link Clicks"
-msgstr ""
+#: admin/settings.php:2252 admin/upgrade-to-pro.php:370
+msgid "7 Positions + Transparency"
+msgstr "7 पद + पारदर्शिता"
 
 #: includes/docs.php:291
 msgid "A high-converting eCommerce and portfolio standard. Large main showcase with a smooth, synchronized thumbnail carousel underneath showing miniature previews of all slides."
-msgstr ""
+msgstr "एक उच्च-परिवर्तित ईकॉमर्स और पोर्टफोलियो मानक। सभी स्लाइडों के लघु पूर्वावलोकन दिखाने वाले नीचे एक चिकने, समकालिक थंबनेल हिंडोला के साथ बड़ा मुख्य शोकेस।"
 
-#: includes/global-settings.php:1360
+#: includes/global-settings.php:1471
 msgid "A server error occurred while saving the font."
-msgstr ""
+msgstr "फ़ॉन्ट सहेजते समय एक सर्वर त्रुटि उत्पन्न हुई."
 
-#: admin/settings.php:141
-msgid "ADD NEW SLIDE / IMAGE"
-msgstr ""
-
-#: includes/global-settings.php:529
+#: includes/global-settings.php:676
 msgid "Accent color for the frontend loading animation."
-msgstr ""
+msgstr "फ्रंटएंड लोडिंग एनीमेशन के लिए एक्सेंट रंग।"
 
-#: includes/global-settings.php:560
-msgid "Access Control & Role Permissions"
-msgstr ""
+#: includes/global-settings.php:800
+msgid "Access Control & Role Permissions Delegation"
+msgstr "अभिगम नियंत्रण एवं भूमिका अनुमतियाँ प्रतिनिधिमंडल"
 
-#: admin/settings.php:1048
+#: admin/settings.php:1940 admin/upgrade-to-pro.php:58
+msgid "Access Standard Hero Slider, Lightbox Popups (Layout 2), Bottom Thumbnails, Vertical Side Filmstrip (Layout 4), and 3D Perspective Carousel (Layout 5)."
+msgstr "एक्सेस स्टैंडर्ड हीरो स्लाइडर, लाइटबॉक्स पॉपअप (लेआउट 2), बॉटम थंबनेल, वर्टिकल साइड फिल्मस्ट्रिप (लेआउट 4), और 3डी पर्सपेक्टिव कैरोसेल (लेआउट 5)।"
+
+#: includes/global-settings.php:967
+msgid "Accessibility & Dyslexia Presets"
+msgstr "अभिगम्यता एवं डिस्लेक्सिया प्रीसेट"
+
+#: admin/settings.php:1251
 msgid "Action Buttons & Links (CTA & Read More)"
-msgstr ""
+msgstr "एक्शन बटन और लिंक (सीटीए और अधिक पढ़ें)"
 
-#: includes/analytics.php:873 includes/global-settings.php:842 init.php:349
+#: init.php:265
 msgid "Actions"
-msgstr ""
+msgstr "कार्रवाई"
 
-#: admin/settings.php:512 admin/settings.php:1832
+#: admin/settings.php:532 admin/settings.php:2576
 msgid "Active"
-msgstr ""
-
-#: includes/analytics.php:836
-msgid "Activity Timeline & Growth Trends"
-msgstr ""
+msgstr "सक्रिय"
 
 #: includes/docs.php:155
 msgid "Add Content"
-msgstr ""
+msgstr "सामग्री जोड़ें"
 
-#: includes/global-settings.php:770
-msgid "Add Font to Library"
-msgstr ""
-
-#: init.php:285 init.php:286
+#: init.php:196 init.php:197
 msgid "Add New Image Slider"
-msgstr "नई छवि स्लाइडर जोड़ें"
+msgstr "नया छवि स्लाइडर जोड़ें"
 
-#: includes/analytics.php:694 includes/global-settings.php:398
+#: admin/settings.php:155
+msgid "ADD NEW SLIDE / IMAGE"
+msgstr "नई स्लाइड/छवि जोड़ें"
+
+#: includes/global-settings.php:553
 msgid "Add New Slider"
-msgstr ""
+msgstr "नया स्लाइडर जोड़ें"
 
-#: includes/dynamic-source.php:203
-msgid "Add to Cart"
-msgstr ""
-
-#: includes/global-settings.php:841
-msgid "Added"
-msgstr ""
-
-#: admin/settings.php:145
+#: admin/settings.php:159
 msgid "Adding images..."
-msgstr ""
+msgstr "छवियाँ जोड़ी जा रही हैं..."
 
 #: includes/docs.php:393
 msgid "Adds a slow, cinematic zoom & pan effect to slide images with Subtle, Medium, or Dramatic intensity presets."
-msgstr ""
+msgstr "सूक्ष्म, मध्यम या नाटकीय तीव्रता वाले प्रीसेट के साथ छवियों को स्लाइड करने के लिए धीमा, सिनेमाई ज़ूम और पैन प्रभाव जोड़ता है।"
 
-#: admin/settings.php:717
+#: admin/settings.php:741
 msgid "Adjust touch swipe gesture sensitivity on mobile devices and touchscreens."
-msgstr ""
+msgstr "मोबाइल उपकरणों और टचस्क्रीन पर टच स्वाइप जेस्चर संवेदनशीलता को समायोजित करें।"
 
-#: includes/global-settings.php:572
-msgid "Administrator: Permanent Full Access"
-msgstr ""
-
-#: includes/global-settings.php:575
-msgid "Administrators always have complete access to manage sliders, view analytics, and change settings. This cannot be modified or restricted."
-msgstr ""
-
-#: admin/settings.php:81
+#: admin/settings.php:86
 msgid "Advanced Settings"
-msgstr ""
+msgstr "एडवांस सेटिंग"
 
-#: init.php:294
+#: admin/settings.php:1196
+msgid "Advanced Transitions (PRO)"
+msgstr "उन्नत संक्रमण (प्रो)"
+
+#: admin/settings.php:1938 admin/upgrade-to-pro.php:56
+msgid "All 5 Visual Architectures"
+msgstr "सभी 5 दृश्य वास्तुकला"
+
+#: init.php:205
 msgid "All Image Sliders"
 msgstr "सभी छवि स्लाइडर"
 
-#: admin/settings.php:177 includes/analytics.php:757 includes/docs.php:78
-#: init.php:129
-msgid "All Sliders"
-msgstr ""
+#: admin/settings.php:2183 admin/upgrade-to-pro.php:301
+msgid "All Providers + Media Lib"
+msgstr "सभी प्रदाता + मीडिया लिब"
 
-#: admin/settings.php:1963
-msgid "All Taxonomies / No Filter"
-msgstr ""
-
-#: includes/analytics.php:746
-msgid "All Time"
-msgstr ""
-
-#: includes/analytics.php:705
-msgid "All analytics tracking data has been successfully reset."
-msgstr ""
-
-#: admin/settings.php:93
+#: admin/settings.php:107
 msgid "All slider configuration settings have been restored to their default values in this form. Please note: these changes will only be permanently saved when you click the \"Update\" button."
-msgstr ""
+msgstr "इस फॉर्म में सभी स्लाइडर कॉन्फ़िगरेशन सेटिंग्स को उनके डिफ़ॉल्ट मानों पर पुनर्स्थापित कर दिया गया है। कृपया ध्यान दें: ये परिवर्तन केवल तभी स्थायी रूप से सहेजे जाएंगे जब आप \"अपडेट\" बटन पर क्लिक करेंगे।"
 
-#: admin/settings.php:2799
+#: admin/settings.php:3501
 msgid ""
 "All slider settings have been reset to default values!\n"
 "\n"
 "Please note: You must click the 'Update' button to save these changes permanently."
 msgstr ""
+"सभी स्लाइडर सेटिंग्स को डिफ़ॉल्ट मानों पर रीसेट कर दिया गया है!\n"
+"\n"
+"कृपया ध्यान दें: इन परिवर्तनों को स्थायी रूप से सहेजने के लिए आपको 'अपडेट' बटन पर क्लिक करना होगा।"
 
-#: admin/settings.php:1394
-msgid "Allow images to be clicked and opened in a fullscreen lightbox."
-msgstr ""
+#: includes/docs.php:78 init.php:175
+msgid "All Sliders"
+msgstr "सभी स्लाइडर"
 
-#: admin/settings.php:835
+#: admin/settings.php:1682
+msgid "Allow images to open in Fancybox or LightGallery modals. (Native fullscreen mode is active above for Free)."
+msgstr "छवियों को फैंसीबॉक्स या लाइटगैलरी मोडल्स में खोलने की अनुमति दें। (नेटिव फ़ुलस्क्रीन मोड ऊपर मुफ़्त में सक्रिय है)।"
+
+#: admin/settings.php:955
 msgid "Allow images to upscale larger than their original resolution if container is bigger."
-msgstr ""
+msgstr "यदि कंटेनर बड़ा है तो छवियों को उनके मूल रिज़ॉल्यूशन से बड़ा करने की अनुमति दें।"
 
-#: admin/settings.php:1426
-msgid "Allow users to slide using their mouse scroll wheel."
-msgstr ""
+#: admin/settings.php:1663
+msgid "Allow site visitors to scroll through slides with their mouse wheel. Available in Pro."
+msgstr "साइट आगंतुकों को अपने माउस व्हील से स्लाइडों को स्क्रॉल करने की अनुमति दें। प्रो में उपलब्ध है."
+
+#: admin/settings.php:1996 admin/upgrade-to-pro.php:114
+msgid "Allow visitors to expand any image or video into a distraction-free, responsive full-screen modal with thumbnail scroller, zoom gesture, and keyboard nav."
+msgstr "आगंतुकों को थंबनेल स्क्रोलर, ज़ूम जेस्चर और कीबोर्ड नेव के साथ किसी भी छवि या वीडियो को ध्यान भटकाने वाले मुक्त, प्रतिक्रियाशील पूर्ण-स्क्रीन मोडल में विस्तारित करने की अनुमति दें।"
 
 #: includes/docs.php:401
 msgid "Allows choosing whether WordPress loads Full (original), Large (1024px), or Medium Large (768px). Using Large dramatically speeds up page loading for heavy uploads."
-msgstr ""
+msgstr "यह चुनने की अनुमति देता है कि वर्डप्रेस पूर्ण (मूल), बड़ा (1024px), या मध्यम बड़ा (768px) लोड करता है। लार्ज का उपयोग करने से भारी अपलोड के लिए पेज लोडिंग की गति नाटकीय रूप से बढ़ जाती है।"
 
-#: admin/settings.php:1662
+#: admin/settings.php:2413
 msgid "Also fill title"
-msgstr ""
+msgstr "शीर्षक भी भरें"
 
 #: includes/docs.php:191
 msgid "Alternatively, add a core Shortcode block and paste your [URISP id=XXX] code."
-msgstr ""
+msgstr "वैकल्पिक रूप से, एक कोर शॉर्टकोड ब्लॉक जोड़ें और अपना[URISP id=XXX]कोड पेस्ट करें।"
 
-#: init.php:813
+#: init.php:826
 msgid "An error occurred while uploading files."
-msgstr ""
+msgstr "फ़ाइलें अपलोड करते समय एक त्रुटि उत्पन्न हुई."
 
-#: init.php:130
+#: includes/global-settings.php:593
+msgid "An error occurred. Please try again."
+msgstr "एक त्रुटि पाई गई। कृपया पुन: प्रयास करें।"
+
+#: init.php:176
 msgid "An unexpected server error occurred while duplicating the slider."
-msgstr ""
+msgstr "स्लाइडर की प्रतिलिपि बनाते समय एक अप्रत्याशित सर्वर त्रुटि उत्पन्न हुई।"
 
-#: includes/analytics.php:58
+#: includes/analytics.php:18 includes/analytics.php:19
 msgid "Analytics"
-msgstr ""
+msgstr "एनालिटिक्स"
 
-#: includes/global-settings.php:541
-msgid "Analytics & Event Tracking"
-msgstr ""
+#: includes/global-settings.php:778
+msgid "Analytics & Event Tracking Engine"
+msgstr "एनालिटिक्स और इवेंट ट्रैकिंग इंजन"
 
-#: includes/analytics.php:57 includes/docs.php:116 includes/docs.php:578
+#: includes/docs.php:116 includes/docs.php:573
 msgid "Analytics Dashboard"
-msgstr ""
+msgstr "एनालिटिक्स डैशबोर्ड"
 
-#: includes/analytics.php:704
-msgid "Analytics tracking data for Slider #%d has been successfully reset."
-msgstr ""
-
-#: includes/analytics.php:719
-msgid "Analytics tracking is currently disabled in Global Settings. Enable tracking to record visitor impressions and click metrics."
-msgstr ""
-
-#: admin/settings.php:654
+#: admin/settings.php:688
 msgid "Animation style used when changing slides."
-msgstr ""
+msgstr "स्लाइड बदलते समय एनीमेशन शैली का उपयोग किया जाता है।"
 
-#: includes/analytics.php:772
-msgid "Apply Filter"
-msgstr ""
-
-#: includes/docs.php:514
+#: includes/docs.php:510
 msgid "Apply copyright notices, brand names, or URLs. Customize text font size, color, opacity (0-100%), and 9-point anchor alignment."
-msgstr ""
+msgstr "कॉपीराइट नोटिस, ब्रांड नाम या यूआरएल लागू करें। टेक्स्ट फ़ॉन्ट आकार, रंग, अस्पष्टता (0-100%), और 9-पॉइंट एंकर संरेखण को अनुकूलित करें।"
 
-#: init.php:811
+#: init.php:821
 msgid "Are you sure you want to delete all the slides?"
-msgstr ""
+msgstr "क्या आप वाकई सभी स्लाइड्स को हटाना चाहते हैं?"
 
-#: init.php:810
+#: init.php:819
 msgid "Are you sure you want to delete the selected slide(s)?"
-msgstr ""
+msgstr "क्या आप वाकई चयनित स्लाइड को हटाना चाहते हैं?"
 
-#: init.php:809
+#: init.php:817
 msgid "Are you sure you want to delete this slide?"
-msgstr ""
+msgstr "क्या आप वाकई इस स्लाइड को हटाना चाहते हैं?"
 
-#: init.php:125
+#: init.php:171
 msgid "Are you sure you want to duplicate this slider?"
-msgstr ""
+msgstr "क्या आप वाकई इस स्लाइडर की नकल बनाना चाहते हैं?"
 
-#: includes/global-settings.php:1373
+#: includes/global-settings.php:1484
 msgid "Are you sure you want to remove font: "
-msgstr ""
+msgstr "क्या आप वाकई फ़ॉन्ट हटाना चाहते हैं:"
 
-#: includes/analytics.php:652
-msgid "Are you sure you want to reset ALL analytics tracking data across all sliders? This action cannot be undone."
-msgstr ""
-
-#: admin/settings.php:2695
+#: admin/settings.php:3399
 msgid ""
 "Are you sure you want to reset all slider settings to their default values?\n"
 "\n"
 "Your uploaded slides, images, and content will NOT be affected.\n"
 "\n"
-"Click OK to reset the settings in this form, then click the 'Update' button to save permanently."
+"Click Reset to apply default settings in this form, then click 'Update' to save permanently."
 msgstr ""
+"क्या आप वाकई सभी स्लाइडर सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करना चाहते हैं?\n"
+"\n"
+"आपकी अपलोड की गई स्लाइड, चित्र और सामग्री प्रभावित नहीं होंगी।\n"
+"\n"
+"इस फॉर्म में डिफ़ॉल्ट सेटिंग्स लागू करने के लिए रीसेट पर क्लिक करें, फिर स्थायी रूप से सहेजने के लिए 'अपडेट' पर क्लिक करें।"
 
-#: includes/analytics.php:651
-msgid "Are you sure you want to reset analytics data for this slider? This action cannot be undone."
-msgstr ""
-
-#: admin/settings.php:1353
+#: admin/settings.php:1551
 msgid "Arrow / Icon BG Color"
-msgstr ""
+msgstr "तीर/चिह्न बीजी रंग"
 
-#: admin/settings.php:1349
+#: admin/settings.php:1547
 msgid "Arrow Color"
-msgstr ""
+msgstr "तीर का रंग"
+
+#: includes/docs.php:483
+msgid "Arrow color, Arrow background color, Active/Inactive bullet colors, and Thumbnail active border colors."
+msgstr "तीर का रंग, तीर की पृष्ठभूमि का रंग, सक्रिय/निष्क्रिय बुलेट रंग और थंबनेल सक्रिय बॉर्डर रंग।"
 
 #: includes/docs.php:443
 msgid "Arrow Style & Shape"
-msgstr ""
+msgstr "तीर शैली और आकार"
 
-#: includes/docs.php:487
-msgid "Arrow color, Arrow background color, Active/Inactive bullet colors, and Thumbnail active border colors."
-msgstr ""
-
-#: admin/settings.php:598
+#: admin/settings.php:632
 msgid "Ascending"
 msgstr "आरोही"
 
 #: includes/docs.php:389
 msgid "Ascending (ASC), Descending (DESC), or Shuffle (randomizes slides on every page load)."
-msgstr ""
+msgstr "आरोही (एएससी), अवरोही (डीईएससी), या शफ़ल (प्रत्येक पृष्ठ लोड पर स्लाइड को यादृच्छिक बनाता है)।"
 
-#: admin/settings.php:400
+#: admin/settings.php:414
 msgid "Ascending (Oldest first)"
-msgstr ""
+msgstr "आरोही (सबसे पुराना पहले)"
 
-#: admin/settings.php:804
-msgid "Auto"
-msgstr ""
+#: admin/settings.php:910
+msgid "Auto Height (Dynamic)"
+msgstr "ऑटो ऊँचाई (गतिशील)"
 
-#: admin/settings.php:573
+#: admin/settings.php:607
 msgid "Auto Play Slide Show"
 msgstr "ऑटो प्ले स्लाइड शो"
 
-#: admin/settings.php:834
+#: admin/settings.php:954
 msgid "Auto Scale Up"
-msgstr ""
+msgstr "ऑटो स्केल अप"
 
 #: includes/docs.php:368
 msgid "Auto Slideshow"
-msgstr ""
+msgstr "ऑटो स्लाइड शो"
 
-#: admin/settings.php:303
+#: admin/settings.php:317
 msgid "Auto-Syncing Content"
-msgstr ""
+msgstr "ऑटो-सिंकिंग सामग्री"
+
+#: admin/settings.php:2177 admin/upgrade-to-pro.php:295
+msgid "Automatic HD Video Thumbnail & Title Retrieval"
+msgstr "स्वचालित एचडी वीडियो थंबनेल और शीर्षक पुनर्प्राप्ति"
 
 #: includes/docs.php:327
 msgid "Automatic Mapping:"
-msgstr ""
+msgstr "स्वचालित मानचित्रण:"
 
 #: includes/docs.php:347
 msgid "Automatic Thumbnail Cover Fetching:"
-msgstr ""
+msgstr "स्वचालित थंबनेल कवर फ़ेचिंग:"
+
+#: admin/settings.php:301
+msgid "Automatically populate slides from published WordPress posts, WooCommerce products with price tags, or custom post types. The controls below are dummy preview fields."
+msgstr "प्रकाशित वर्डप्रेस पोस्ट, मूल्य टैग वाले WooCommerce उत्पादों, या कस्टम पोस्ट प्रकारों से स्वचालित रूप से स्लाइड पॉप्युलेट करें। नीचे दिए गए नियंत्रण डमी पूर्वावलोकन फ़ील्ड हैं।"
 
 #: includes/docs.php:322
 msgid "Automatically populates slides from your existing WordPress database without manual uploading:"
-msgstr ""
+msgstr "मैन्युअल अपलोडिंग के बिना आपके मौजूदा वर्डप्रेस डेटाबेस से स्वचालित रूप से स्लाइड पॉप्युलेट करता है:"
 
-#: admin/settings.php:1033
+#: admin/settings.php:1982 admin/upgrade-to-pro.php:100
+msgid "Automatically turn recent posts, specific categories, or WooCommerce products into live carousels with product prices, sale badges, and Add to Cart buttons."
+msgstr "हाल की पोस्ट, विशिष्ट श्रेणियां, या WooCommerce उत्पादों को उत्पाद की कीमतों, बिक्री बैज और कार्ट में जोड़ें बटन के साथ स्वचालित रूप से लाइव हिंडोला में बदल दें।"
+
+#: admin/settings.php:1270 admin/settings.php:1275 admin/settings.php:1280
+msgid "Available in Pro"
+msgstr "प्रो में उपलब्ध है"
+
+#: admin/settings.php:727
+msgid "Available in Pro version"
+msgstr "प्रो संस्करण में उपलब्ध है"
+
+#: admin/settings.php:2930
+msgid "Available in Pro version."
+msgstr "प्रो संस्करण में उपलब्ध है."
+
+#: includes/analytics.php:72
+msgid "Avg. Click-Through Rate"
+msgstr "औसत दर के माध्यम से क्लिक करें"
+
+#: admin/settings.php:1236
 msgid "Background Color Opacity"
-msgstr ""
+msgstr "पृष्ठभूमि रंग अपारदर्शिता"
+
+#: admin/settings.php:843
+msgid "Base Canvas Dimensions & Aspect Ratio"
+msgstr "बेस कैनवास आयाम और पहलू अनुपात"
 
 #: includes/docs.php:204
 msgid "Beaver / WPBakery:"
-msgstr ""
+msgstr "बीवर / WPबेकरी:"
 
 #: includes/docs.php:247
 msgid "Block Editor (Gutenberg Block)"
-msgstr ""
+msgstr "ब्लॉक संपादक (गुटेनबर्ग ब्लॉक)"
 
-#: admin/settings.php:1228 admin/settings.php:1684
+#: admin/settings.php:1446 admin/settings.php:2435
 msgid "Bold"
-msgstr ""
+msgstr "बोल्ड"
 
-#: admin/settings.php:1297
-msgid "Border Highlight"
-msgstr ""
+#: admin/settings.php:1523
+msgid "Border Highlight (Default)"
+msgstr "बॉर्डर हाइलाइट (डिफ़ॉल्ट)"
 
-#: admin/settings.php:1266 admin/settings.php:1316
+#: admin/settings.php:1606
 msgid "Bottom"
-msgstr ""
-"नीचे\n"
-"\t"
+msgstr "तल"
 
-#: admin/settings.php:963 admin/settings.php:1572
+#: admin/settings.php:1492
+msgid "Bottom (Default)"
+msgstr "निचला (डिफ़ॉल्ट)"
+
+#: admin/settings.php:1179 admin/settings.php:1858
 msgid "Bottom Center"
-msgstr "निचला मध्यम"
+msgstr "निचला बीच का"
 
-#: admin/settings.php:962 admin/settings.php:1573
+#: admin/settings.php:1178 admin/settings.php:1859
 msgid "Bottom Left"
-msgstr "नीचे बाएँ"
+msgstr "तली छोड़ें"
 
-#: admin/settings.php:964
+#: admin/settings.php:1180
 msgid "Bottom Right"
 msgstr "नीचे दाएं"
 
-#: admin/settings.php:1571
+#: admin/settings.php:1857
 msgid "Bottom Right (Recommended)"
-msgstr ""
+msgstr "नीचे दाएँ (अनुशंसित)"
 
-#: includes/global-settings.php:520
-msgid "Bouncing Cubes"
-msgstr ""
+#: admin/settings.php:1199
+msgid "Bounce In [PRO]"
+msgstr "[प्रो] में उछाल"
 
-#: includes/global-settings.php:732
+#: includes/global-settings.php:766
+msgid "Bouncing Cubes (PRO)"
+msgstr "उछलते हुए क्यूब्स (प्रो)"
+
+#: admin/settings.php:819
+msgid "Boxed (Container)"
+msgstr "बॉक्सिंग (कंटेनर)"
+
+#: includes/global-settings.php:932
 msgid "Brand Typography"
-msgstr ""
+msgstr "ब्रांड टाइपोग्राफी"
 
-#: includes/global-settings.php:1030
+#: admin/settings.php:2024 admin/upgrade-to-pro.php:142
+msgid "Breathe cinematic life into static images with smooth pan-and-zoom motion effects, selectable intensity (Subtle, Medium, Dramatic), and custom durations."
+msgstr "सहज पैन-एंड-ज़ूम मोशन प्रभाव, चयन योग्य तीव्रता (सूक्ष्म, मध्यम, नाटकीय) और कस्टम अवधि के साथ स्थिर छवियों में सिनेमाई जीवन का संचार करें।"
+
+#: includes/global-settings.php:951
+msgid "Browse"
+msgstr "ब्राउज़"
+
+#: includes/global-settings.php:1174
 msgid "Browse File"
-msgstr ""
+msgstr "फाइल खोजो"
 
-#: includes/global-settings.php:781
-msgid "Built-in Accessibility Presets"
-msgstr ""
+#: admin/settings.php:1925 admin/upgrade-to-pro.php:43
+msgid "Built for photographers, agencies, and online stores who need peak performance, security, and aesthetics."
+msgstr "फ़ोटोग्राफ़रों, एजेंसियों और ऑनलाइन स्टोरों के लिए बनाया गया है जिन्हें चरम प्रदर्शन, सुरक्षा और सौंदर्यशास्त्र की आवश्यकता होती है।"
 
 #: includes/docs.php:472
 msgid "Built-in support for OpenDyslexic (weighted bottoms prevent letter flipping), Atkinson Hyperlegible (Braille Institute high-contrast font), Lexend (scientifically tuned reading fluency), and Comic Neue."
-msgstr ""
+msgstr "ओपनडिस्लेक्सिक (भारित बॉटम्स अक्षरों को पलटने से रोकते हैं), एटकिंसन हाइपरलेजिबल (ब्रेल इंस्टीट्यूट हाई-कंट्रास्ट फॉन्ट), लेक्सेंड (वैज्ञानिक रूप से ट्यून किए गए पढ़ने के प्रवाह), और कॉमिक न्यू के लिए अंतर्निहित समर्थन।"
 
 #: includes/docs.php:316
 msgid "Bulk Management:"
-msgstr ""
+msgstr "थोक प्रबंधन:"
 
-#: admin/settings.php:152
+#: admin/settings.php:166
 msgid "Bulk Select"
-msgstr ""
+msgstr "थोक चयन"
 
-#: admin/settings.php:159
-msgid "Bulk Watermark..."
-msgstr ""
-
-#: admin/settings.php:1360
+#: admin/settings.php:1558
 msgid "Bullet Color"
-msgstr ""
+msgstr "गोली का रंग"
 
-#: admin/settings.php:1690
+#: admin/settings.php:2441
 msgid "Bullet List"
-msgstr ""
+msgstr "बुलेट सूची"
 
-#: admin/settings.php:1461
+#: admin/settings.php:1747
 msgid "Burn permanent, high-quality text or graphic logo watermarks directly into your slider images with server-side caching."
-msgstr ""
+msgstr "सर्वर-साइड कैशिंग के साथ स्थायी, उच्च गुणवत्ता वाले टेक्स्ट या ग्राफ़िक लोगो वॉटरमार्क को सीधे अपनी स्लाइडर छवियों में बर्न करें।"
 
-#: admin/settings.php:1077
+#: admin/settings.php:1289
 msgid "Button & Link Colors"
-msgstr ""
+msgstr "बटन और लिंक रंग"
 
-#: admin/settings.php:1083
+#: admin/settings.php:1295
 msgid "Button Background / Link Color"
-msgstr ""
+msgstr "बटन पृष्ठभूमि/लिंक रंग"
 
-#: admin/settings.php:1730
-msgid "Button Style"
-msgstr ""
-
-#: admin/settings.php:1719
-msgid "Button Text"
-msgstr ""
-
-#: admin/settings.php:1091
+#: admin/settings.php:1303
 msgid "Button Text Color"
-msgstr ""
+msgstr "बटन पाठ का रंग"
 
-#: admin/settings.php:1723
-msgid "Button URL"
-msgstr ""
-
-#: includes/global-settings.php:654
-msgid "CSS written here applies site-wide to all Ultimate Responsive Image Slider instances. You do not need &lt;style&gt; tags."
-msgstr ""
-
-#: includes/docs.php:583
-msgid "CTA Clicks & CTR:"
-msgstr ""
-
-#: includes/analytics.php:817
-msgid "CTA buttons & slide links"
-msgstr ""
-
-#: includes/analytics.php:872
-msgid "CTR"
-msgstr ""
-
-#: includes/docs.php:583
+#: includes/docs.php:578
 msgid "Calculates real Click-Through Rates (CTR %) on your Read More and Call To Action buttons to help you identify your highest-converting sliders."
-msgstr ""
+msgstr "आपके उच्चतम-रूपांतरित स्लाइडर्स की पहचान करने में मदद करने के लिए आपके अधिक पढ़ें और कॉल टू एक्शन बटन पर वास्तविक क्लिक-थ्रू दरों (सीटीआर%) की गणना करता है।"
 
 #: includes/docs.php:416
 msgid "Call To Action (CTA) Button:"
-msgstr ""
+msgstr "कॉल टू एक्शन (सीटीए) बटन:"
 
-#: admin/settings.php:1712
-msgid "Call-To-Action (CTA) Button"
-msgstr ""
+#: admin/settings.php:2228 admin/upgrade-to-pro.php:346
+msgid "Call-to-Action (CTA) Slide Buttons (5 Styles & Colors)"
+msgstr "कॉल-टू-एक्शन (सीटीए) स्लाइड बटन (5 शैलियाँ और रंग)"
 
-#: includes/docs.php:550
+#: admin/settings.php:3519 includes/global-settings.php:1550 init.php:824
+msgid "Cancel"
+msgstr "रद्द करना"
+
+#: includes/docs.php:545
 msgid "Capability"
-msgstr ""
+msgstr "क्षमता"
 
 #: includes/docs.php:414
 msgid "Caption Alignment:"
-msgstr ""
+msgstr "कैप्शन संरेखण:"
 
-#: includes/docs.php:485
+#: includes/docs.php:481
 msgid "Caption Colors:"
-msgstr ""
+msgstr "कैप्शन रंग:"
 
-#: admin/settings.php:951
+#: admin/settings.php:1167
 msgid "Caption Position"
-msgstr ""
+msgstr "कैप्शन स्थिति"
 
-#: admin/settings.php:1218
+#: admin/settings.php:1434
 msgid "Caret"
-msgstr ""
+msgstr "कैरट"
 
-#: admin/settings.php:960
+#: includes/dynamic-source.php:43
+msgid "Categories (Pro)"
+msgstr "श्रेणियाँ (प्रो)"
+
+#: admin/settings.php:1176
 msgid "Center"
-msgstr ""
+msgstr "केंद्र"
 
-#: admin/settings.php:1574
+#: admin/settings.php:1860
 msgid "Center (Maximum Security)"
-msgstr ""
+msgstr "केंद्र (अधिकतम सुरक्षा)"
 
-#: includes/docs.php:542
-msgid "Central repository for custom CSS rules loaded site-wide on all sliders."
-msgstr ""
-
-#: init.php:521
+#: init.php:444
 msgid "Check Live Preview"
-msgstr ""
+msgstr "लाइव पूर्वावलोकन जांचें"
 
-#: admin/settings.php:1213
+#: admin/settings.php:1428
 msgid "Chevron"
-msgstr ""
+msgstr "शहतीर"
 
 #: includes/docs.php:381
 msgid "Choose 100% fluid responsive, custom pixel width (e.g. 1100px), or Full Width bleed. Height can be custom fixed pixels or auto-proportional."
-msgstr ""
+msgstr "100% फ़्लूइड रिस्पॉन्सिव, कस्टम पिक्सेल चौड़ाई (जैसे 1100px), या पूर्ण चौड़ाई ब्लीड चुनें। ऊँचाई कस्टम निश्चित पिक्सेल या ऑटो-आनुपातिक हो सकती है।"
 
-#: includes/docs.php:324
-msgid "Choose Posts, Pages, WooCommerce Products, or custom post types (Portfolio, Events, etc.)."
-msgstr ""
+#: includes/global-settings.php:1167
+msgid "Choose a JSON file or drag it here"
+msgstr "कोई JSON फ़ाइल चुनें या उसे यहां खींचें"
 
-#: includes/elementor-widget.php:108
-msgid "Choose Slider"
-msgstr ""
-
-#: includes/global-settings.php:1026
-msgid "Choose a JSON file to import"
-msgstr ""
-
-#: admin/settings.php:522
+#: admin/settings.php:547
 msgid "Choose an instant visual aesthetic theme for your slider."
-msgstr ""
+msgstr "अपने स्लाइडर के लिए तत्काल दृश्य सौंदर्य विषय चुनें।"
 
 #: includes/docs.php:415
 msgid "Choose animation direction for titles and descriptions entering the frame (Up, Down, Left, or Right)."
-msgstr ""
+msgstr "फ़्रेम में प्रवेश करने वाले शीर्षकों और विवरणों के लिए एनीमेशन दिशा चुनें (ऊपर, नीचे, बाएँ या दाएँ)।"
 
 #: includes/docs.php:369
 msgid "Choose between Disabled, Autoplay Always, or Autoplay with Pause on Hover (recommended for accessibility)."
-msgstr ""
+msgstr "अक्षम, ऑटोप्ले ऑलवेज़, या होवर पर पॉज़ के साथ ऑटोप्ले (एक्सेसिबिलिटी के लिए अनुशंसित) के बीच चुनें।"
 
-#: includes/docs.php:498
+#: includes/docs.php:494
 msgid "Choose between FancyBox (classic, lightweight) or LightGallery (modern, mobile-optimized with pinch-to-zoom and thumbnail strip)."
-msgstr ""
+msgstr "फैंसीबॉक्स (क्लासिक, लाइटवेट) या लाइटगैलरी (आधुनिक, पिंच-टू-ज़ूम और थंबनेल स्ट्रिप के साथ मोबाइल-अनुकूलित) के बीच चुनें।"
 
-#: admin/settings.php:820
+#: admin/settings.php:940
 msgid "Choose how slide images scale to fit the slider dimensions."
-msgstr ""
+msgstr "चुनें कि स्लाइड छवियों का स्केल स्लाइडर आयामों में फिट होने के लिए कैसा है।"
 
-#: admin/settings.php:593
+#: admin/settings.php:627
 msgid "Choose how slides are ordered."
-msgstr ""
+msgstr "चुनें कि स्लाइडों को कैसे ऑर्डर किया जाए।"
 
-#: admin/settings.php:1205
+#: admin/settings.php:812
+msgid "Choose how the slider expands across the page: inside your theme container, edge-to-edge full width, or full window."
+msgstr "चुनें कि स्लाइडर पूरे पृष्ठ पर कैसे फैलता है: आपके थीम कंटेनर के अंदर, किनारे से किनारे तक पूरी चौड़ाई, या पूरी विंडो।"
+
+#: admin/settings.php:897
+msgid "Choose how the slider height adapts on different screens and devices."
+msgstr "चुनें कि स्लाइडर की ऊंचाई विभिन्न स्क्रीन और डिवाइस पर कैसे अनुकूलित होती है।"
+
+#: includes/docs.php:324
+msgid "Choose Posts, Pages, WooCommerce Products, or custom post types (Portfolio, Events, etc.)."
+msgstr "पोस्ट, पेज, WooCommerce उत्पाद, या कस्टम पोस्ट प्रकार (पोर्टफोलियो, इवेंट, आदि) चुनें।"
+
+#: includes/elementor-widget.php:96
+msgid "Choose Slider"
+msgstr "स्लाइडर चुनें"
+
+#: admin/settings.php:1420
 msgid "Choose the icon style for previous and next navigation arrows."
-msgstr ""
+msgstr "पिछले और अगले नेविगेशन तीरों के लिए आइकन शैली चुनें।"
 
-#: admin/settings.php:1056
+#: admin/settings.php:1259
 msgid "Choose the shape and design for action buttons and links."
-msgstr ""
+msgstr "एक्शन बटन और लिंक के लिए आकार और डिज़ाइन चुनें।"
 
-#: admin/settings.php:1324
+#: admin/settings.php:1614
 msgid "Choose what content to display inside navigation boxes in Layout 5."
-msgstr ""
+msgstr "लेआउट 5 में नेविगेशन बॉक्स के अंदर कौन सी सामग्री प्रदर्शित करनी है उसे चुनें।"
 
-#: admin/settings.php:1566
+#: admin/settings.php:1852
 msgid "Choose where the watermark appears on the image (7 precision anchor positions)."
-msgstr ""
+msgstr "चुनें कि छवि पर वॉटरमार्क कहाँ दिखाई देता है (7 सटीक एंकर स्थिति)।"
 
 #: includes/docs.php:417
 msgid "Choose whether clicking the slide opens the link on the entire slide image or only when clicking the CTA button."
-msgstr ""
+msgstr "चुनें कि क्या स्लाइड पर क्लिक करने से संपूर्ण स्लाइड छवि पर लिंक खुलता है या केवल CTA बटन पर क्लिक करने पर।"
 
-#: admin/settings.php:1491
+#: admin/settings.php:1777
 msgid "Choose whether to stamp custom copyright text or a graphic PNG logo watermark."
-msgstr ""
+msgstr "चुनें कि कस्टम कॉपीराइट टेक्स्ट पर मुहर लगानी है या ग्राफ़िक पीएनजी लोगो वॉटरमार्क पर।"
 
-#: admin/settings.php:120
+#: admin/settings.php:134
 msgid "Choose whether your slides are manually uploaded images or dynamically populated from WordPress content."
-msgstr ""
+msgstr "चुनें कि क्या आपकी स्लाइड मैन्युअल रूप से अपलोड की गई छवियां हैं या वर्डप्रेस सामग्री से गतिशील रूप से पॉप्युलेट की गई हैं।"
 
-#: admin/settings.php:683
+#: admin/settings.php:706
 msgid "Choose which image size WordPress loads. Using \"Large\" significantly improves page speed for high-resolution uploads."
-msgstr ""
+msgstr "चुनें कि वर्डप्रेस किस आकार की छवि लोड करता है। \"बड़े\" का उपयोग करने से उच्च-रिज़ॉल्यूशन अपलोड के लिए पृष्ठ गति में उल्लेखनीय सुधार होता है।"
 
 #: includes/docs.php:216
 msgid "Choose your slider from the popup list and click \"Insert Selected Shortcode\"."
-msgstr ""
+msgstr "पॉपअप सूची से अपना स्लाइडर चुनें और \"चयनित शॉर्टकोड डालें\" पर क्लिक करें।"
 
-#: admin/settings.php:1191
+#: admin/settings.php:723
+msgid "Cinematic slow pan and zoom animation on active slide images."
+msgstr "सक्रिय स्लाइड छवियों पर सिनेमाई धीमा पैन और ज़ूम एनीमेशन।"
+
+#: admin/settings.php:1406
 msgid "Circle"
-msgstr "वृत्त"
+msgstr "घेरा"
 
-#: admin/settings.php:1158
+#: admin/settings.php:1372
 msgid "Circle Bullets"
-msgstr ""
+msgstr "गोला गोलियाँ"
+
+#: admin/settings.php:556
+msgid "Classic clean styling"
+msgstr "क्लासिक साफ़ स्टाइल"
 
 #: includes/docs.php:212
 msgid "Classic Editor & TinyMCE"
-msgstr ""
+msgstr "क्लासिक संपादक और टाइनीएमसीई"
 
 #: includes/docs.php:290
 msgid "Classic Hero Slider with Image Thumbnails Below"
-msgstr ""
+msgstr "नीचे छवि थंबनेल के साथ क्लासिक हीरो स्लाइडर"
 
-#: admin/settings.php:531
-msgid "Classic clean styling"
-msgstr ""
-
-#: admin/settings.php:490
+#: admin/settings.php:504
 msgid "Classic responsive slider with horizontal bottom thumbnails"
-msgstr ""
+msgstr "क्षैतिज निचले थंबनेल के साथ क्लासिक प्रतिक्रियाशील स्लाइडर"
 
-#: admin/settings.php:541
+#: admin/settings.php:568
 msgid "Clean monochrome lines"
-msgstr ""
-
-#: includes/analytics.php:777
-msgid "Clear Filter"
-msgstr ""
-
-#: includes/analytics.php:776
-msgid "Clear active filters"
-msgstr ""
+msgstr "साफ मोनोक्रोम लाइनें"
 
 #: includes/docs.php:90
 msgid "Clear search"
-msgstr ""
+msgstr "स्पष्ट खोज"
 
 #: includes/docs.php:151
 msgid "Click \"Add New Image Slider\" in the admin menu and give your slider a title."
-msgstr ""
+msgstr "व्यवस्थापक मेनू में \"नया छवि स्लाइडर जोड़ें\" पर क्लिक करें और अपने स्लाइडर को एक शीर्षक दें।"
 
 #: includes/docs.php:316
 msgid "Click \"Bulk Select\" in the toolbar to select all, invert selection, and delete multiple slides at once."
-msgstr ""
+msgstr "सभी का चयन करने, चयन को उल्टा करने और एक साथ कई स्लाइड्स को हटाने के लिए टूलबार में \"बल्क सेलेक्ट\" पर क्लिक करें।"
 
-#: includes/docs.php:526
+#: includes/docs.php:522
 msgid "Click \"Purge Watermark Cache\" whenever you change your logo or font size to instantly regenerate all watermarked images."
-msgstr ""
+msgstr "जब भी आप सभी वॉटरमार्क वाली छवियों को तुरंत पुनर्जीवित करने के लिए अपना लोगो या फ़ॉन्ट आकार बदलते हैं तो \"पर्ज वॉटरमार्क कैश\" पर क्लिक करें।"
 
-#: includes/analytics.php:825
-msgid "Click Engagement (CTR)"
-msgstr ""
-
-#: admin/settings.php:1666
+#: admin/settings.php:2417
 msgid "Click Fetch Thumbnail to download the YouTube/Vimeo cover, or Revert to restore your original uploaded image."
-msgstr ""
+msgstr "YouTube/Vimeo कवर डाउनलोड करने के लिए फ़ेच थंबनेल पर क्लिक करें, या अपनी मूल अपलोड की गई छवि को पुनर्स्थापित करने के लिए वापस लौटें।"
 
 #: includes/docs.php:215
 msgid "Click the \"Add Slider\" button located directly above the visual editor toolbar."
-msgstr ""
+msgstr "विज़ुअल एडिटर टूलबार के ठीक ऊपर स्थित \"स्लाइडर जोड़ें\" बटन पर क्लिक करें।"
 
 #: includes/docs.php:188
 msgid "Click the (+) Block Inserter and search for \"Ultimate Responsive Image Slider\" (or type /urisp)."
-msgstr ""
+msgstr "(+) ब्लॉक इंसर्टर पर क्लिक करें और \"अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर\" खोजें (या /urisp टाइप करें)।"
 
 #: includes/docs.php:190
 msgid "Click the Edit button in the block toolbar or inspector to quickly modify the slider settings."
-msgstr ""
+msgstr "स्लाइडर सेटिंग्स को शीघ्रता से संशोधित करने के लिए ब्लॉक टूलबार या इंस्पेक्टर में संपादन बटन पर क्लिक करें।"
 
-#: init.php:396 init.php:400
+#: init.php:312 init.php:316
 msgid "Click to Live Preview"
-msgstr ""
+msgstr "लाइव पूर्वावलोकन के लिए क्लिक करें"
 
-#: admin/settings.php:806
-msgid "Click to apply recommended dimensions for this layout"
-msgstr ""
-
-#: includes/analytics.php:871
-msgid "Clicks"
-msgstr ""
-
-#: includes/analytics.php:827
-msgid "Clicks per 100 impressions"
-msgstr ""
-
-#: includes/class-urisp-fonts.php:115
-msgid "Clinically proven to enhance reading rate and visual tracking."
-msgstr ""
-
-#: admin/settings.php:1002
+#: admin/settings.php:1209
 msgid "Colors & Background Opacity"
-msgstr ""
+msgstr "रंग और पृष्ठभूमि अस्पष्टता"
 
 #: includes/docs.php:112
 msgid "Colors & Typography"
-msgstr ""
+msgstr "रंग और टाइपोग्राफी"
 
 #: includes/docs.php:462
 msgid "Colors, Typography, Custom Fonts & Accessibility Presets"
-msgstr ""
+msgstr "रंग, टाइपोग्राफी, कस्टम फ़ॉन्ट और एक्सेसिबिलिटी प्रीसेट"
 
-#: admin/settings.php:351
+#: admin/settings.php:365
 msgid "Comma-separated category or term slugs/IDs to filter by (leave blank for all)."
-msgstr ""
+msgstr "फ़िल्टर करने के लिए अल्पविराम से अलग की गई श्रेणी या शब्द स्लग/आईडी (सभी के लिए खाली छोड़ें)।"
 
 #: includes/docs.php:122
 msgid "Community & Support"
-msgstr ""
+msgstr "समुदाय का समर्थन"
+
+#: admin/settings.php:2322 admin/upgrade-to-pro.php:440
+msgid "Community Forums"
+msgstr "सामुदायिक मंच"
+
+#: admin/settings.php:2051 admin/upgrade-to-pro.php:169
+msgid "Compare side-by-side what is included in the Free version versus the full Pro edition."
+msgstr "मुफ़्त संस्करण बनाम पूर्ण प्रो संस्करण में क्या शामिल है, इसकी साथ-साथ तुलना करें।"
 
 #: includes/docs.php:61
 msgid "Comprehensive user guide and detailed configuration reference for all slider layouts, settings, and features."
-msgstr ""
+msgstr "सभी स्लाइडर लेआउट, सेटिंग्स और सुविधाओं के लिए व्यापक उपयोगकर्ता मार्गदर्शिका और विस्तृत कॉन्फ़िगरेशन संदर्भ।"
 
-#: includes/docs.php:541
+#: includes/docs.php:537
 msgid "Conditional Loading:"
-msgstr ""
+msgstr "सशर्त लोड हो रहा है:"
 
-#: init.php:124
+#: init.php:170
 msgid "Configuration error: Slider AJAX parameters are not loaded."
-msgstr ""
+msgstr "कॉन्फ़िगरेशन त्रुटि: स्लाइडर AJAX पैरामीटर लोड नहीं किए गए हैं।"
 
-#: init.php:469
-msgid "Configure Setting"
-msgstr "स्लाइडर शोर्ट लिए सेटिंग्स कॉन्फ़िगर"
+#: admin/settings.php:848
+msgid "Configure base width and height (Recommended: 480×320 px for Layout 2)."
+msgstr "आधार चौड़ाई और ऊंचाई कॉन्फ़िगर करें (अनुशंसित: लेआउट 2 के लिए 480×320 px)।"
+
+#: admin/settings.php:850
+msgid "Configure base width and height. In Full Width mode, this defines the aspect ratio so height scales proportionally on all screens with zero blank spaces."
+msgstr "आधार चौड़ाई और ऊंचाई कॉन्फ़िगर करें. पूर्ण चौड़ाई मोड में, यह पहलू अनुपात को परिभाषित करता है ताकि शून्य रिक्त स्थान वाले सभी स्क्रीन पर ऊंचाई आनुपातिक रूप से मापी जा सके।"
 
 #: includes/docs.php:416
 msgid "Configure button style (Filled, Outline, Minimal), button background color, text color, and hover states."
-msgstr ""
+msgstr "बटन शैली (भरा हुआ, रूपरेखा, न्यूनतम), बटन पृष्ठभूमि रंग, टेक्स्ट रंग और होवर स्थिति कॉन्फ़िगर करें।"
 
-#: admin/settings.php:1007
+#: admin/settings.php:1214
 msgid "Configure colors for the title and description text."
-msgstr ""
+msgstr "शीर्षक और विवरण पाठ के लिए रंग कॉन्फ़िगर करें."
 
-#: includes/defaults.php:507
+#: includes/defaults.php:738
 msgid "Configure global plugin settings and perform import/export."
-msgstr ""
+msgstr "वैश्विक प्लगइन सेटिंग्स कॉन्फ़िगर करें और आयात/निर्यात करें।"
 
-#: admin/settings.php:1110
+#: admin/settings.php:1322
 msgid "Configure how custom slide links are displayed (uses the button style & colors above)."
-msgstr ""
+msgstr "कॉन्फ़िगर करें कि कस्टम स्लाइड लिंक कैसे प्रदर्शित होते हैं (उपरोक्त बटन शैली और रंगों का उपयोग करता है)।"
 
-#: includes/global-settings.php:394
+#: init.php:388
+msgid "Configure Setting"
+msgstr "सेटिंग कॉन्फ़िगर करें"
+
+#: includes/global-settings.php:549
 msgid "Configure site-wide loading behaviors, spinner designs, custom CSS, accessible dyslexia fonts, and manage selective slider backups."
-msgstr ""
+msgstr "साइट-व्यापी लोडिंग व्यवहार, स्पिनर डिज़ाइन, कस्टम सीएसएस, सुलभ डिस्लेक्सिया फ़ॉन्ट कॉन्फ़िगर करें और चयनात्मक स्लाइडर बैकअप प्रबंधित करें।"
 
 #: includes/docs.php:452
 msgid "Configure swipe distance threshold in pixels for mobile swipe sensitivity (default 50px)."
-msgstr ""
+msgstr "मोबाइल स्वाइप संवेदनशीलता के लिए स्वाइप दूरी सीमा को पिक्सेल में कॉन्फ़िगर करें (डिफ़ॉल्ट 50px)।"
 
-#: admin/settings.php:574
+#: admin/settings.php:608
 msgid "Configure the slideshow auto-advance behavior."
-msgstr ""
+msgstr "स्लाइड शो ऑटो-एडवांस व्यवहार कॉन्फ़िगर करें।"
 
-#: admin/settings.php:1050
+#: admin/settings.php:1253
 msgid "Configure unified button and link styling for Call-To-Action buttons and Read More links across all slides."
-msgstr ""
+msgstr "सभी स्लाइडों में कॉल-टू-एक्शन बटन और अधिक पढ़ें लिंक के लिए एकीकृत बटन और लिंक स्टाइल कॉन्फ़िगर करें।"
 
-#: admin/settings.php:788 admin/settings.php:1865
+#: admin/settings.php:2609
 msgid "Configure width and height (Recommended size: 1280x720 px)."
-msgstr ""
+msgstr "चौड़ाई और ऊंचाई कॉन्फ़िगर करें (अनुशंसित आकार: 1280x720 px)।"
 
-#: admin/settings.php:786 admin/settings.php:1862
+#: admin/settings.php:2606
 msgid "Configure width and height (Recommended size: 480x320 px for Layout 2)."
-msgstr ""
+msgstr "चौड़ाई और ऊंचाई कॉन्फ़िगर करें (अनुशंसित आकार: लेआउट 2 के लिए 480x320 px)।"
 
 #: includes/docs.php:71 includes/docs.php:131
 msgid "Contact Page"
-msgstr ""
+msgstr "संपर्क पृष्ठ"
 
-#: admin/settings.php:825
+#: admin/settings.php:945
 msgid "Contain (Fit Inside)"
-msgstr ""
+msgstr "शामिल (अंदर फिट)"
 
-#: admin/settings.php:310
+#: admin/settings.php:324
 msgid "Content Post Type"
-msgstr ""
+msgstr "सामग्री पोस्ट प्रकार"
 
-#: admin/settings.php:61
+#: admin/settings.php:70
 msgid "Content Source"
-msgstr ""
+msgstr "विषय - वस्तु का स्रोत"
 
 #: includes/docs.php:107
 msgid "Content Sources & Media"
-msgstr ""
+msgstr "सामग्री स्रोत और मीडिया"
 
 #: includes/docs.php:310
 msgid "Content Sources (Manual vs Dynamic)"
-msgstr ""
+msgstr "सामग्री स्रोत (मैन्युअल बनाम डायनामिक)"
 
 #: includes/docs.php:429
 msgid "Control"
-msgstr ""
+msgstr "नियंत्रण"
 
-#: admin/settings.php:1343
+#: admin/settings.php:1541
 msgid "Control Colors"
-msgstr ""
+msgstr "रंगों को नियंत्रित करें"
 
-#: includes/docs.php:487
+#: includes/docs.php:483
 msgid "Control Colors:"
-msgstr ""
+msgstr "नियंत्रण रंग:"
 
-#: admin/settings.php:1585
+#: admin/settings.php:1136
+msgid "Control whether the caption box appears on mobile screens or narrow sidebar/footer widgets, and set custom font sizes."
+msgstr "नियंत्रित करें कि कैप्शन बॉक्स मोबाइल स्क्रीन या संकीर्ण साइडबार/फ़ुटर विजेट में दिखाई दे या नहीं, और कस्टम फ़ॉन्ट आकार सेट करें।"
+
+#: admin/settings.php:1103
+msgid "Control whether the caption box appears on tablets and set custom tablet font sizes."
+msgstr "नियंत्रित करें कि कैप्शन बॉक्स टैबलेट पर दिखाई दे या नहीं और कस्टम टैबलेट फ़ॉन्ट आकार सेट करें।"
+
+#: admin/settings.php:1871
 msgid "Controls watermark transparency (10% faint watermark to 100% solid watermark)."
-msgstr ""
+msgstr "वॉटरमार्क पारदर्शिता को नियंत्रित करता है (10% फीका वॉटरमार्क से 100% ठोस वॉटरमार्क)।"
 
-#: init.php:636
+#: init.php:578 init.php:580
 msgid "Copied!"
-msgstr ""
+msgstr "नकल की गई!"
 
-#: init.php:410 init.php:848 init.php:862
+#: init.php:326 init.php:861 init.php:875
 msgid "Copy"
-msgstr ""
+msgstr "प्रतिलिपि"
 
-#: init.php:862
+#: init.php:875
 msgid "Copy PHP Code"
-msgstr ""
+msgstr "PHP कोड कॉपी करें"
 
-#: init.php:848
+#: init.php:861
 msgid "Copy Shortcode"
-msgstr ""
+msgstr "शॉर्टकोड कॉपी करें"
 
-#: init.php:470
-msgid "Copy Slider Shortcode"
-msgstr "स्लाइडर शोर्ट कॉपी करें"
-
-#: init.php:410
+#: init.php:326
 msgid "Copy shortcode to clipboard"
-msgstr ""
+msgstr "शॉर्टकोड को क्लिपबोर्ड पर कॉपी करें"
+
+#: init.php:389
+msgid "Copy Slider Shortcode"
+msgstr "स्लाइडर शोर्टकोड कॉपी करें"
 
 #: includes/docs.php:166
 msgid "Copy the generated shortcode [URISP id=XXX] or use the Gutenberg block / Elementor widget."
-msgstr ""
+msgstr "जेनरेट किए गए शॉर्टकोड[URISP id=XXX]को कॉपी करें या गुटेनबर्ग ब्लॉक/एलिमेंटर विजेट का उपयोग करें।"
 
-#: admin/settings.php:2391
+#: admin/settings.php:3190
 msgid "Could not connect to Vimeo."
-msgstr ""
+msgstr "Vimeo से कनेक्ट नहीं हो सका."
 
-#: init.php:1248
-msgid "Could not find or fetch a cover thumbnail for this video URL. Please ensure it is a public YouTube or Vimeo video."
-msgstr ""
-
-#: admin/settings.php:2386
+#: admin/settings.php:3185
 msgid "Could not retrieve Vimeo thumbnail."
-msgstr ""
+msgstr "Vimeo थंबनेल पुनर्प्राप्त नहीं किया जा सका."
 
-#: admin/settings.php:824
+#: admin/settings.php:944
 msgid "Cover (Fill Container)"
-msgstr ""
+msgstr "कवर (कंटेनर भरें)"
 
-#: init.php:1349
+#. translators: %s: Video provider name
+#: init.php:1321
 msgid "Cover thumbnail fetched from %s!"
-msgstr ""
+msgstr "कवर थंबनेल %s से प्राप्त किया गया!"
 
-#: admin/settings.php:2418
+#: admin/settings.php:3217
 msgid "Cover thumbnail loaded from"
-msgstr ""
-
-#: includes/docs.php:75
-msgid "Create New Slider"
-msgstr ""
+msgstr "कवर थंबनेल से लोड किया गया"
 
 #: includes/docs.php:150
 msgid "Create a Slider"
-msgstr ""
+msgstr "एक स्लाइडर बनाएं"
 
-#: includes/defaults.php:499
+#: includes/docs.php:75
+msgid "Create New Slider"
+msgstr "नया स्लाइडर बनाएं"
+
+#: includes/defaults.php:730
 msgid "Create, edit, clone, and delete image sliders."
-msgstr ""
+msgstr "छवि स्लाइडर बनाएं, संपादित करें, क्लोन करें और हटाएं।"
 
-#: admin/settings.php:1194
+#: includes/docs.php:578
+msgid "CTA Clicks & CTR:"
+msgstr "सीटीए क्लिक और सीटीआर:"
+
+#: admin/settings.php:1409
 msgid "Curved"
-msgstr ""
+msgstr "मुड़ा हुआ"
 
-#: includes/global-settings.php:410
+#: includes/global-settings.php:565
 msgid "Custom & Dyslexia Fonts"
-msgstr ""
+msgstr "कस्टम एवं डिस्लेक्सिया फ़ॉन्ट्स"
 
-#: includes/docs.php:605
-msgid "Custom CSS Target Selectors"
-msgstr ""
+#: admin/settings.php:2257 admin/upgrade-to-pro.php:375
+msgid "Custom Brand Font Uploader (.woff2, .ttf, .otf)"
+msgstr "कस्टम ब्रांड फ़ॉन्ट अपलोडर (.woff2, .ttf, .otf)"
+
+#: includes/global-settings.php:911
+msgid "Custom Brand Font Uploads & Dyslexia Accessibility Library"
+msgstr "कस्टम ब्रांड फ़ॉन्ट अपलोड और डिस्लेक्सिया एक्सेसिबिलिटी लाइब्रेरी"
+
+#: admin/settings.php:1048
+msgid "Custom font upload is a Pro feature - upgrade to unlock"
+msgstr "कस्टम फ़ॉन्ट अपलोड एक प्रो सुविधा है - अनलॉक करने के लिए अपग्रेड करें"
 
 #: includes/docs.php:467
 msgid "Custom Font Uploads"
-msgstr ""
+msgstr "कस्टम फ़ॉन्ट अपलोड"
 
-#: includes/class-urisp-fonts.php:292
-msgid "Custom font \"%s\" saved successfully!"
-msgstr ""
+#: admin/settings.php:2008 admin/upgrade-to-pro.php:126
+msgid "Custom Fonts & Dyslexia Library"
+msgstr "कस्टम फ़ॉन्ट्स और डिस्लेक्सिया लाइब्रेरी"
 
-#: admin/settings.php:1078
+#: admin/settings.php:2319 admin/upgrade-to-pro.php:437
+msgid "Customer Support & Lifetime Updates"
+msgstr "ग्राहक सहायता और आजीवन अपडेट"
+
+#: admin/settings.php:1290
 msgid "Customize background, text, and hover states for buttons and links."
-msgstr ""
+msgstr "बटन और लिंक के लिए पृष्ठभूमि, टेक्स्ट और होवर स्थिति को अनुकूलित करें।"
 
-#: admin/settings.php:1344
+#: admin/settings.php:1542
 msgid "Customize the appearance of arrows, bullets, and thumbnail highlights."
-msgstr ""
+msgstr "तीरों, गोलियों और थंबनेल हाइलाइट्स की उपस्थिति को अनुकूलित करें।"
 
-#: includes/analytics.php:839
-msgid "Daily timeline across chosen date window"
-msgstr ""
+#: includes/global-settings.php:1020
+msgid "Data Migration & Backup"
+msgstr "डेटा माइग्रेशन और बैकअप"
 
-#: includes/global-settings.php:939 init.php:350
+#: init.php:266
 msgid "Date"
 msgstr "तारीख"
 
-#: includes/analytics.php:740
-msgid "Date Range:"
-msgstr ""
-
-#: includes/docs.php:480
-msgid "Dedicated syntax-highlighted CSS editor with bracket-matching, auto-formatting, and autocomplete to write rules that target specific slider elements with zero plugin conflicts."
-msgstr ""
-
-#: admin/settings.php:530
+#: admin/settings.php:555
 msgid "Default"
-msgstr ""
+msgstr "गलती करना"
 
-#: admin/settings.php:1759
-msgid "Default (Inherit from Slider Settings)"
-msgstr ""
-
-#: admin/settings.php:1055
+#: admin/settings.php:1258
 msgid "Default Button / Link Style"
-msgstr ""
+msgstr "डिफ़ॉल्ट बटन/लिंक शैली"
 
-#: admin/settings.php:2691
+#: admin/settings.php:2300 admin/upgrade-to-pro.php:418
+msgid "Default Only"
+msgstr "केवल डिफ़ॉल्ट"
+
+#: admin/settings.php:3386
 msgid "Default settings could not be loaded."
-msgstr ""
+msgstr "डिफ़ॉल्ट सेटिंग्स लोड नहीं की जा सकीं."
 
-#: includes/global-settings.php:480
+#: includes/global-settings.php:648
 msgid "Defer image downloads until slides scroll into view to increase initial page speed."
-msgstr ""
+msgstr "आरंभिक पृष्ठ गति बढ़ाने के लिए स्लाइड के दृश्य में स्क्रॉल होने तक छवि डाउनलोड को स्थगित करें।"
 
-#: includes/docs.php:540
+#: includes/docs.php:536
 msgid "Defers off-screen slide image loading until the slide approaches, saving mobile bandwidth and improving Google PageSpeed / Core Web Vitals."
-msgstr ""
+msgstr "स्लाइड के करीब आने तक ऑफ-स्क्रीन स्लाइड छवि लोडिंग को रोकता है, मोबाइल बैंडविड्थ को बचाता है और Google पेजस्पीड/कोर वेब वाइटल्स में सुधार करता है।"
 
 #: includes/docs.php:373
 msgid "Delay between automatic slide advances in milliseconds (e.g. 5000 = 5 seconds)."
-msgstr ""
+msgstr "मिलीसेकंड में स्वचालित स्लाइड प्रगति के बीच विलंब (जैसे 5000 = 5 सेकंड)।"
 
-#: admin/settings.php:633
+#: admin/settings.php:667
 msgid "Delay duration between automatic slide transitions."
-msgstr ""
+msgstr "स्वचालित स्लाइड ट्रांज़िशन के बीच विलंब की अवधि।"
 
-#: admin/settings.php:172
+#: init.php:823
+msgid "Delete"
+msgstr "मिटाना"
+
+#: admin/settings.php:179 init.php:822
 msgid "Delete All Slides"
-msgstr "सभी स्लाइड्स मिटायें"
+msgstr "सभी स्लाइड हटाएँ"
 
-#: includes/global-settings.php:870
-msgid "Delete Font"
-msgstr ""
-
-#: admin/settings.php:157
+#: admin/settings.php:171
 msgid "Delete Selected"
-msgstr ""
+msgstr "चयनित को हटाओ"
 
-#: admin/settings.php:227 init.php:902
+#: init.php:820
+msgid "Delete Selected Slides"
+msgstr "चयनित स्लाइड हटाएँ"
+
+#: admin/settings.php:229 init.php:917
 msgid "Delete slide"
-msgstr ""
+msgstr "स्लाइड हटाएँ"
 
-#: admin/settings.php:601
+#: init.php:818
+msgid "Delete Slide"
+msgstr "स्लाइड हटाएँ"
+
+#: admin/settings.php:1121 admin/settings.php:1154
+msgid "Desc:"
+msgstr "विवरण:"
+
+#: admin/settings.php:635
 msgid "Descending"
 msgstr "अवरोही"
 
-#: admin/settings.php:397
+#: admin/settings.php:411
 msgid "Descending (Newest first)"
-msgstr ""
+msgstr "अवरोही (नवीनतम पहले)"
 
-#: includes/docs.php:551
+#: includes/docs.php:546
 msgid "Description"
-msgstr ""
+msgstr "विवरण"
 
 #: includes/docs.php:363
 msgid "Description & Best Practices"
-msgstr ""
+msgstr "विवरण एवं सर्वोत्तम प्रथाएँ"
 
-#: admin/settings.php:1024
-msgid "Description BG Color"
-msgstr ""
-
-#: admin/settings.php:1020
+#: admin/settings.php:1223
 msgid "Description Color"
-msgstr ""
+msgstr "विवरण रंग"
 
-#: admin/settings.php:938
+#: admin/settings.php:1088
 msgid "Description Size:"
-msgstr ""
+msgstr "विवरण आकार:"
 
-#: admin/settings.php:986
-msgid "Description Transition Effect"
-msgstr "विवरण संक्रमण प्रभाव"
-
-#: admin/settings.php:156
+#: admin/settings.php:170
 msgid "Deselect All"
-msgstr ""
+msgstr "सबको अचयनित करो"
 
 #: includes/docs.php:435
 msgid "Detailed Navigation"
-msgstr ""
+msgstr "विस्तृत नेविगेशन"
 
-#: includes/class-urisp-fonts.php:108
-msgid "Developed by the Braille Institute to maximize contrast and letter distinction."
-msgstr ""
+#: includes/global-settings.php:987
+msgid "Developed for Braille Institute to dramatically maximize character distinguishability."
+msgstr "चरित्र विशिष्टता को नाटकीय रूप से अधिकतम करने के लिए ब्रेल संस्थान के लिए विकसित किया गया।"
 
 #: includes/docs.php:217
 msgid "Direct Paste:"
-msgstr ""
+msgstr "प्रत्यक्ष चिपकाएँ:"
 
-#: admin/settings.php:987
-msgid "Direction from which the slide description animates in."
-msgstr ""
+#: admin/settings.php:1188
+msgid "Direction from which the slide title and description animate in."
+msgstr "वह दिशा जिससे स्लाइड का शीर्षक और विवरण चेतन होता है।"
 
-#: admin/settings.php:972
-msgid "Direction from which the slide title animates in."
-msgstr ""
-
-#: admin/settings.php:1117
+#: admin/settings.php:1329
 msgid "Disable Link"
-msgstr ""
+msgstr "लिंक अक्षम करें"
 
-#: admin/settings.php:1761
-msgid "Disable Watermark (Never)"
-msgstr ""
+#: includes/analytics.php:44
+msgid "Discover which sliders perform best with real-time impression tracking, individual slide view metrics, link CTR analysis, interactive Chart.js growth curves, and CSV data exports."
+msgstr "जानें कि कौन से स्लाइडर वास्तविक समय इंप्रेशन ट्रैकिंग, व्यक्तिगत स्लाइड व्यू मेट्रिक्स, लिंक सीटीआर विश्लेषण, इंटरैक्टिव चार्ट.जेएस ग्रोथ कर्व्स और सीएसवी डेटा निर्यात के साथ सबसे अच्छा प्रदर्शन करते हैं।"
 
-#: admin/settings.php:102
+#: admin/settings.php:116
 msgid "Dismiss notice"
-msgstr ""
+msgstr "नोटिस खारिज करें"
 
-#: admin/settings.php:435
+#: admin/settings.php:449
 msgid "Display a highlighted \"Sale!\" badge on discounted products."
-msgstr ""
+msgstr "एक हाइलाइट किया हुआ \"बिक्री!\" प्रदर्शित करें रियायती उत्पादों पर बैज."
 
-#: admin/settings.php:445
+#: admin/settings.php:459
 msgid "Display an action button linking directly to the product cart action."
-msgstr ""
+msgstr "उत्पाद कार्ट कार्रवाई से सीधे लिंक करने वाला एक क्रिया बटन प्रदर्शित करें।"
 
-#: includes/global-settings.php:491
-msgid "Display an animated shimmer placeholder while slide images are downloading."
-msgstr ""
+#: includes/global-settings.php:734
+msgid "Display modern animated shimmer placeholders while slide images are downloading."
+msgstr "स्लाइड छवियां डाउनलोड करते समय आधुनिक एनिमेटेड शिमर प्लेसहोल्डर प्रदर्शित करें।"
 
-#: admin/settings.php:767
+#: admin/settings.php:795
 msgid "Display the individual slide description text."
-msgstr ""
+msgstr "व्यक्तिगत स्लाइड विवरण पाठ प्रदर्शित करें।"
 
-#: admin/settings.php:757
+#: admin/settings.php:784
 msgid "Display the individual slide title on top of the image."
-msgstr ""
+msgstr "छवि के शीर्ष पर व्यक्तिगत स्लाइड शीर्षक प्रदर्शित करें।"
 
-#: admin/settings.php:747
+#: admin/settings.php:773
 msgid "Display the main title above the slider."
-msgstr ""
+msgstr "स्लाइडर के ऊपर मुख्य शीर्षक प्रदर्शित करें।"
 
-#: admin/settings.php:425
+#: admin/settings.php:439
 msgid "Display the product price badge on the top corner of the slide."
-msgstr ""
+msgstr "स्लाइड के शीर्ष कोने पर उत्पाद मूल्य बैज प्रदर्शित करें।"
 
 #: includes/docs.php:296
 msgid "Displays an immersive horizontal filmstrip at the top/bottom where multiple slides are visible simultaneously with smooth continuous glide transitions."
-msgstr ""
+msgstr "ऊपर/नीचे एक इमर्सिव क्षैतिज फिल्मस्ट्रिप प्रदर्शित करता है जहां चिकनी निरंतर ग्लाइड संक्रमण के साथ कई स्लाइड एक साथ दिखाई देती हैं।"
 
 #: includes/docs.php:286
 msgid "Displays images in a dynamic masonry/grid photo album. When visitors click any image, a high-resolution Lightbox (FancyBox or LightGallery) opens with zoom, swipe, and thumbnail filmstrip preview."
-msgstr ""
+msgstr "एक गतिशील चिनाई/ग्रिड फोटो एलबम में छवियां प्रदर्शित करता है। जब विज़िटर किसी भी छवि पर क्लिक करते हैं, तो ज़ूम, स्वाइप और थंबनेल फिल्मस्ट्रिप पूर्वावलोकन के साथ एक उच्च-रिज़ॉल्यूशन लाइटबॉक्स (फैंसीबॉक्स या लाइटगैलरी) खुलता है।"
 
 #: includes/docs.php:203
 msgid "Divi Builder:"
-msgstr ""
+msgstr "दिवि बिल्डर:"
 
 #: includes/docs.php:23
 msgid "Documentation"
-msgstr ""
+msgstr "प्रलेखन"
 
 #: includes/docs.php:22
 msgid "Documentation & Guide"
-msgstr ""
+msgstr "दस्तावेज़ीकरण एवं मार्गदर्शिका"
 
-#: includes/global-settings.php:519
-msgid "Dots Wave"
-msgstr ""
+#: includes/global-settings.php:765
+msgid "Dots Wave (PRO)"
+msgstr "डॉट्स वेव (प्रो)"
 
 #: includes/docs.php:156
 msgid "Drag & drop photos, paste YouTube/Vimeo URLs, or select Dynamic WordPress Posts / WooCommerce Products."
-msgstr ""
+msgstr "फ़ोटो खींचें और छोड़ें, YouTube/Vimeo URL पेस्ट करें, या डायनामिक वर्डप्रेस पोस्ट/WooCommerce उत्पाद चुनें।"
 
 #: includes/docs.php:315
 msgid "Drag images directly into the upload area or click to open the WordPress Media Library."
-msgstr ""
+msgstr "छवियों को सीधे अपलोड क्षेत्र में खींचें या वर्डप्रेस मीडिया लाइब्रेरी खोलने के लिए क्लिक करें।"
 
 #: includes/docs.php:317
 msgid "Drag slides by their handle icon to rearrange their order."
-msgstr ""
+msgstr "उनके क्रम को पुनर्व्यवस्थित करने के लिए स्लाइडों को उनके हैंडल आइकन द्वारा खींचें।"
 
 #: includes/docs.php:264
-msgid "Drag the \"UR Image Slider\" widget into any column or section in Elementor."
-msgstr ""
+msgid "Drag the \"Ultimate Responsive Image Slider\" widget into any column or section in Elementor."
+msgstr "एलिमेंटर में किसी भी कॉलम या सेक्शन में \"अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर\" विजेट को खींचें।"
 
 #: includes/docs.php:315
 msgid "Drag-and-Drop Uploader:"
-msgstr ""
-
-#: admin/settings.php:707
-msgid "Dramatic (1.20x)"
-msgstr ""
+msgstr "खींचें और छोड़ें अपलोडर:"
 
 #: includes/docs.php:189
 msgid "Dropdown Selection:"
-msgstr ""
+msgstr "ड्रॉपडाउन चयन:"
 
-#: includes/global-settings.php:518
-msgid "Dual Ring"
-msgstr ""
+#: includes/global-settings.php:764
+msgid "Dual Ring (PRO)"
+msgstr "दोहरी रिंग (प्रो)"
 
 #: includes/docs.php:300
 msgid "Dual-Axis Carousel (Vertical / Horizontal Navigation)"
-msgstr ""
+msgstr "डुअल-एक्सिस हिंडोला (ऊर्ध्वाधर / क्षैतिज नेविगेशन)"
 
-#: includes/docs.php:508
+#: includes/docs.php:504
 msgid "Dual-Layer Watermark Protection Engine"
-msgstr ""
+msgstr "डुअल-लेयर वॉटरमार्क प्रोटेक्शन इंजन"
 
-#: init.php:156 init.php:367 init.php:457
+#: admin/settings.php:1730
+msgid "Dual-Layer Watermark Protection is a Pro Feature"
+msgstr "डुअल-लेयर वॉटरमार्क प्रोटेक्शन एक प्रो फीचर है"
+
+#: admin/settings.php:1966 admin/upgrade-to-pro.php:84
+msgid "Dual-Layer Watermarking"
+msgstr "दोहरी परत वॉटरमार्किंग"
+
+#: init.php:283 init.php:376 init.php:1356
 msgid "Duplicate"
-msgstr ""
+msgstr "डुप्लिकेट"
 
-#: admin/settings.php:171
-msgid "Duplicate Slider"
-msgstr ""
-
-#: init.php:455
+#: init.php:374
 msgid "Duplicate this slider in draft"
-msgstr ""
+msgstr "इस स्लाइडर को ड्राफ्ट में डुप्लिकेट करें"
 
-#: init.php:127
+#: init.php:173
 msgid "Duplicating..."
-msgstr ""
+msgstr "नकल हो रही है..."
 
-#: admin/settings.php:128
+#: admin/settings.php:142
 msgid "Dynamic Content"
-msgstr ""
+msgstr "गतिशील सामग्री"
+
+#: admin/settings.php:312
+msgid "Dynamic Content Query Settings"
+msgstr "गतिशील सामग्री क्वेरी सेटिंग्स"
 
 #: admin/settings.php:298
-msgid "Dynamic Content Query Settings"
-msgstr ""
+msgid "Dynamic Feeds & WooCommerce Integration is a Pro Feature"
+msgstr "डायनेमिक फ़ीड्स और WooCommerce इंटीग्रेशन एक प्रो फीचर है"
 
-#: admin/settings.php:372
+#: admin/settings.php:386
 msgid "Dynamic Order By"
-msgstr ""
+msgstr "गतिशील आदेश द्वारा"
 
-#: admin/settings.php:390
+#: admin/settings.php:404
 msgid "Dynamic Order Direction"
-msgstr ""
+msgstr "गतिशील आदेश दिशा"
+
+#: admin/settings.php:514
+msgid "Dynamic perspective carousel with multi-slide visible view"
+msgstr "मल्टी-स्लाइड दृश्यमान दृश्य के साथ गतिशील परिप्रेक्ष्य हिंडोला"
+
+#: admin/settings.php:2217 admin/upgrade-to-pro.php:335
+msgid "Dynamic Post Slider (Recent Posts, CPTs, Taxonomy)"
+msgstr "डायनामिक पोस्ट स्लाइडर (हालिया पोस्ट, सीपीटी, वर्गीकरण)"
 
 #: includes/docs.php:321
 msgid "Dynamic WordPress Content (Posts, Pages & WooCommerce)"
-msgstr ""
-
-#: admin/settings.php:500
-msgid "Dynamic perspective carousel with multi-slide visible view"
-msgstr ""
+msgstr "गतिशील वर्डप्रेस सामग्री (पोस्ट, पेज और WooCommerce)"
 
 #: includes/docs.php:471
 msgid "Dyslexia & Accessibility Presets"
-msgstr ""
+msgstr "डिस्लेक्सिया और एक्सेसिबिलिटी प्रीसेट"
 
-#: init.php:128 init.php:1158
+#: admin/settings.php:2268 admin/upgrade-to-pro.php:386
+msgid "Dyslexia & Accessibility Presets (OpenDyslexic, Lexend)"
+msgstr "डिस्लेक्सिया और एक्सेसिबिलिटी प्रीसेट (ओपनडिस्लेक्सिक, लेक्सेंड)"
+
+#: init.php:174 init.php:1454
 msgid "Edit Duplicated Slider"
-msgstr ""
+msgstr "डुप्लिकेट स्लाइडर संपादित करें"
 
-#: init.php:287
+#: init.php:198
 msgid "Edit Image Slider"
-msgstr "संपादित छवि स्लाइडर"
+msgstr "छवि स्लाइडर संपादित करें"
 
-#: admin/settings.php:1607
-msgid "Edit Slide Details"
-msgstr ""
-
-#: includes/analytics.php:919 includes/global-settings.php:967
-msgid "Edit Slider"
-msgstr ""
-
-#: admin/settings.php:228 init.php:903
+#: admin/settings.php:230 init.php:918
 msgid "Edit slide details"
-msgstr ""
+msgstr "स्लाइड विवरण संपादित करें"
+
+#: admin/settings.php:2358
+msgid "Edit Slide Details"
+msgstr "स्लाइड विवरण संपादित करें"
 
 #: includes/docs.php:263
 msgid "Elementor Page Builder"
-msgstr ""
+msgstr "एलिमेंटर पेज बिल्डर"
 
 #: includes/docs.php:202
 msgid "Elementor Widget:"
-msgstr ""
+msgstr "एलिमेंट विजेट:"
 
 #: includes/docs.php:199
 msgid "Elementor, Divi & Page Builders"
-msgstr ""
+msgstr "एलीमेंटर, डिवि और पेज बिल्डर्स"
 
 #: includes/docs.php:228
 msgid "Embed sliders directly in template files (e.g. header.php, front-page.php) using WordPress do_shortcode function:"
-msgstr ""
+msgstr "वर्डप्रेस do_shortcode फ़ंक्शन का उपयोग करके स्लाइडर्स को सीधे टेम्पलेट फ़ाइलों (जैसे हेडर.php, फ्रंट-पेज.php) में एम्बेड करें:"
+
+#: admin/settings.php:1954 admin/upgrade-to-pro.php:72
+msgid "Embed YouTube videos, YouTube Shorts, Dailymotion, and custom uploaded MP4/WebM videos with 1-click automatic high-res cover thumbnail fetchers."
+msgstr "1-क्लिक स्वचालित हाई-रिज़ॉल्यूशन कवर थंबनेल फ़ेचर के साथ YouTube वीडियो, YouTube शॉर्ट्स, डेलीमोशन और कस्टम अपलोड किए गए MP4/WebM वीडियो एम्बेड करें।"
 
 #: includes/docs.php:237
 msgid "Embedding Syntax Reference"
-msgstr ""
+msgstr "एम्बेडिंग सिंटैक्स संदर्भ"
 
-#: includes/global-settings.php:546
-msgid "Enable Analytics Tracking"
-msgstr ""
-
-#: admin/settings.php:1479
-msgid "Enable Watermark"
-msgstr ""
-
-#: admin/settings.php:697
-msgid "Enable cinematic slow zoom and pan animation on active slide images."
-msgstr ""
-
-#: admin/settings.php:1411
+#: admin/settings.php:1637
 msgid "Enable fullscreen viewing option on the slider."
-msgstr ""
+msgstr "स्लाइडर पर फ़ुलस्क्रीन देखने का विकल्प सक्षम करें।"
 
-#: admin/settings.php:1176
+#: admin/settings.php:1390
 msgid "Enable left/right arrows for manual sliding."
-msgstr ""
+msgstr "मैन्युअल स्लाइडिंग के लिए बाएँ/दाएँ तीर सक्षम करें।"
 
 #: includes/docs.php:413
 msgid "Enable or disable caption overlays globally across the slider."
-msgstr ""
+msgstr "स्लाइडर में विश्व स्तर पर कैप्शन ओवरले को सक्षम या अक्षम करें।"
 
-#: admin/settings.php:1152
+#: admin/settings.php:1365
 msgid "Enable small bullet indicators for slides."
-msgstr ""
+msgstr "स्लाइड के लिए छोटे बुलेट संकेतक सक्षम करें।"
 
-#: admin/settings.php:1142
+#: admin/settings.php:1354
 msgid "Enable thumbnails or detailed navigation at the bottom."
-msgstr ""
+msgstr "नीचे थंबनेल या विस्तृत नेविगेशन सक्षम करें।"
 
-#: admin/settings.php:1480
+#: admin/settings.php:1765
+msgid "Enable Watermark"
+msgstr "वॉटरमार्क सक्षम करें"
+
+#: admin/settings.php:1766
 msgid "Enable watermark protection for all slides in this slider (can be customized per slide in the slide editor)."
-msgstr ""
+msgstr "इस स्लाइडर में सभी स्लाइडों के लिए वॉटरमार्क सुरक्षा सक्षम करें (स्लाइड संपादक में प्रति स्लाइड अनुकूलित किया जा सकता है)।"
 
-#: includes/docs.php:499
+#: includes/docs.php:495
 msgid "Enables an expand button in the corner to toggle full-browser immersive viewing."
-msgstr ""
+msgstr "पूर्ण-ब्राउज़र इमर्सिव व्यूइंग को टॉगल करने के लिए कोने में एक विस्तृत बटन सक्षम करता है।"
 
 #: includes/docs.php:440
 msgid "Enables pagination dots. Choose between Circle or Square shapes, and set bullet size from 6px to 20px."
-msgstr ""
+msgstr "पृष्ठांकन बिंदु सक्षम करता है. वृत्त या वर्गाकार आकृतियों में से चुनें, और बुलेट का आकार 6px से 20px तक सेट करें।"
 
-#: includes/analytics.php:951
-msgid "Engagement Funnel"
-msgstr ""
-
-#: includes/docs.php:624
+#: includes/docs.php:609
 msgid "Ensure your slider has at least 1 image uploaded or active dynamic posts found, and that its status is Published (not Draft). Also check that your theme calls wp_footer() in footer.php so jQuery scripts can execute."
-msgstr ""
+msgstr "सुनिश्चित करें कि आपके स्लाइडर में कम से कम 1 छवि अपलोड की गई है या सक्रिय डायनामिक पोस्ट पाई गई है, और इसकी स्थिति प्रकाशित है (ड्राफ्ट नहीं)। यह भी जांचें कि आपकी थीम footer.php में wp_footer() को कॉल करती है ताकि jQuery स्क्रिप्ट निष्पादित हो सके।"
 
-#: admin/settings.php:2835
-msgid "Enter Font Family Name:"
-msgstr ""
-
-#: admin/settings.php:1509
+#: admin/settings.php:1795
 msgid "Enter copyright or brand text. TrueType font OpenSans-Bold is applied with a smooth drop-shadow for contrast on any background."
-msgstr ""
+msgstr "कॉपीराइट या ब्रांड टेक्स्ट दर्ज करें. ट्रू टाइप फ़ॉन्ट OpenSans-Bold को किसी भी पृष्ठभूमि पर कंट्रास्ट के लिए एक सहज ड्रॉप-शैडो के साथ लागू किया जाता है।"
 
-#: admin/settings.php:2509
+#: admin/settings.php:3308
 msgid "Enter link URL:"
-msgstr ""
+msgstr "लिंक यूआरएल दर्ज करें:"
 
-#: admin/settings.php:1697
+#: admin/settings.php:2448
 msgid "Enter slide description..."
-msgstr ""
+msgstr "स्लाइड विवरण दर्ज करें..."
 
-#: includes/global-settings.php:1307 includes/global-settings.php:1314
-#: includes/global-settings.php:1353 includes/global-settings.php:1360
+#: admin/settings.php:3389 includes/global-settings.php:1520
+msgid "Error"
+msgstr "गलती"
+
+#: includes/global-settings.php:1418 includes/global-settings.php:1425
+#: includes/global-settings.php:1464 includes/global-settings.php:1471
 msgid "Error:"
-msgstr ""
+msgstr "गलती:"
 
-#: admin/settings.php:826
+#: admin/settings.php:946
 msgid "Exact Fit (Stretch)"
-msgstr ""
+msgstr "सटीक फ़िट (खिंचाव)"
+
+#: includes/global-settings.php:908
+msgid "Exclusive Pro Feature"
+msgstr "एक्सक्लूसिव प्रो फ़ीचर"
 
 #: includes/docs.php:318
 msgid "Expand any slide to customize its Title, Rich Text Description, External Link (URL & Target), Alt text, CTA Button text, and custom watermark override."
-msgstr ""
+msgstr "किसी भी स्लाइड का शीर्षक, रिच टेक्स्ट विवरण, बाहरी लिंक (यूआरएल और लक्ष्य), ऑल्ट टेक्स्ट, सीटीए बटन टेक्स्ट और कस्टम वॉटरमार्क ओवरराइड को अनुकूलित करने के लिए उसका विस्तार करें।"
 
-#: includes/analytics.php:667
-msgid "Export CSV"
-msgstr ""
+#: admin/settings.php:823
+msgid "Expands 100% edge-to-edge across browser width"
+msgstr "ब्राउज़र की चौड़ाई में 100% किनारे से किनारे तक विस्तार करता है"
 
-#: includes/global-settings.php:900
+#: includes/global-settings.php:1138
+msgid "Export All Sliders (.JSON)"
+msgstr "सभी स्लाइडर निर्यात करें (.JSON)"
+
+#: includes/global-settings.php:1045
 msgid "Export Image Sliders"
-msgstr ""
+msgstr "छवि स्लाइडर निर्यात करें"
 
-#: includes/global-settings.php:1002
+#: includes/global-settings.php:1134
 msgid "Export Selected Sliders (.JSON)"
-msgstr ""
+msgstr "चयनित स्लाइडर निर्यात करें (.JSON)"
 
-#: includes/analytics.php:661
-msgid "Export analytics events as CSV"
-msgstr ""
+#: includes/docs.php:566
+msgid "Export single, multiple, or all sliders with full image details, captions, and settings to a JSON backup file. Import JSON backups into any WordPress site running Ultimate Responsive Image Slider."
+msgstr "JSON बैकअप फ़ाइल में पूर्ण छवि विवरण, कैप्शन और सेटिंग्स के साथ एकल, एकाधिक या सभी स्लाइडर निर्यात करें। अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर चलाने वाली किसी भी वर्डप्रेस साइट में JSON बैकअप आयात करें।"
 
-#: includes/docs.php:571
-msgid "Export single, multiple, or all sliders with full image details, captions, and settings to a JSON backup file. Import JSON backups into any WordPress site running UR Image Slider."
-msgstr ""
+#: includes/global-settings.php:1026
+msgid "Export single, multiple, or all sliders with full image details, captions, URLs, and customized settings into portable JSON backup files. Effortlessly migrate sliders to any WordPress site or restore backups with 1-click."
+msgstr "पोर्टेबल JSON बैकअप फ़ाइलों में पूर्ण छवि विवरण, कैप्शन, यूआरएल और अनुकूलित सेटिंग्स के साथ एकल, एकाधिक या सभी स्लाइडर निर्यात करें। आसानी से स्लाइडर्स को किसी भी वर्डप्रेस साइट पर माइग्रेट करें या 1-क्लिक से बैकअप पुनर्स्थापित करें।"
 
-#: admin/settings.php:662
+#: admin/settings.php:696
 msgid "Fade Animation"
-msgstr ""
+msgstr "फीका एनिमेशन"
 
-#: includes/global-settings.php:1409
+#: includes/global-settings.php:1517
 msgid "Failed to delete font."
-msgstr ""
+msgstr "फ़ॉन्ट हटाने में विफल."
 
-#: includes/analytics.php:214
-msgid "Failed to log analytics event."
-msgstr ""
-
-#: admin/settings.php:2620
-msgid "Failed to purge cache."
-msgstr ""
-
-#: admin/settings.php:2872 includes/global-settings.php:1352
+#: includes/global-settings.php:1463
 msgid "Failed to save font."
-msgstr ""
+msgstr "फ़ॉन्ट सहेजने में विफल."
 
-#: includes/class-urisp-fonts.php:296
-msgid "Failed to save font. Please check the file URL."
-msgstr ""
-
-#: init.php:131
+#: init.php:177
 msgid "Failed to update live preview. Please update the post manually."
-msgstr ""
+msgstr "लाइव पूर्वावलोकन अपडेट करने में विफल. कृपया पोस्ट को मैन्युअल रूप से अपडेट करें."
 
-#: init.php:812
+#: init.php:825
 msgid "Failed to upload files: "
-msgstr ""
+msgstr "फ़ाइलें अपलोड करने में विफल:"
 
-#: admin/settings.php:728
+#: admin/settings.php:752
 msgid "Fast flick (25px threshold)"
-msgstr ""
+msgstr "तेज़ फ़्लिक (25px सीमा)"
 
-#: admin/settings.php:1654
+#: admin/settings.php:2048 admin/upgrade-to-pro.php:166
+msgid "Feature Comparison: Free vs. Pro"
+msgstr "फ़ीचर तुलना: मुफ़्त बनाम प्रो"
+
+#: admin/settings.php:2405
 msgid "Fetch Thumbnail"
-msgstr ""
+msgstr "थंबनेल प्राप्त करें"
 
 #: includes/docs.php:326
 msgid "Fetch top N posts sorted by Publication Date, Title, Menu Order, ID, or Random."
-msgstr ""
+msgstr "प्रकाशन दिनांक, शीर्षक, मेनू ऑर्डर, आईडी, या यादृच्छिक द्वारा क्रमबद्ध शीर्ष एन पोस्ट प्राप्त करें।"
 
-#: admin/settings.php:1615 admin/settings.php:2043
+#: admin/settings.php:2366 admin/settings.php:2850
 msgid "Fetched Video Cover"
-msgstr ""
+msgstr "प्राप्त वीडियो कवर"
 
-#: admin/settings.php:2268
+#: admin/settings.php:3070
 msgid "Fetching video cover..."
-msgstr ""
+msgstr "वीडियो कवर लाया जा रहा है..."
 
-#: admin/settings.php:2267
+#: admin/settings.php:3069
 msgid "Fetching..."
-msgstr ""
+msgstr "लाया जा रहा है..."
 
-#: admin/settings.php:1061
+#: admin/settings.php:1264
 msgid "Filled"
-msgstr ""
+msgstr "भरा हुआ"
 
-#: admin/settings.php:1733
-msgid "Filled Button"
-msgstr ""
+#: admin/settings.php:829
+msgid "Fills 100% of browser window width & height"
+msgstr "ब्राउज़र विंडो की चौड़ाई और ऊंचाई को 100% भरता है"
 
 #: includes/docs.php:385
 msgid "Fills the entire slide area without letterboxing (recommended)."
-msgstr ""
+msgstr "लेटरबॉक्सिंग के बिना संपूर्ण स्लाइड क्षेत्र भरता है (अनुशंसित)।"
 
 #: includes/docs.php:295
 msgid "Filmstrip Header Showcase"
-msgstr ""
+msgstr "फ़िल्मस्ट्रिप हैडर शोकेस"
 
-#: admin/settings.php:330
+#: admin/settings.php:344
 msgid "Filter by Taxonomy"
-msgstr ""
+msgstr "वर्गीकरण द्वारा फ़िल्टर करें"
 
 #: includes/docs.php:325
 msgid "Filter slides by Category, Tag, or custom taxonomy (e.g. \"Featured Products\")."
-msgstr ""
+msgstr "स्लाइड को श्रेणी, टैग या कस्टम वर्गीकरण के आधार पर फ़िल्टर करें (उदाहरण के लिए \"विशेष रुप से प्रदर्शित उत्पाद\")।"
 
-#: includes/docs.php:486
+#: includes/docs.php:482
 msgid "Fine-tune title size (10px - 32px) and description size (6px - 24px) for desktop and mobile screens."
-msgstr ""
+msgstr "डेस्कटॉप और मोबाइल स्क्रीन के लिए शीर्षक आकार (10px - 32px) और विवरण आकार (6px - 24px) को ठीक करें।"
 
-#: admin/settings.php:734
+#: admin/settings.php:758
 msgid "Firm drag (80px threshold)"
-msgstr ""
+msgstr "फर्म ड्रैग (80px सीमा)"
 
 #: includes/docs.php:385
 msgid "Fits the whole image inside the slide without cropping."
-msgstr ""
+msgstr "पूरी छवि को बिना काटे-काटे स्लाइड के अंदर फ़िट कर देता है।"
 
-#: admin/settings.php:480
+#: admin/settings.php:817
+msgid "Fits within your theme page container (Max Width)"
+msgstr "आपके थीम पेज कंटेनर में फिट बैठता है (अधिकतम चौड़ाई)"
+
+#: admin/settings.php:916
+msgid "Fixed Height"
+msgstr "निश्चित ऊंचाई"
+
+#: admin/settings.php:494
 msgid "Flagship slider with bottom title & desc navigation tabs"
-msgstr ""
+msgstr "निचले शीर्षक और विवरण नेविगेशन टैब के साथ फ्लैगशिप स्लाइडर"
 
-#: includes/global-settings.php:740 includes/global-settings.php:838
+#: includes/global-settings.php:938
 msgid "Font Family Name"
-msgstr ""
+msgstr "फ़ॉन्ट परिवार का नाम"
 
-#: includes/global-settings.php:751
-msgid "Font File URL"
-msgstr ""
+#: includes/global-settings.php:946
+msgid "Font File (.woff2, .woff, .ttf, .otf)"
+msgstr "फ़ॉन्ट फ़ाइल (.woff2, .woff, .ttf, .otf)"
 
-#: admin/settings.php:858
-msgid "Font Style"
-msgstr "फ़ॉन्ट शैली"
-
-#: includes/class-urisp-fonts.php:316
-msgid "Font deleted successfully."
-msgstr ""
-
-#: includes/class-urisp-fonts.php:318
-msgid "Font not found or could not be deleted."
-msgstr ""
-
-#: admin/settings.php:2870 includes/global-settings.php:1339
+#: includes/global-settings.php:1450
 msgid "Font saved successfully!"
-msgstr ""
+msgstr "फ़ॉन्ट सफलतापूर्वक सहेजा गया!"
 
-#: admin/settings.php:1519
+#: admin/settings.php:1805
 msgid "Font size in points (8 to 72). Automatically calibrated based on slide resolution."
-msgstr ""
+msgstr "फ़ॉन्ट का आकार अंकों में (8 से 72)। स्लाइड रिज़ॉल्यूशन के आधार पर स्वचालित रूप से कैलिब्रेट किया गया।"
 
-#: admin/settings.php:1760
-msgid "Force Enable Watermark (Always)"
-msgstr ""
+#: admin/settings.php:1007
+msgid "Font Style"
+msgstr "लिपि शैली"
 
-#: includes/global-settings.php:839
-msgid "Format"
-msgstr ""
+#: admin/settings.php:2932
+msgid "Free supports Vimeo only."
+msgstr "निःशुल्क केवल Vimeo का समर्थन करता है।"
 
-#: includes/global-settings.php:660
-msgid "Format CSS"
-msgstr ""
+#: admin/settings.php:2063 admin/upgrade-to-pro.php:181
+msgid "Free Version"
+msgstr "निःशुल्क संस्करण"
 
-#: includes/global-settings.php:658
-msgid "Format and Beautify CSS Code"
-msgstr ""
+#: includes/global-settings.php:757
+msgid "Free version includes standard Pulse Spinner. Alternative animations (Dual Ring, Dots Wave, Bouncing Cubes) are available in Pro."
+msgstr "मुफ़्त संस्करण में मानक पल्स स्पिनर शामिल है। प्रो में वैकल्पिक एनिमेशन (डुअल रिंग, डॉट्स वेव, बाउंसिंग क्यूब्स) उपलब्ध हैं।"
 
-#: includes/global-settings.php:1242
-msgid "Formatted!"
-msgstr ""
+#: admin/settings.php:3166
+msgid "Free version supports Vimeo videos only. Upgrade to Pro for Self-Hosted videos."
+msgstr "मुफ़्त संस्करण केवल Vimeo वीडियो का समर्थन करता है। स्व-होस्ट किए गए वीडियो के लिए प्रो में अपग्रेड करें।"
 
-#: admin/settings.php:977 admin/settings.php:991
-msgid "From Down"
-msgstr "नीचे से"
+#: admin/settings.php:3159
+msgid "Free version supports Vimeo videos only. Upgrade to Pro for YouTube and Self-Hosted videos."
+msgstr "मुफ़्त संस्करण केवल Vimeo वीडियो का समर्थन करता है। YouTube और स्वयं-होस्ट किए गए वीडियो के लिए प्रो में अपग्रेड करें।"
 
-#: admin/settings.php:978 admin/settings.php:993
-msgid "From Left"
-msgstr "बाएं से"
-
-#: admin/settings.php:979 admin/settings.php:994
-msgid "From Right"
-msgstr "दांए से"
-
-#: admin/settings.php:976 admin/settings.php:992
-msgid "From Up"
-msgstr "ऊपर से"
-
-#: includes/global-settings.php:501
+#: includes/global-settings.php:661
 msgid "Frontend Loading Indicator"
-msgstr ""
+msgstr "फ्रंटएंड लोडिंग संकेतक"
 
-#: admin/settings.php:536
+#: admin/settings.php:562
 msgid "Frosted blur & glow"
-msgstr ""
+msgstr "फ्रॉस्टेड धुंधलापन और चमक"
 
-#: admin/settings.php:687
+#: admin/settings.php:710
 msgid "Full (Original)"
-msgstr ""
+msgstr "पूर्ण (मूल)"
 
-#: admin/settings.php:798
+#: admin/settings.php:831
+msgid "Full Screen (Window)"
+msgstr "पूर्ण स्क्रीन (विंडो)"
+
+#: admin/settings.php:825
 msgid "Full Width"
 msgstr "पूरी चौड़ाई"
 
+#: admin/settings.php:1994 admin/upgrade-to-pro.php:112
+msgid "Full-Screen Lightbox Engine"
+msgstr "फ़ुल-स्क्रीन लाइटबॉक्स इंजन"
+
 #: includes/docs.php:281
 msgid "Full-width or custom-width hero showcase with slide titles & descriptions displayed in interactive bottom tabs with pointer indicators. Can be toggled to clean minimal hero by turning off Detailed Navigation in the Navigation tab."
-msgstr ""
+msgstr "सूचक संकेतकों के साथ इंटरैक्टिव निचले टैब में प्रदर्शित स्लाइड शीर्षक और विवरण के साथ पूर्ण-चौड़ाई या कस्टम-चौड़ाई वाला हीरो शोकेस। नेविगेशन टैब में विस्तृत नेविगेशन को बंद करके न्यूनतम हीरो को साफ़ करने के लिए टॉगल किया जा सकता है।"
 
-#: includes/docs.php:499
+#: includes/docs.php:495
 msgid "Fullscreen Button:"
-msgstr ""
+msgstr "फ़ुलस्क्रीन बटन:"
 
-#: admin/settings.php:1410
+#: admin/settings.php:1632
+msgid "Fullscreen Controls"
+msgstr "फ़ुलस्क्रीन नियंत्रण"
+
+#: admin/settings.php:1636
 msgid "Fullscreen Mode"
-msgstr ""
+msgstr "पूर्ण स्क्रीन मोड"
 
-#: admin/settings.php:1467
+#: admin/settings.php:1753
 msgid "GD Engine Ready"
-msgstr ""
+msgstr "जीडी इंजन तैयार"
 
-#: admin/settings.php:1469
+#: admin/settings.php:1755
 msgid "GD Not Found - CSS Fallback Active"
-msgstr ""
+msgstr "जीडी नहीं मिला - सीएसएस फ़ॉलबैक सक्रिय"
 
-#: includes/analytics.php:784
-msgid "GDPR compliant: IPs anonymized automatically"
-msgstr ""
-
-#: admin/settings.php:65
+#: admin/settings.php:74
 msgid "General & Layout"
-msgstr ""
+msgstr "सामान्य लेआउट"
 
 #: includes/docs.php:109
 msgid "General Settings"
-msgstr ""
+msgstr "सामान्य सेटिंग्स"
 
 #: includes/docs.php:358
 msgid "General Settings Reference"
-msgstr ""
+msgstr "सामान्य सेटिंग्स संदर्भ"
+
+#: includes/global-settings.php:863
+msgid "Get Ultimate Responsive Image Slider Pro"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो प्राप्त करें"
+
+#: admin/settings.php:2343 admin/upgrade-to-pro.php:461
+msgid "Get Ultimate Responsive Image Slider Pro Now"
+msgstr "अभी अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो प्राप्त करें"
 
 #: includes/docs.php:145
-msgid "Getting started with Ultimate Responsive Image Slider Pro takes only a few clicks:"
-msgstr ""
+msgid "Getting started with Ultimate Responsive Image Slider takes only a few clicks:"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर के साथ शुरुआत करने में केवल कुछ ही क्लिक लगते हैं:"
 
-#: admin/settings.php:535
+#: admin/settings.php:561
 msgid "Glassmorphism"
-msgstr ""
+msgstr "ग्लासमॉर्फ़िज़्म"
 
-#: includes/global-settings.php:651
-msgid "Global Custom CSS"
-msgstr ""
-
-#: includes/docs.php:542
-msgid "Global Custom CSS:"
-msgstr ""
-
-#: admin/settings.php:1732
-msgid "Global Default"
-msgstr ""
+#: includes/global-settings.php:843
+msgid "Global Custom CSS Overrides"
+msgstr "वैश्विक कस्टम सीएसएस ओवरराइड"
 
 #: includes/global-settings.php:23 includes/global-settings.php:24
-#: includes/global-settings.php:406
+#: includes/global-settings.php:561 includes/global-settings.php:817
 msgid "Global Settings"
-msgstr ""
+msgstr "वैश्विक सेटिंग्स"
 
-#: includes/global-settings.php:390
+#: includes/global-settings.php:545
 msgid "Global Settings & Data Tools"
-msgstr ""
+msgstr "वैश्विक सेटिंग्स और डेटा उपकरण"
 
 #: includes/docs.php:115
 msgid "Global Settings & RBAC"
-msgstr ""
+msgstr "वैश्विक सेटिंग्स और आरबीएसी"
 
-#: includes/global-settings.php:423
+#: includes/global-settings.php:624
 msgid "Global Settings saved successfully."
-msgstr ""
+msgstr "वैश्विक सेटिंग्स सफलतापूर्वक सहेजी गईं."
 
-#: includes/docs.php:535
+#: includes/docs.php:531
 msgid "Global Settings, Performance & Role Permissions"
-msgstr ""
+msgstr "वैश्विक सेटिंग्स, प्रदर्शन और भूमिका अनुमतियाँ"
 
-#: admin/settings.php:1299
-msgid "Glow / Shadow"
-msgstr ""
+#: admin/settings.php:1526
+msgid "Glow / Shadow [PRO]"
+msgstr "चमक/छाया [प्रो]"
 
-#: admin/settings.php:177
-msgid "Go to"
-msgstr ""
-
-#: includes/docs.php:634
+#: includes/docs.php:619
 msgid "Go to General Settings → Image Scale Mode. If set to \"Cover\", images fill the container without distortion by cropping overflowing edges. Change it to \"Contain\" if you want the entire image visible without any cropping."
-msgstr ""
+msgstr "सामान्य सेटिंग्स → इमेज स्केल मोड पर जाएँ। यदि \"कवर\" पर सेट किया जाता है, तो छवियां ओवरफ्लो हो रहे किनारों को काटकर कंटेनर को विरूपण के बिना भर देती हैं। यदि आप चाहते हैं कि पूरी छवि बिना किसी काट-छांट के दिखाई दे तो इसे \"Contain\" में बदलें।"
 
-#: includes/docs.php:629
-msgid "Go to Slider Settings → Navigation tab → toggle \"Show Slider Navigation\" to OFF. This hides the tabs and leaves a clean, minimal hero showcase."
-msgstr ""
-
-#: includes/docs.php:639
-msgid "Go to UR Image Slider → All Image Sliders, and click the \"Duplicate\" button in the Actions column next to any slider. An exact replica will be created in Draft status immediately."
-msgstr ""
-
-#: layouts/layout-1.php:154 layouts/layout-2.php:143 layouts/layout-3.php:168
-#: layouts/layout-4.php:143 layouts/layout-5.php:158
+#: layouts/layout-3.php:203
 msgid "Go to slide"
-msgstr ""
+msgstr "स्लाइड पर जाएँ"
+
+#: includes/docs.php:614
+msgid "Go to Slider Settings → Navigation tab → toggle \"Show Slider Navigation\" to OFF. This hides the tabs and leaves a clean, minimal hero showcase."
+msgstr "स्लाइडर सेटिंग्स → नेविगेशन टैब → \"स्लाइडर नेविगेशन दिखाएं\" को बंद पर टॉगल करें। यह टैब छिपा देता है और एक साफ़, न्यूनतम हीरो शोकेस छोड़ देता है।"
 
 #: includes/docs.php:161
 msgid "Go to the Layouts tab and pick 1 of the 5 layouts (Standard, Grid Lightbox, Thumbnails, Filmstrip, or Carousel)."
-msgstr ""
+msgstr "लेआउट टैब पर जाएं और 5 लेआउट (मानक, ग्रिड लाइटबॉक्स, थंबनेल, फिल्मस्ट्रिप, या हिंडोला) में से 1 चुनें।"
 
-#: includes/global-settings.php:563
-msgid "Grant dedicated gallery management, analytics viewing, and settings permissions to non-administrator user roles without giving them admin-level site options."
-msgstr ""
+#: includes/docs.php:624
+msgid "Go to UR Image Slider → All Image Sliders, and click the \"Duplicate\" button in the Actions column next to any slider. An exact replica will be created in Draft status immediately."
+msgstr "यूआर छवि स्लाइडर → सभी छवि स्लाइडर पर जाएं, और किसी भी स्लाइडर के बगल में क्रिया कॉलम में \"डुप्लिकेट\" बटन पर क्लिक करें। ड्राफ्ट स्थिति में तुरंत एक सटीक प्रतिकृति बनाई जाएगी।"
 
-#: includes/docs.php:546
+#: admin/settings.php:3507
+msgid "Got It"
+msgstr "समझ गया"
+
+#: admin/settings.php:1281
+msgid "Gradient"
+msgstr "ढाल"
+
+#: includes/global-settings.php:804
+msgid "Grant dedicated gallery management, analytics viewing, and settings permissions to non-administrator user roles."
+msgstr "गैर-प्रशासक उपयोगकर्ता भूमिकाओं के लिए समर्पित गैलरी प्रबंधन, विश्लेषण देखने और सेटिंग अनुमतियाँ प्रदान करें।"
+
+#: includes/docs.php:541
 msgid "Grant slider management to non-administrators (e.g. Editors, Authors) without exposing dangerous site-wide settings:"
-msgstr ""
+msgstr "खतरनाक साइट-व्यापी सेटिंग्स को उजागर किए बिना गैर-प्रशासकों (जैसे संपादकों, लेखकों) को स्लाइडर प्रबंधन प्रदान करें:"
 
 #: includes/docs.php:184
 msgid "Gutenberg (Block Editor)"
-msgstr ""
+msgstr "गुटेनबर्ग (ब्लॉक संपादक)"
 
-#: admin/settings.php:235 admin/settings.php:2208
+#: admin/settings.php:237 admin/settings.php:3020
 msgid "Has CTA Button"
-msgstr ""
+msgstr "CTA बटन है"
 
-#: admin/settings.php:1692
+#: admin/settings.php:2443
 msgid "Heading (H3)"
-msgstr ""
+msgstr "शीर्षक (H3)"
 
-#: admin/settings.php:728
+#: admin/settings.php:908
+msgid "Height dynamically adjusts to match each slide image"
+msgstr "ऊंचाई प्रत्येक स्लाइड छवि से मेल खाने के लिए गतिशील रूप से समायोजित होती है"
+
+#: admin/settings.php:896
+msgid "Height Sizing Mode"
+msgstr "ऊंचाई आकार मोड"
+
+#: admin/settings.php:866
+msgid "Height:"
+msgstr "ऊंचाई:"
+
+#: admin/settings.php:752
 msgid "High (25px)"
-msgstr ""
+msgstr "उच्च (25px)"
 
-#: includes/class-urisp-fonts.php:122
-msgid "Highly distinct character shapes recommended for informal accessible reading."
-msgstr ""
-
-#: admin/settings.php:675
+#: admin/settings.php:985
 msgid "Horizontal"
-msgstr ""
+msgstr "क्षैतिज"
 
-#: admin/settings.php:1095
+#: admin/settings.php:1307
 msgid "Hover Background / Link Color"
-msgstr ""
+msgstr "होवर पृष्ठभूमि/लिंक रंग"
 
-#: admin/settings.php:1099
+#: admin/settings.php:1311
 msgid "Hover Text Color"
-msgstr ""
+msgstr "होवर टेक्स्ट रंग"
 
 #: includes/docs.php:173
 msgid "How to Publish & Embed Your Slider in Any Editor"
-msgstr ""
+msgstr "किसी भी संपादक में अपना स्लाइडर कैसे प्रकाशित करें और एम्बेड करें"
 
-#: admin/settings.php:1623
+#: admin/settings.php:2374
 msgid "Image"
-msgstr ""
+msgstr "छवि"
 
 #: includes/docs.php:384
 msgid "Image Scale Mode"
-msgstr ""
+msgstr "छवि स्केल मोड"
 
-#: admin/settings.php:819
+#: admin/settings.php:939
 msgid "Image Scaling Mode"
-msgstr ""
+msgstr "छवि स्केलिंग मोड"
 
-#: admin/settings.php:682 includes/docs.php:400
+#: admin/settings.php:705 includes/docs.php:400
 msgid "Image Source Size"
-msgstr ""
+msgstr "छवि स्रोत आकार"
 
-#: includes/docs.php:570
+#: includes/docs.php:565
 msgid "Import & Export Backup Tools"
-msgstr ""
+msgstr "आयात और निर्यात बैकअप उपकरण"
 
-#: includes/global-settings.php:414
+#: includes/global-settings.php:569
 msgid "Import / Export"
-msgstr ""
+msgstr "आयात/निर्यात"
 
-#: includes/global-settings.php:1012
+#: includes/global-settings.php:1154
 msgid "Import Image Sliders"
-msgstr ""
+msgstr "छवि स्लाइडर आयात करें"
 
-#: includes/global-settings.php:1044
+#: includes/global-settings.php:1184
 msgid "Import Sliders Now"
-msgstr ""
+msgstr "अभी स्लाइडर आयात करें"
 
-#: includes/global-settings.php:285
+#. translators: %d: count of imported sliders
+#: includes/global-settings.php:584
+msgid "Import Successful! Successfully imported %d slider(s) into your library."
+msgstr "आयात सफल! आपकी लाइब्रेरी में %d स्लाइडर सफलतापूर्वक आयात किया गया।"
+
+#: includes/global-settings.php:249
 msgid "Imported Slider"
-msgstr ""
+msgstr "आयातित स्लाइडर"
 
-#: includes/analytics.php:869
-msgid "Impressions"
-msgstr ""
-
-#: includes/docs.php:581
+#: includes/docs.php:576
 msgid "Impressions:"
-msgstr ""
+msgstr "इंप्रेशन:"
 
 #: includes/docs.php:436
 msgid "In Layout 1, toggles the bottom slide title/description navigation tabs with pointer arrows. Can be disabled for a minimal hero."
-msgstr ""
+msgstr "लेआउट 1 में, नीचे की स्लाइड शीर्षक/विवरण नेविगेशन टैब को सूचक तीरों के साथ टॉगल करता है। न्यूनतम नायक के लिए अक्षम किया जा सकता है."
 
-#: includes/global-settings.php:996
-msgid "Include site-wide Global Settings & Custom CSS in export file"
-msgstr ""
+#: admin/settings.php:2314 admin/upgrade-to-pro.php:432
+msgid "Included + CSV Export"
+msgstr "शामिल + सीएसवी निर्यात"
+
+#: includes/global-settings.php:973
+msgid "Included out-of-the-box in Pro with pre-loaded Google / open-source CDN font definitions:"
+msgstr "प्री-लोडेड Google/ओपन-सोर्स CDN फ़ॉन्ट परिभाषाओं के साथ प्रो में आउट-ऑफ़-द-बॉक्स शामिल है:"
 
 #: includes/docs.php:350
 msgid "Inline Playback vs Lightbox:"
-msgstr ""
-
-#: admin/settings.php:1689
-msgid "Insert Link"
-msgstr ""
-
-#: init.php:1440
-msgid "Insert Selected Shortcode"
-msgstr "चयनित शोर्टकोड को सम्मिलित करें"
+msgstr "इनलाइन प्लेबैक बनाम लाइटबॉक्स:"
 
 #: includes/docs.php:203
 msgid "Insert a Code or Shortcode module and paste your [URISP id=XXX] shortcode."
-msgstr ""
+msgstr "एक कोड या शॉर्टकोड मॉड्यूल डालें और अपना[URISP id=XXX]शॉर्टकोड पेस्ट करें।"
+
+#: admin/settings.php:2440
+msgid "Insert Link"
+msgstr "लिंक डालें"
+
+#: init.php:1623
+msgid "Insert Selected Shortcode"
+msgstr "चयनित शॉर्टकोड डालें"
 
 #: includes/docs.php:248
 msgid "Insert the \"Ultimate Responsive Image Slider\" block, choose your slider from the dropdown, and see a live ServerSideRender preview."
-msgstr ""
+msgstr "\"अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर\" ब्लॉक डालें, ड्रॉपडाउन से अपना स्लाइडर चुनें और एक लाइव सर्वरसाइडरेंडर पूर्वावलोकन देखें।"
 
-#: admin/settings.php:703
-msgid "Intensity:"
-msgstr ""
+#: admin/settings.php:2339 admin/upgrade-to-pro.php:457
+msgid "Instant license delivery, 100% seamless backward compatibility with your existing Free sliders, and a 14-day money-back guarantee."
+msgstr "तत्काल लाइसेंस डिलीवरी, आपके मौजूदा मुफ्त स्लाइडर्स के साथ 100% निर्बाध बैकवर्ड संगतता, और 14 दिन की मनी-बैक गारंटी।"
 
-#: includes/analytics.php:815
-msgid "Interaction Clicks"
-msgstr ""
-
-#: admin/settings.php:1421
-msgid "Interactions & Read More Settings"
-msgstr ""
+#: includes/analytics.php:80
+msgid "Interactive Real-Time Performance Curves"
+msgstr "इंटरएक्टिव रीयल-टाइम प्रदर्शन वक्र"
 
 #: includes/docs.php:476
 msgid "Interactive typography preview cards render sample sentences live in the admin interface as you select different fonts or upload new styles, ensuring you see the exact visual presentation before publishing."
-msgstr ""
+msgstr "जैसे ही आप अलग-अलग फ़ॉन्ट चुनते हैं या नई शैलियाँ अपलोड करते हैं, इंटरएक्टिव टाइपोग्राफी पूर्वावलोकन कार्ड नमूना वाक्यों को व्यवस्थापक इंटरफ़ेस में लाइव प्रस्तुत करते हैं, जिससे यह सुनिश्चित होता है कि आप प्रकाशन से पहले सटीक दृश्य प्रस्तुति देख सकें।"
 
-#: includes/global-settings.php:454
-msgid "Invalid JSON file format. Please upload a file generated by Ultimate Responsive Image Slider Pro."
-msgstr ""
+#: includes/global-settings.php:601
+msgid "Invalid file extension. Please upload a .json file."
+msgstr "अमान्य फ़ाइल एक्सटेंशन. कृपया एक .json फ़ाइल अपलोड करें."
 
-#: includes/class-urisp-fonts.php:312
-msgid "Invalid font ID."
-msgstr ""
+#: includes/global-settings.php:603
+msgid "Invalid file format. The uploaded file is not a valid slider backup."
+msgstr "अमान्य फाइल प्रारूप। अपलोड की गई फ़ाइल वैध स्लाइडर बैकअप नहीं है."
 
-#: init.php:1131
-msgid "Invalid slider ID or watermark module not loaded."
-msgstr ""
-
-#: init.php:147
+#: init.php:1347
 msgid "Invalid slider ID."
-msgstr ""
+msgstr "अमान्य स्लाइडर आईडी."
 
-#: includes/analytics.php:208
-msgid "Invalid tracking payload."
-msgstr ""
-
-#: admin/settings.php:1685
+#: admin/settings.php:2436
 msgid "Italic"
-msgstr ""
+msgstr "तिरछा"
+
+#: includes/global-settings.php:1157
+msgid "JSON Migration"
+msgstr "JSON माइग्रेशन"
+
+#: admin/settings.php:2286 admin/upgrade-to-pro.php:404
+msgid "Ken Burns Cinematic Pan-and-Zoom Animation"
+msgstr "केन बर्न्स सिनेमैटिक पैन-एंड-ज़ूम एनिमेशन"
 
 #: includes/docs.php:392
 msgid "Ken Burns Effect"
-msgstr ""
+msgstr "केन बर्न्स प्रभाव"
 
-#: admin/settings.php:696
+#: admin/settings.php:2022 admin/upgrade-to-pro.php:140
+msgid "Ken Burns Pan & Zoom"
+msgstr "केन बर्न्स पैन और ज़ूम"
+
+#: admin/settings.php:720
 msgid "Ken Burns Zoom Effect"
-msgstr ""
+msgstr "केन बर्न्स ज़ूम प्रभाव"
 
 #: includes/docs.php:447
 msgid "Keyboard Accessibility"
-msgstr ""
+msgstr "कीबोर्ड अभिगम्यता"
 
-#: admin/settings.php:688
+#: admin/settings.php:711
 msgid "Large (max 1024px)"
-msgstr ""
+msgstr "बड़ा (अधिकतम 1024px)"
 
-#: includes/analytics.php:744
-msgid "Last 30 Days"
-msgstr ""
-
-#: includes/analytics.php:743
-msgid "Last 7 Days"
-msgstr ""
-
-#: includes/analytics.php:745
-msgid "Last 90 Days"
-msgstr ""
-
-#: admin/settings.php:380
+#: admin/settings.php:394
 msgid "Last Modified Date"
-msgstr ""
+msgstr "अंतिम संशोधित तिथि"
 
 #: includes/docs.php:415
 msgid "Layer Animation Transitions:"
-msgstr ""
+msgstr "परत एनीमेशन संक्रमण:"
 
-#: includes/analytics.php:868 init.php:347
+#: init.php:263
 msgid "Layout"
 msgstr "लेआउट"
 
-#: admin/settings.php:467
+#: admin/settings.php:481
 msgid "Layout & Behavior Settings"
-msgstr ""
+msgstr "लेआउट और व्यवहार सेटिंग्स"
 
 #: includes/docs.php:279
 msgid "Layout 1"
-msgstr ""
+msgstr "लेआउट 1"
 
-#: admin/settings.php:479
+#: admin/settings.php:493
 msgid "Layout 1: Standard"
-msgstr ""
+msgstr "लेआउट 1: मानक"
+
+#: admin/settings.php:2082 admin/upgrade-to-pro.php:200
+msgid "Layout 1: Standard Horizontal Slider with Auto-Scale"
+msgstr "लेआउट 1: ऑटो-स्केल के साथ मानक क्षैतिज स्लाइडर"
 
 #: includes/docs.php:284
 msgid "Layout 2"
-msgstr ""
+msgstr "लेआउट 2"
 
-#: admin/settings.php:484
+#: admin/settings.php:498
 msgid "Layout 2: Grid"
-msgstr ""
+msgstr "लेआउट 2: ग्रिड"
+
+#: admin/settings.php:2104 admin/upgrade-to-pro.php:222
+msgid "Layout 2: Lightbox Gallery & Popup Preview Slider"
+msgstr "लेआउट 2: लाइटबॉक्स गैलरी और पॉपअप पूर्वावलोकन स्लाइडर"
 
 #: includes/docs.php:289
 msgid "Layout 3"
-msgstr ""
+msgstr "लेआउट 3"
 
-#: admin/settings.php:489
+#: admin/settings.php:2093 admin/upgrade-to-pro.php:211
+msgid "Layout 3: Classic Thumbnail Carousel Slider"
+msgstr "लेआउट 3: क्लासिक थंबनेल हिंडोला स्लाइडर"
+
+#: admin/settings.php:503
 msgid "Layout 3: Thumbnails"
-msgstr ""
+msgstr "लेआउट 3: थंबनेल"
 
 #: includes/docs.php:294
 msgid "Layout 4"
-msgstr ""
+msgstr "लेआउट 4"
 
-#: admin/settings.php:494
+#: admin/settings.php:508
 msgid "Layout 4: Filmstrip"
-msgstr ""
+msgstr "लेआउट 4: फ़िल्मस्ट्रिप"
+
+#: admin/settings.php:2115 admin/upgrade-to-pro.php:233
+msgid "Layout 4: Vertical / Side Filmstrip Navigation Slider"
+msgstr "लेआउट 4: वर्टिकल/साइड फिल्मस्ट्रिप नेविगेशन स्लाइडर"
 
 #: includes/docs.php:299
 msgid "Layout 5"
-msgstr ""
+msgstr "लेआउट 5"
 
-#: admin/settings.php:499
+#: admin/settings.php:1587
+msgid "Layout 5 Side Navigation Box Settings"
+msgstr "लेआउट 5 साइड नेविगेशन बॉक्स सेटिंग्स"
+
+#: admin/settings.php:969
+msgid "Layout 5 Transition Direction"
+msgstr "लेआउट 5 संक्रमण दिशा"
+
+#: admin/settings.php:2126 admin/upgrade-to-pro.php:244
+msgid "Layout 5: 3D Perspective Carousel & Vertical Mode"
+msgstr "लेआउट 5: 3डी परिप्रेक्ष्य हिंडोला और लंबवत मोड"
+
+#: admin/settings.php:513
 msgid "Layout 5: Carousel"
-msgstr ""
+msgstr "लेआउट 5: हिंडोला"
 
-#: includes/global-settings.php:479
+#: includes/global-settings.php:647
 msgid "Lazy Loading"
-msgstr ""
+msgstr "लोड करते हुए आलस आना"
 
-#: includes/docs.php:540
+#: includes/docs.php:536
 msgid "Lazy Loading:"
-msgstr ""
+msgstr "लोड करते हुए आलस आना:"
 
-#: admin/settings.php:1268 admin/settings.php:1314
+#: admin/settings.php:1604
 msgid "Left"
-msgstr ""
+msgstr "बाएं"
+
+#: admin/settings.php:1494
+msgid "Left [PRO]"
+msgstr "बाएँ [प्रो]"
 
 #: includes/docs.php:113
 msgid "Lightbox & Fullscreen"
-msgstr ""
+msgstr "लाइटबॉक्स और फुलस्क्रीन"
 
-#: includes/docs.php:495
+#: includes/docs.php:491
 msgid "Lightbox & Fullscreen Preview"
-msgstr ""
+msgstr "लाइटबॉक्स और फुलस्क्रीन पूर्वावलोकन"
 
-#: admin/settings.php:1389
-msgid "Lightbox & Fullscreen Settings"
-msgstr ""
-
-#: includes/docs.php:498
+#: includes/docs.php:494
 msgid "Lightbox Engines:"
-msgstr ""
+msgstr "लाइटबॉक्स इंजन:"
 
-#: admin/settings.php:1393
+#: admin/settings.php:1681
 msgid "Lightbox Options"
-msgstr ""
+msgstr "लाइटबॉक्स विकल्प"
 
-#: admin/settings.php:1116
+#: admin/settings.php:1328
 msgid "Link Entire Slide Image"
-msgstr ""
+msgstr "संपूर्ण स्लाइड छवि को लिंक करें"
 
-#: init.php:366
+#: init.php:282
 msgid "Live Preview"
-msgstr ""
+msgstr "लाइव पूर्वावलोकन"
 
-#: admin/settings.php:913
+#: admin/settings.php:1063
 msgid "Live Preview:"
-msgstr ""
+msgstr "लाइव पूर्वावलोकन:"
 
-#: init.php:590
+#: init.php:513
 msgid "Live Slider Preview"
-msgstr ""
+msgstr "लाइव स्लाइडर पूर्वावलोकन"
 
-#: includes/docs.php:475 includes/global-settings.php:840
+#: includes/docs.php:475
 msgid "Live Typography Preview"
-msgstr ""
+msgstr "लाइव टाइपोग्राफी पूर्वावलोकन"
 
-#: init.php:1348
+#. translators: %s: Video provider name
+#: init.php:1319
 msgid "Loaded existing %s cover from Media Library!"
-msgstr ""
+msgstr "मीडिया लाइब्रेरी से मौजूदा %s कवर लोड किया गया!"
 
-#: includes/global-settings.php:528
+#: includes/global-settings.php:675
 msgid "Loading Icon Color"
-msgstr ""
+msgstr "चिह्न रंग लोड हो रहा है"
 
-#: includes/global-settings.php:512
-msgid "Loading Icon Style"
-msgstr ""
+#: includes/global-settings.php:753
+msgid "Loading Icon Style Presets"
+msgstr "आइकन स्टाइल प्रीसेट लोड हो रहा है"
 
-#: init.php:608
+#: init.php:531
 msgid "Loading Preview..."
-msgstr ""
+msgstr "पूर्वावलोकन लोड हो रहा है..."
 
-#: includes/docs.php:579
+#: includes/docs.php:574
 msgid "Located at UR Image Slider → Analytics:"
-msgstr ""
+msgstr "यूआर इमेज स्लाइडर → एनालिटिक्स पर स्थित:"
 
-#: includes/docs.php:536
+#: includes/docs.php:532
 msgid "Located at UR Image Slider → Global Settings:"
-msgstr ""
+msgstr "यूआर छवि स्लाइडर → वैश्विक सेटिंग्स पर स्थित:"
 
-#: includes/docs.php:517
+#: includes/docs.php:513
 msgid "Logo / PNG Watermarks"
-msgstr ""
+msgstr "लोगो/पीएनजी वॉटरमार्क"
 
-#: admin/settings.php:1499 admin/settings.php:1534
+#: admin/settings.php:1785 admin/settings.php:1820
 msgid "Logo Image"
-msgstr ""
+msgstr "लोगो छवि"
 
-#: admin/settings.php:1550
+#: admin/settings.php:1836
 msgid "Logo Scale / Size"
-msgstr ""
+msgstr "लोगो स्केल/आकार"
 
-#: admin/settings.php:734
+#: admin/settings.php:758
 msgid "Low (80px)"
-msgstr ""
+msgstr "निम्न (80px)"
 
-#: admin/settings.php:906
-msgid "Manage Fonts"
-msgstr ""
+#: admin/settings.php:929
+msgid "Maintain uniform height while allowing slide widths to adjust automatically to content (SliderPro autoSlideSize)."
+msgstr "स्लाइड की चौड़ाई को सामग्री के अनुसार स्वचालित रूप से समायोजित करने की अनुमति देते हुए एक समान ऊंचाई बनाए रखें (स्लाइडरप्रो ऑटोस्लाइडसाइज़)।"
 
-#: includes/analytics.php:724 includes/defaults.php:506
-msgid "Manage Global Settings"
-msgstr ""
+#: admin/settings.php:914
+msgid "Maintains exact fixed pixel height"
+msgstr "सटीक निश्चित पिक्सेल ऊँचाई बनाए रखता है"
 
-#: includes/defaults.php:498
-msgid "Manage Sliders"
-msgstr ""
-
-#: admin/settings.php:904
+#: admin/settings.php:1054
 msgid "Manage all custom and accessibility fonts in Global Settings"
-msgstr ""
+msgstr "ग्लोबल सेटिंग्स में सभी कस्टम और एक्सेसिबिलिटी फ़ॉन्ट प्रबंधित करें"
+
+#: admin/settings.php:1056
+msgid "Manage Fonts"
+msgstr "फ़ॉन्ट प्रबंधित करें"
+
+#: includes/defaults.php:737
+msgid "Manage Global Settings"
+msgstr "वैश्विक सेटिंग्स प्रबंधित करें"
+
+#: includes/defaults.php:729 includes/global-settings.php:815
+msgid "Manage Sliders"
+msgstr "स्लाइडर प्रबंधित करें"
+
+#: admin/settings.php:2195 admin/upgrade-to-pro.php:313
+msgid "Manual Image & Video Slides Upload"
+msgstr "मैन्युअल छवि और वीडियो स्लाइड अपलोड करें"
+
+#: admin/settings.php:470
+msgid "Manual slides are preserved safely in your database. Switch back to \"Upload Images / Manual\" anytime to view and edit them."
+msgstr "मैन्युअल स्लाइड आपके डेटाबेस में सुरक्षित रूप से संरक्षित हैं। उन्हें देखने और संपादित करने के लिए किसी भी समय \"छवियां अपलोड करें/मैन्युअल\" पर वापस जाएं।"
 
 #: includes/docs.php:313
 msgid "Manual Uploads (Images & Videos)"
-msgstr ""
+msgstr "मैन्युअल अपलोड (चित्र एवं वीडियो)"
 
-#: admin/settings.php:456
-msgid "Manual slides are preserved safely in your database. Switch back to \"Upload Images / Manual\" anytime to view and edit them."
-msgstr ""
-
-#: admin/settings.php:361
-msgid "Maximum Slides Count"
-msgstr ""
-
-#: admin/settings.php:362
+#: admin/settings.php:376
 msgid "Maximum number of dynamic slides to load (1 - 50)."
-msgstr ""
+msgstr "लोड करने के लिए गतिशील स्लाइडों की अधिकतम संख्या (1 - 50)।"
 
-#: includes/docs.php:582
+#: admin/settings.php:375
+msgid "Maximum Slides Count"
+msgstr "अधिकतम स्लाइड संख्या"
+
+#: admin/settings.php:2632
+msgid "Maybe Later"
+msgstr "शायद बाद में"
+
+#: includes/docs.php:577
 msgid "Measures user engagement as visitors swipe or click through slides."
-msgstr ""
+msgstr "जैसे ही विज़िटर स्वाइप करते हैं या स्लाइड पर क्लिक करते हैं, उपयोगकर्ता की सहभागिता को मापता है।"
 
-#: admin/settings.php:706
-msgid "Medium (1.12x)"
-msgstr ""
-
-#: admin/settings.php:731
+#: admin/settings.php:755
 msgid "Medium (50px)"
-msgstr ""
+msgstr "मध्यम (50पिक्सेल)"
 
-#: admin/settings.php:689
+#: admin/settings.php:712
 msgid "Medium Large (max 768px)"
-msgstr ""
+msgstr "मध्यम बड़ा (अधिकतम 768px)"
 
 #: includes/docs.php:241
 msgid "Method"
-msgstr ""
+msgstr "तरीका"
 
-#: admin/settings.php:959
+#: admin/settings.php:1175
 msgid "Middle Left"
 msgstr "मध्य वाम"
 
-#: admin/settings.php:961
+#: admin/settings.php:1177
 msgid "Middle Right"
-msgstr "मध्य अधिकार"
+msgstr "मध्य दाहिना"
 
-#: admin/settings.php:1233
+#: admin/settings.php:1452
 msgid "Minimal"
-msgstr ""
+msgstr "न्यूनतम"
 
-#: admin/settings.php:540
+#: admin/settings.php:567
 msgid "Minimalist"
-msgstr ""
+msgstr "minimalist"
 
-#: init.php:270
+#: init.php:1436
 msgid "Missing slider ID."
-msgstr ""
+msgstr "स्लाइडर आईडी गुम है."
+
+#: admin/settings.php:1135
+msgid "Mobile & Sidebar Caption Box (≤ 500px)"
+msgstr "मोबाइल और साइडबार कैप्शन बॉक्स (≤ 500px)"
 
 #: includes/docs.php:216
 msgid "Modal Insert:"
-msgstr ""
+msgstr "मॉडल सम्मिलित करें:"
 
-#: includes/analytics.php:643
-msgid "Monitor audience impressions, slide completion rates, and call-to-action click engagement across all your sliders."
-msgstr ""
+#: admin/settings.php:2038 admin/upgrade-to-pro.php:156
+msgid "Monitor slider engagement with an integrated analytics dashboard. Track overall views, individual slide clicks, click-through rates, and export CSV reports."
+msgstr "एक एकीकृत एनालिटिक्स डैशबोर्ड के साथ स्लाइडर सहभागिता की निगरानी करें। समग्र दृश्य, व्यक्तिगत स्लाइड क्लिक, क्लिक-थ्रू दरें ट्रैक करें और CSV रिपोर्ट निर्यात करें।"
 
-#: admin/settings.php:382
+#: admin/settings.php:396
 msgid "Most Commented"
-msgstr ""
+msgstr "सर्वाधिक टिप्पणी की गई"
 
-#: admin/settings.php:1425
+#: admin/settings.php:1662
 msgid "Mouse Wheel Navigation"
-msgstr ""
+msgstr "माउस व्हील नेविगेशन"
 
-#: admin/settings.php:485
+#: admin/settings.php:499
 msgid "Multi-column thumbnail gallery grid with lightbox modal"
-msgstr ""
+msgstr "लाइटबॉक्स मोडल के साथ मल्टी-कॉलम थंबनेल गैलरी ग्रिड"
 
 #: includes/docs.php:188
 msgid "Native Block:"
-msgstr ""
+msgstr "मूल ब्लॉक:"
 
-#: admin/settings.php:73 includes/docs.php:111
+#: admin/settings.php:82 includes/docs.php:111
 msgid "Navigation & Arrows"
-msgstr ""
+msgstr "नेविगेशन और तीर"
 
-#: admin/settings.php:1204
+#: admin/settings.php:1419
 msgid "Navigation Arrow Style"
-msgstr ""
+msgstr "नेविगेशन तीर शैली"
 
 #: includes/docs.php:439
 msgid "Navigation Bullets"
-msgstr ""
+msgstr "नेविगेशन बुलेट"
 
-#: admin/settings.php:1339
+#: admin/settings.php:1537
 msgid "Navigation Colors"
-msgstr ""
+msgstr "नेविगेशन रंग"
 
-#: admin/settings.php:1137
+#: admin/settings.php:1349
 msgid "Navigation Configurations"
-msgstr ""
+msgstr "नेविगेशन कॉन्फ़िगरेशन"
 
-#: admin/settings.php:1323
+#: admin/settings.php:1613
 msgid "Navigation Content (Layout 5)"
-msgstr ""
+msgstr "नेविगेशन सामग्री (लेआउट 5)"
 
 #: includes/docs.php:425
 msgid "Navigation Controls & Accessibility"
-msgstr ""
+msgstr "नेविगेशन नियंत्रण और पहुंच"
 
-#: admin/settings.php:1185
+#: admin/settings.php:1400
 msgid "Navigation Icon Shape"
-msgstr ""
+msgstr "नेविगेशन चिह्न आकार"
 
-#: admin/settings.php:1307
+#: admin/settings.php:1597
 msgid "Navigation Position (Layout 5)"
-msgstr ""
+msgstr "नेविगेशन स्थिति (लेआउट 5)"
 
-#: admin/settings.php:2625
-msgid "Network error while purging cache."
-msgstr ""
-
-#: admin/settings.php:550
+#: admin/settings.php:579
 msgid "Neumorphic"
-msgstr ""
+msgstr "न्यूमॉर्फिक"
 
-#: init.php:288
+#: init.php:199
 msgid "New Image Slider"
 msgstr "नई छवि स्लाइडर"
 
-#: admin/settings.php:1742
-msgid "New Window (_blank)"
-msgstr ""
-
-#: admin/settings.php:1770
+#: admin/settings.php:2465
 msgid "Next"
-msgstr ""
+msgstr "अगला"
 
-#: layouts/layout-1.php:143 layouts/layout-2.php:132 layouts/layout-3.php:157
-#: layouts/layout-4.php:132 layouts/layout-5.php:147
+#: layouts/layout-3.php:192
 msgid "Next Slide"
-msgstr ""
+msgstr "अगली स्लाइड"
 
-#: admin/settings.php:585
+#: admin/settings.php:619
 msgid "No"
 msgstr "नहीं"
 
-#: includes/analytics.php:935
-msgid "No Analytics Data Recorded Yet"
-msgstr ""
+#: includes/global-settings.php:1509
+msgid "No custom fonts uploaded yet"
+msgstr "अभी तक कोई कस्टम फ़ॉन्ट अपलोड नहीं किया गया है"
 
-#: init.php:291
+#: init.php:202
 msgid "No Image Slider found"
-msgstr "छवि स्लाइडर नहीं मिला"
+msgstr "कोई छवि स्लाइडर नहीं मिला"
 
-#: init.php:292
+#: init.php:203
 msgid "No Image Slider found in Trash"
-msgstr "ट्रैश में कोई इमेज स्लाइडर नहीं मिला"
+msgstr "ट्रैश में कोई छवि स्लाइडर नहीं मिला"
 
-#: init.php:1443
+#: init.php:1625
 msgid "No Slider Found"
 msgstr "कोई स्लाइडर नहीं मिला"
 
-#: layouts/layout-1.php:748 layouts/layout-2.php:608 layouts/layout-3.php:746
-#: layouts/layout-4.php:653 layouts/layout-5.php:864
+#: includes/global-settings.php:1122
+msgid "No sliders available to export."
+msgstr "निर्यात के लिए कोई स्लाइडर उपलब्ध नहीं है."
+
+#: includes/global-settings.php:597
+msgid "No sliders found in the database to export."
+msgstr "निर्यात करने के लिए डेटाबेस में कोई स्लाइडर नहीं मिला।"
+
+#: layouts/layout-3.php:869
 msgid "No Slides Found In Slider."
-msgstr "कोई स्लाइडर नहीं मिला"
+msgstr "स्लाइडर में कोई स्लाइड नहीं मिली."
 
-#: includes/global-settings.php:831 includes/global-settings.php:1401
-msgid "No custom fonts uploaded yet"
-msgstr ""
-
-#: includes/global-settings.php:640
-msgid "No other user roles detected."
-msgstr ""
-
-#: includes/analytics.php:1036
-msgid "No recent events recorded yet."
-msgstr ""
-
-#: includes/global-settings.php:988
-msgid "No sliders found in your site yet."
-msgstr ""
-
-#: admin/settings.php:1300
+#: admin/settings.php:1524
 msgid "None"
-msgstr ""
+msgstr "कोई नहीं"
 
-#: admin/settings.php:827
+#: admin/settings.php:947
 msgid "None (Original Image Size)"
-msgstr ""
+msgstr "कोई नहीं (मूल छवि आकार)"
 
-#: admin/settings.php:91
+#: admin/settings.php:105
 msgid "Notice: Settings Reset to Default Values"
-msgstr ""
+msgstr "सूचना: सेटिंग्स डिफ़ॉल्ट मानों पर रीसेट हो गईं"
 
-#: admin/settings.php:1691
+#: admin/settings.php:2442
 msgid "Numbered List"
-msgstr ""
+msgstr "क्रमांकित सूची"
 
-#: admin/settings.php:1330
+#: admin/settings.php:1620
 msgid "Numbering (1, 2, 3...)"
-msgstr ""
+msgstr "क्रमांकन (1, 2, 3...)"
 
-#: admin/settings.php:1120
+#: init.php:743
+msgid "Only Vimeo video URLs are supported in the Free version. YouTube, Dailymotion and self-hosted videos require Ultimate Responsive Image Slider Pro."
+msgstr "निःशुल्क संस्करण में केवल Vimeo वीडियो URL समर्थित हैं। यूट्यूब, डेलीमोशन और स्वयं-होस्ट किए गए वीडियो के लिए अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो की आवश्यकता होती है।"
+
+#: admin/settings.php:1332
 msgid "Open In New Window"
-msgstr ""
+msgstr "नई विंडो में खोलें"
 
-#: admin/settings.php:1121
+#: admin/settings.php:1333
 msgid "Open In Same Window"
-msgstr ""
+msgstr "एक ही विंडो में खोलें"
 
-#: admin/settings.php:1740
-msgid "Open Link In"
-msgstr ""
-
-#: admin/settings.php:1714
-msgid "Optional per-slide button"
-msgstr ""
-
-#: admin/settings.php:331
+#: admin/settings.php:345
 msgid "Optionally filter content by a category or custom taxonomy."
-msgstr ""
+msgstr "वैकल्पिक रूप से किसी श्रेणी या कस्टम वर्गीकरण के आधार पर सामग्री फ़िल्टर करें।"
 
 #: includes/docs.php:430
 msgid "Options & Usage"
-msgstr ""
+msgstr "विकल्प एवं उपयोग"
 
-#: admin/settings.php:670
+#: admin/settings.php:980
 msgid "Orientation for thumbnail carousel transition in Layout 5."
-msgstr ""
+msgstr "लेआउट 5 में थंबनेल हिंडोला संक्रमण के लिए अभिविन्यास।"
 
-#: admin/settings.php:1064
+#: admin/settings.php:1271
 msgid "Outlined"
-msgstr ""
+msgstr "उल्लिखित"
 
-#: admin/settings.php:1734
-msgid "Outlined Button"
-msgstr ""
+#: includes/dynamic-source.php:33
+msgid "Pages (Pro)"
+msgstr "पेज (प्रो)"
 
-#: includes/docs.php:259
-msgid "PHP Template Code"
-msgstr ""
-
-#: includes/docs.php:598
-msgid "PHP Template Implementation"
-msgstr ""
-
-#: init.php:855
-msgid "PHP Template Tag"
-msgstr ""
-
-#: includes/docs.php:225
-msgid "PHP Templates (Theme Devs)"
-msgstr ""
-
-#: init.php:293
+#: init.php:204
 msgid "Parent Image Slider:"
-msgstr "जनक छवि स्लाइडर:"
+msgstr "मूल छवि स्लाइडर:"
 
 #: includes/docs.php:217
 msgid "Paste [URISP id=XXX] directly into Visual or Text mode at the desired cursor position."
-msgstr ""
+msgstr "[URISP id=XXX]को इच्छित कर्सर स्थिति पर सीधे विज़ुअल या टेक्स्ट मोड में चिपकाएँ।"
 
-#: init.php:844
+#: init.php:857
 msgid "Paste this shortcode into any Page, Post, Widget, or Page Builder:"
-msgstr ""
+msgstr "इस शॉर्टकोड को किसी भी पेज, पोस्ट, विजेट या पेज बिल्डर में पेस्ट करें:"
 
-#: admin/settings.php:582
+#: admin/settings.php:616
 msgid "Pause on Hover"
-msgstr ""
+msgstr "होवर पर रुकें"
 
 #: includes/docs.php:318
 msgid "Per-Slide Settings:"
-msgstr ""
+msgstr "प्रति-स्लाइड सेटिंग्स:"
 
-#: includes/docs.php:479
-msgid "Per-Slider Custom CSS"
-msgstr ""
-
-#: admin/settings.php:1755
-msgid "Per-slide watermark override"
-msgstr ""
-
-#: admin/settings.php:1551
+#: admin/settings.php:1837
 msgid "Percentage scale relative to the slide width (5% to 100%)."
-msgstr ""
+msgstr "स्लाइड की चौड़ाई के सापेक्ष प्रतिशत पैमाना (5% से 100%)।"
 
-#: includes/global-settings.php:473
+#: includes/global-settings.php:641
 msgid "Performance & Loading Features"
-msgstr ""
+msgstr "प्रदर्शन एवं लोडिंग सुविधाएँ"
 
-#: includes/docs.php:538
+#: includes/docs.php:534
 msgid "Performance & Optimization"
-msgstr ""
+msgstr "प्रदर्शन एवं अनुकूलन"
 
-#: includes/class-urisp-fonts.php:274 includes/class-urisp-fonts.php:307
-msgid "Permission denied."
-msgstr ""
-
-#: includes/docs.php:565
+#: includes/docs.php:560
 msgid "Permission to configure global settings, role matrix, and run Import/Export backups."
-msgstr ""
+msgstr "वैश्विक सेटिंग्स, भूमिका मैट्रिक्स को कॉन्फ़िगर करने और आयात/निर्यात बैकअप चलाने की अनुमति।"
 
-#: includes/docs.php:557
+#: includes/docs.php:552
 msgid "Permission to create, edit, duplicate, and delete sliders."
-msgstr ""
+msgstr "स्लाइडर्स बनाने, संपादित करने, डुप्लिकेट बनाने और हटाने की अनुमति।"
 
-#: includes/docs.php:561
+#: includes/docs.php:556
 msgid "Permission to view slider performance metrics, impressions, and CTR charts."
-msgstr ""
+msgstr "स्लाइडर प्रदर्शन मेट्रिक्स, इंप्रेशन और सीटीआर चार्ट देखने की अनुमति।"
 
-#: admin/settings.php:1067
+#: includes/docs.php:259
+msgid "PHP Template Code"
+msgstr "PHP टेम्पलेट कोड"
+
+#: includes/docs.php:593
+msgid "PHP Template Implementation"
+msgstr "PHP टेम्पलेट कार्यान्वयन"
+
+#: init.php:868
+msgid "PHP Template Tag"
+msgstr "PHP टेम्पलेट टैग"
+
+#: includes/docs.php:225
+msgid "PHP Templates (Theme Devs)"
+msgstr "PHP टेम्प्लेट (थीम देव)"
+
+#: admin/settings.php:1276
 msgid "Pill"
-msgstr ""
+msgstr "गोली"
 
-#: admin/settings.php:1735
-msgid "Pill Button"
-msgstr ""
-
-#: admin/settings.php:1308
+#: admin/settings.php:1598
 msgid "Placement of the thumbnail / navigation box in Layout 5."
-msgstr ""
+msgstr "लेआउट 5 में थंबनेल/नेविगेशन बॉक्स का प्लेसमेंट।"
 
-#: admin/settings.php:1262
-msgid "Placement of the thumbnail carousel in Layout 3."
-msgstr ""
+#: admin/settings.php:1488
+msgid "Placement of the thumbnail carousel in Layout 3. Free version uses Bottom by default."
+msgstr "लेआउट 3 में थंबनेल हिंडोला का प्लेसमेंट। मुफ़्त संस्करण डिफ़ॉल्ट रूप से बॉटम का उपयोग करता है।"
 
-#: includes/slide-loader.php:264
+#: includes/slide-loader.php:161
 msgid "Play Video"
-msgstr ""
+msgstr "वीडियो चलाएं"
 
-#: includes/global-settings.php:452
-msgid "Please choose a valid JSON export file to import."
-msgstr ""
+#: includes/global-settings.php:1361 includes/global-settings.php:1363
+msgid "Please choose a JSON file to import."
+msgstr "कृपया आयात करने के लिए एक JSON फ़ाइल चुनें।"
 
-#: admin/settings.php:2398
+#: admin/settings.php:3197
 msgid "Please enter a valid YouTube or Vimeo URL."
-msgstr ""
+msgstr "कृपया एक वैध YouTube या Vimeo URL दर्ज करें।"
 
-#: admin/settings.php:2260 init.php:1180
+#: admin/settings.php:3062 init.php:1161
 msgid "Please enter a video URL first."
-msgstr ""
+msgstr "कृपया पहले एक वीडियो URL दर्ज करें."
 
-#: includes/class-urisp-fonts.php:282
-msgid "Please provide a Font Family Name."
-msgstr ""
-
-#: includes/global-settings.php:1314
+#: includes/global-settings.php:1425
 msgid "Please provide or upload a font file URL."
-msgstr ""
+msgstr "कृपया एक फ़ॉन्ट फ़ाइल यूआरएल प्रदान करें या अपलोड करें।"
 
-#: includes/class-urisp-fonts.php:286
-msgid "Please provide or upload a valid font file URL (.woff2, .woff, .ttf, .otf)."
-msgstr ""
-
-#: includes/elementor-widget.php:125
+#: includes/elementor-widget.php:113
 msgid "Please select a slider from the widget settings panel on the left."
-msgstr ""
+msgstr "कृपया बाईं ओर विजेट सेटिंग पैनल से एक स्लाइडर चुनें।"
 
-#: admin/settings.php:2637
-msgid "Please select at least one slide to apply watermark action."
-msgstr ""
+#: includes/gutenberg-block.php:90
+msgid "Please select a slider in the block settings sidebar."
+msgstr "कृपया ब्लॉक सेटिंग्स साइडबार में एक स्लाइडर चुनें।"
 
-#: includes/global-settings.php:441
-msgid "Please select at least one slider or check the Global Settings box to export."
-msgstr ""
+#: includes/global-settings.php:1325 includes/global-settings.php:1327
+msgid "Please select a valid .json file."
+msgstr "कृपया एक मान्य .json फ़ाइल चुनें."
 
-#: includes/global-settings.php:1307
+#: includes/global-settings.php:599
+msgid "Please select a valid JSON backup file to import."
+msgstr "आयात करने के लिए कृपया एक वैध JSON बैकअप फ़ाइल चुनें।"
+
+#: includes/global-settings.php:595 includes/global-settings.php:1348
+#: includes/global-settings.php:1350
+msgid "Please select at least one slider to export."
+msgstr "कृपया निर्यात करने के लिए कम से कम एक स्लाइडर चुनें।"
+
+#: includes/global-settings.php:1418
 msgid "Please specify a Font Family Name."
-msgstr ""
+msgstr "कृपया एक फ़ॉन्ट परिवार नाम निर्दिष्ट करें."
 
-#: admin/settings.php:1298
-msgid "Pointer Arrow"
-msgstr ""
+#: admin/settings.php:2060 admin/upgrade-to-pro.php:178
+msgid "Plugin Feature / Capability"
+msgstr "प्लगइन सुविधा/क्षमता"
 
-#: admin/settings.php:952
+#: admin/settings.php:1525
+msgid "Pointer Arrow [PRO]"
+msgstr "सूचक तीर [प्रो]"
+
+#: admin/settings.php:1168
 msgid "Position the caption card inside the slide viewport."
-msgstr ""
+msgstr "कैप्शन कार्ड को स्लाइड व्यूपोर्ट के अंदर रखें।"
 
 #: includes/docs.php:414
 msgid "Position the card at Top Left, Top Center, Top Right, Center, Bottom Left, Bottom Center, or Bottom Right."
-msgstr ""
+msgstr "कार्ड को ऊपर बाईं ओर, ऊपर केंद्र में, ऊपर दाईं ओर, केंद्र में, नीचे बाईं ओर, नीचे केंद्र में या नीचे दाईं ओर रखें।"
 
 #: includes/docs.php:324
 msgid "Post Types:"
-msgstr ""
+msgstr "पोस्ट प्रकार:"
+
+#: includes/dynamic-source.php:32
+msgid "Posts (Pro)"
+msgstr "पोस्ट (प्रो)"
 
 #: includes/docs.php:301
 msgid "Premium split-layout displaying the main slide beside a vertical or horizontal scrolling thumbnail carousel. Excellent for product showcases, case studies, and editorial articles."
-msgstr ""
+msgstr "प्रीमियम स्प्लिट-लेआउट एक ऊर्ध्वाधर या क्षैतिज स्क्रॉलिंग थंबनेल हिंडोला के बगल में मुख्य स्लाइड प्रदर्शित करता है। उत्पाद शोकेस, केस स्टडीज़ और संपादकीय लेखों के लिए उत्कृष्ट।"
 
-#: includes/docs.php:541
+#: admin/settings.php:1895 admin/upgrade-to-pro.php:13
+msgid "Premium Superpowers & Infinite Layouts"
+msgstr "प्रीमियम महाशक्तियाँ और अनंत लेआउट"
+
+#: includes/docs.php:537
 msgid "Prevents slider CSS and JavaScript from loading on pages that do not contain an active slider."
-msgstr ""
+msgstr "स्लाइडर सीएसएस और जावास्क्रिप्ट को उन पेजों पर लोड होने से रोकता है जिनमें सक्रिय स्लाइडर नहीं है।"
 
-#: includes/global-settings.php:935 init.php:344
+#: includes/global-settings.php:1077 init.php:260
 msgid "Preview"
 msgstr "पूर्व दर्शन"
 
-#: admin/settings.php:1769
+#: admin/settings.php:2464
 msgid "Previous"
-msgstr ""
+msgstr "पहले का"
 
-#: layouts/layout-1.php:138 layouts/layout-2.php:127 layouts/layout-3.php:152
-#: layouts/layout-4.php:127 layouts/layout-5.php:142
+#: layouts/layout-3.php:187
 msgid "Previous Slide"
-msgstr ""
+msgstr "पिछली स्लाइड"
 
-#: includes/docs.php:509
+#: admin/settings.php:2325 admin/upgrade-to-pro.php:443
+msgid "Priority 24/7 Dedicated Support"
+msgstr "प्राथमिकता 24/7 समर्पित समर्थन"
+
+#: admin/settings.php:2629
+msgid "Pro Feature"
+msgstr "प्रो फ़ीचर"
+
+#: admin/settings.php:2965
+msgid "Pro Feature Notice"
+msgstr "प्रो फ़ीचर नोटिस"
+
+#: admin/settings.php:1651
+msgid "Pro Interactive Features"
+msgstr "प्रो इंटरैक्टिव सुविधाएँ"
+
+#: admin/settings.php:2068 admin/upgrade-to-pro.php:186
+msgid "Pro Version"
+msgstr "प्रो संस्करण"
+
+#: admin/settings.php:1733
+msgid "Protect your images with server-side text and PNG logo watermarks across 7 positions. The preview below demonstrates how watermarks appear in the Pro version."
+msgstr "अपनी छवियों को 7 स्थितियों में सर्वर-साइड टेक्स्ट और पीएनजी लोगो वॉटरमार्क से सुरक्षित रखें। नीचे पूर्वावलोकन दर्शाता है कि प्रो संस्करण में वॉटरमार्क कैसे दिखाई देते हैं।"
+
+#: includes/docs.php:505
 msgid "Protect your photography and digital assets from unauthorized image theft with server-side watermark stamping (fully supported for both manual image uploads and dynamic WordPress / WooCommerce feeds):"
-msgstr ""
+msgstr "सर्वर-साइड वॉटरमार्क स्टैम्पिंग के साथ अपनी फोटोग्राफी और डिजिटल संपत्तियों को अनधिकृत छवि चोरी से सुरक्षित रखें (मैन्युअल छवि अपलोड और गतिशील वर्डप्रेस / WooCommerce फ़ीड दोनों के लिए पूरी तरह से समर्थित):"
 
 #: includes/docs.php:165
 msgid "Publish & Embed"
-msgstr ""
+msgstr "प्रकाशित करें और एम्बेड करें"
 
-#: admin/settings.php:378
+#: admin/settings.php:392
 msgid "Published Date"
-msgstr ""
+msgstr "प्रकाशित तिथि"
 
-#: includes/global-settings.php:517
-msgid "Pulse Spinner"
-msgstr ""
+#: includes/global-settings.php:763
+msgid "Pulse Spinner (Default)"
+msgstr "पल्स स्पिनर (डिफ़ॉल्ट)"
 
-#: admin/settings.php:1472 includes/docs.php:525
+#: includes/docs.php:521
 msgid "Purge Cache"
-msgstr ""
+msgstr "कैश को शुद्ध करें"
 
-#: includes/analytics.php:649
-msgid "Purge all tracking data across all sliders"
-msgstr ""
-
-#: includes/analytics.php:649
-msgid "Purge tracking data for this slider"
-msgstr ""
-
-#: admin/settings.php:2601
-msgid "Purging..."
-msgstr ""
-
-#: includes/docs.php:643
-msgid "Q: Can I restore my slider settings if I made a mistake?"
-msgstr ""
-
-#: includes/docs.php:638
-msgid "Q: How do I duplicate an existing slider?"
-msgstr ""
+#: admin/settings.php:1758
+msgid "Purge Cache (Pro)"
+msgstr "पर्ज कैश (प्रो)"
 
 #: includes/docs.php:628
-msgid "Q: In Layout 1, how do I remove the blue title boxes at the bottom?"
-msgstr ""
-
-#: includes/docs.php:633
-msgid "Q: Why do my images look cropped or cut off?"
-msgstr ""
+msgid "Q: Can I restore my slider settings if I made a mistake?"
+msgstr "प्रश्न: यदि मुझसे कोई गलती हो जाए तो क्या मैं अपनी स्लाइडर सेटिंग्स को पुनर्स्थापित कर सकता हूँ?"
 
 #: includes/docs.php:623
+msgid "Q: How do I duplicate an existing slider?"
+msgstr "प्रश्न: मैं किसी मौजूदा स्लाइडर का डुप्लिकेट कैसे बनाऊं?"
+
+#: includes/docs.php:613
+msgid "Q: In Layout 1, how do I remove the blue title boxes at the bottom?"
+msgstr "प्रश्न: लेआउट 1 में, मैं नीचे नीले शीर्षक बक्से को कैसे हटाऊं?"
+
+#: includes/docs.php:618
+msgid "Q: Why do my images look cropped or cut off?"
+msgstr "प्रश्न: मेरी छवियाँ कटी हुई या कटी हुई क्यों दिखती हैं?"
+
+#: includes/docs.php:608
 msgid "Q: Why is my slider not displaying on the frontend?"
-msgstr ""
+msgstr "प्रश्न: मेरा स्लाइडर फ्रंटएंड पर प्रदर्शित क्यों नहीं हो रहा है?"
+
+#: admin/settings.php:879
+msgid "Quick Presets:"
+msgstr "त्वरित प्रीसेट:"
 
 #: includes/docs.php:105
 msgid "Quick Start & Embed"
-msgstr ""
+msgstr "त्वरित प्रारंभ एवं एम्बेड"
 
 #: includes/docs.php:144
 msgid "Quick Start Guide"
-msgstr ""
+msgstr "तुरत प्रारम्भ निर्देशिका"
 
 #: includes/docs.php:397
 msgid "Quick visual styles: Default, Minimal, Dark Mode, Elegant, and Cyber."
-msgstr ""
+msgstr "त्वरित दृश्य शैलियाँ: डिफ़ॉल्ट, न्यूनतम, डार्क मोड, सुरुचिपूर्ण और साइबर।"
 
-#: admin/settings.php:381 admin/settings.php:604
+#: admin/settings.php:395 admin/settings.php:638
 msgid "Random"
-msgstr "क्रमरहित"
+msgstr "यादृच्छिक"
 
 #: includes/docs.php:67 includes/docs.php:126
 msgid "Rate 5-Stars (Free)"
-msgstr ""
+msgstr "रेट 5-स्टार (निःशुल्क)"
 
-#: admin/settings.php:1125
+#: shortcode.php:78
+msgid "Read More"
+msgstr "और पढ़ें"
+
+#: admin/settings.php:1337
 msgid "Read More Button Text:"
-msgstr ""
+msgstr "और पढ़ें बटन टेक्स्ट:"
 
-#: admin/settings.php:1109
+#: admin/settings.php:1321
 msgid "Read More Link / Button"
-msgstr ""
+msgstr "अधिक पढ़ें लिंक/बटन"
 
-#: includes/analytics.php:999
-msgid "Recent Activity Feed"
-msgstr ""
+#: includes/global-settings.php:860
+msgid "Ready to unlock unlimited sliders, layouts 2-5, Ken Burns effects, watermarking, custom fonts, and all Pro features?"
+msgstr "असीमित स्लाइडर, लेआउट 2-5, केन बर्न्स प्रभाव, वॉटरमार्किंग, कस्टम फ़ॉन्ट और सभी प्रो सुविधाओं को अनलॉक करने के लिए तैयार हैं?"
+
+#: admin/settings.php:2336 admin/upgrade-to-pro.php:454
+msgid "Ready to Upgrade and Transform Your Sliders?"
+msgstr "क्या आप अपने स्लाइडर्स को अपग्रेड और रूपांतरित करने के लिए तैयार हैं?"
+
+#: admin/settings.php:2036 admin/upgrade-to-pro.php:154
+msgid "Real-Time Analytics & CTR Tracking"
+msgstr "रीयल-टाइम एनालिटिक्स और सीटीआर ट्रैकिंग"
+
+#: admin/settings.php:2308 admin/upgrade-to-pro.php:426
+msgid "Real-Time Analytics Dashboard & CTR Tracking"
+msgstr "रीयल-टाइम एनालिटिक्स डैशबोर्ड और सीटीआर ट्रैकिंग"
 
 #: includes/docs.php:185
 msgid "Recommended"
-msgstr ""
+msgstr "अनुशंसित"
 
-#: includes/docs.php:581
+#: includes/docs.php:576
 msgid "Recorded whenever a slider scrolls into the visitor's active viewport."
-msgstr ""
+msgstr "जब भी कोई स्लाइडर विज़िटर के सक्रिय व्यूपोर्ट में स्क्रॉल करता है तो रिकॉर्ड किया जाता है।"
 
-#: init.php:593
+#: init.php:516
 msgid "Refresh Preview"
-msgstr ""
+msgstr "पूर्वावलोकन ताज़ा करें"
 
-#: includes/global-settings.php:816
-msgid "Registered Custom Fonts Library"
-msgstr ""
+#: includes/global-settings.php:1549
+msgid "Remove"
+msgstr "निकालना"
 
-#: admin/settings.php:1694
+#: includes/global-settings.php:1547
+msgid "Remove Font"
+msgstr "फ़ॉन्ट हटाएँ"
+
+#: admin/settings.php:2445
 msgid "Remove Formatting"
-msgstr ""
+msgstr "फ़ॉर्मेटिंग हटाएँ"
 
-#: admin/settings.php:1440
-msgid "Reset All Settings to Defaults"
-msgstr ""
-
-#: includes/analytics.php:648
-msgid "Reset Analytics"
-msgstr ""
-
-#: admin/settings.php:1448
-msgid "Reset Settings"
-msgstr ""
-
-#: admin/settings.php:54
-msgid "Reset Settings to Defaults"
-msgstr ""
-
-#: includes/docs.php:500
-msgid "Reset Settings:"
-msgstr ""
-
-#: includes/analytics.php:648
-msgid "Reset Slider Analytics"
-msgstr ""
-
-#: admin/settings.php:52
+#: admin/settings.php:53
 msgid "Reset all configuration settings back to default values"
-msgstr ""
+msgstr "सभी कॉन्फ़िगरेशन सेटिंग्स को डिफ़ॉल्ट मानों पर वापस रीसेट करें"
 
-#: admin/settings.php:1446
+#: admin/settings.php:1708
+msgid "Reset All Settings to Defaults"
+msgstr "सभी सेटिंग्स को डिफ़ॉल्ट पर रीसेट करें"
+
+#: admin/settings.php:1714
 msgid "Reset all settings to defaults"
-msgstr ""
+msgstr "सभी सेटिंग्स को डिफ़ॉल्ट पर रीसेट करें"
+
+#: admin/settings.php:1716 admin/settings.php:3516
+msgid "Reset Settings"
+msgstr "सेटिंग्स फिर से करिए"
+
+#: admin/settings.php:55
+msgid "Reset Settings to Defaults"
+msgstr "सेटिंग्स को डिफ़ॉल्ट पर रीसेट करें"
+
+#: includes/docs.php:496
+msgid "Reset Settings:"
+msgstr "सेटिंग्स फिर से करिए:"
+
+#: admin/settings.php:3518
+msgid "Reset to Defaults"
+msgstr "डिफ़ॉल्ट पर पुनः सेट करें"
+
+#: admin/settings.php:904
+msgid "Responsive (Aspect Ratio)"
+msgstr "उत्तरदायी (पहलू अनुपात)"
 
 #: includes/docs.php:285
 msgid "Responsive Grid Lightbox Gallery"
-msgstr ""
+msgstr "रिस्पॉन्सिव ग्रिड लाइटबॉक्स गैलरी"
 
-#: includes/global-settings.php:1038
-msgid "Restore Global Settings & Custom CSS (if present in the file)"
-msgstr ""
-
-#: admin/settings.php:1443
+#: admin/settings.php:1711
 msgid "Restore all layout, typography, navigation, colors, and watermark options to their original default values. Uploaded slides and images will not be affected."
-msgstr ""
+msgstr "सभी लेआउट, टाइपोग्राफी, नेविगेशन, रंग और वॉटरमार्क विकल्पों को उनके मूल डिफ़ॉल्ट मानों पर पुनर्स्थापित करें। अपलोड की गई स्लाइड और छवियाँ प्रभावित नहीं होंगी।"
 
-#: admin/settings.php:1658
+#: admin/settings.php:2409
 msgid "Revert"
-msgstr ""
+msgstr "फिर लौट आना"
 
-#: admin/settings.php:2344
+#: admin/settings.php:3149
 msgid "Reverted to original uploaded image."
-msgstr ""
+msgstr "मूल अपलोड की गई छवि पर वापस लाया गया।"
 
-#: admin/settings.php:546
+#: admin/settings.php:574
 msgid "Rich gradient accents"
-msgstr ""
+msgstr "समृद्ध ढाल उच्चारण"
 
-#: admin/settings.php:1269 admin/settings.php:1313
+#: admin/settings.php:1603
 msgid "Right"
-msgstr ""
+msgstr "सही"
 
-#: includes/docs.php:545
+#: admin/settings.php:1495
+msgid "Right [PRO]"
+msgstr "सही [प्रो]"
+
+#: includes/docs.php:540
 msgid "Role-Based Access Control (RBAC)"
-msgstr ""
+msgstr "भूमिका-आधारित अभिगम नियंत्रण (आरबीएसी)"
 
-#: includes/docs.php:500
+#: admin/settings.php:1968 admin/upgrade-to-pro.php:86
+msgid "Safeguard your original photographs against theft. Stamp custom text and transparent PNG logos across 7 anchor positions with adjustable opacity."
+msgstr "अपनी मूल तस्वीरों को चोरी से सुरक्षित रखें। समायोज्य अस्पष्टता के साथ 7 एंकर पदों पर कस्टम टेक्स्ट और पारदर्शी पीएनजी लोगो पर मुहर लगाएं।"
+
+#: includes/docs.php:496
 msgid "Safely restores all slider options to official plugin defaults with a single click without deleting your uploaded images."
-msgstr ""
+msgstr "आपकी अपलोड की गई छवियों को हटाए बिना एक क्लिक से सभी स्लाइडर विकल्पों को आधिकारिक प्लगइन डिफ़ॉल्ट पर सुरक्षित रूप से पुनर्स्थापित करता है।"
 
-#: includes/dynamic-source.php:193
-msgid "Sale!"
-msgstr ""
-
-#: admin/settings.php:1743
-msgid "Same Window (_self)"
-msgstr ""
-
-#: admin/settings.php:1772
+#: admin/settings.php:2467
 msgid "Save & Close"
-msgstr ""
+msgstr "सहेजे बंद करें"
 
-#: admin/settings.php:100
+#: includes/global-settings.php:958
+msgid "Save & Register Font (Pro)"
+msgstr "फ़ॉन्ट सहेजें और पंजीकृत करें (प्रो)"
+
+#: admin/settings.php:114
 msgid "Save & Update Now"
-msgstr ""
+msgstr "अभी सहेजें और अपडेट करें"
 
-#: includes/global-settings.php:672
+#: includes/global-settings.php:689
 msgid "Save Global Settings"
-msgstr ""
+msgstr "वैश्विक सेटिंग्स सहेजें"
 
-#: init.php:290
-msgid "Search Image Slider"
-msgstr "छवि स्लाइडर खोजें"
+#: includes/global-settings.php:1232
+msgid "Saving Settings..."
+msgstr "सेटिंग्स सहेजी जा रही हैं..."
+
+#: admin/settings.php:902
+msgid "Scales height proportionally maintaining aspect ratio on all devices (Recommended)"
+msgstr "सभी उपकरणों पर आनुपातिक रूप से पहलू अनुपात बनाए रखते हुए ऊंचाई मापें (अनुशंसित)"
+
+#: includes/global-settings.php:994
+msgid "Scientifically proven to reduce visual stress and increase reading fluency."
+msgstr "दृश्य तनाव को कम करने और पढ़ने के प्रवाह को बढ़ाने के लिए वैज्ञानिक रूप से सिद्ध।"
 
 #: includes/docs.php:89
 msgid "Search documentation topics, settings, or shortcodes (e.g. Ken Burns, watermark, layout 1, video, autoplay)..."
-msgstr ""
+msgstr "दस्तावेज़ीकरण विषय, सेटिंग्स, या शॉर्टकोड खोजें (उदाहरण के लिए केन बर्न्स, वॉटरमार्क, लेआउट 1, वीडियो, ऑटोप्ले)..."
 
 #: includes/docs.php:202
-msgid "Search for the \"UR Image Slider\" widget in Elementor panel, drag it into any section, and pick your slider."
-msgstr ""
+msgid "Search for the \"Ultimate Responsive Image Slider\" widget in Elementor panel, drag it into any section, and pick your slider."
+msgstr "एलीमेंटर पैनल में \"अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर\" विजेट खोजें, इसे किसी भी सेक्शन में खींचें, और अपना स्लाइडर चुनें।"
 
-#: admin/settings.php:138 admin/settings.php:512 admin/settings.php:1829
+#: init.php:201
+msgid "Search Image Slider"
+msgstr "छवि स्लाइडर खोजें"
+
+#: admin/settings.php:152
 msgid "Select"
-msgstr ""
+msgstr "चुनना"
 
-#: includes/global-settings.php:922
+#: includes/global-settings.php:1064
 msgid "Select / Deselect All Sliders"
-msgstr ""
+msgstr "सभी स्लाइडर्स का चयन/चयन रद्द करें"
 
-#: admin/settings.php:155
-msgid "Select All"
-msgstr ""
-
-#: includes/docs.php:160
-msgid "Select Layout"
-msgstr ""
-
-#: init.php:1425
-msgid "Select Ultimate Responsive Image Slider Shortcode To Insert Into Content"
-msgstr "सामग्री में सम्मिलित करने के लिए अंतिम उत्तरदायी छवि स्लाइडर शोर्ट का चयन करें"
-
-#: init.php:1400
-msgid "Select Ultimate Responsive Image Slider Shortcode to insert into post"
-msgstr "पोस्ट में डालने के लिए अंतिम उत्तरदायी छवि स्लाइडर शोर्ट का चयन करें"
-
-#: admin/settings.php:2575
-msgid "Select Watermark Logo Image"
-msgstr ""
-
-#: admin/settings.php:1535
+#: admin/settings.php:1821
 msgid "Select a transparent PNG or JPG logo to stamp onto slides. Alpha transparency is preserved flawlessly."
-msgstr ""
+msgstr "स्लाइड पर मुहर लगाने के लिए एक पारदर्शी पीएनजी या जेपीजी लोगो का चयन करें। अल्फा पारदर्शिता त्रुटिहीन रूप से संरक्षित है।"
 
-#: admin/settings.php:1293
+#: admin/settings.php:1519
 msgid "Select active indicator style for selected thumbnail."
-msgstr ""
+msgstr "चयनित थंबनेल के लिए सक्रिय संकेतक शैली का चयन करें।"
+
+#: admin/settings.php:169
+msgid "Select All"
+msgstr "सबका चयन करें"
 
 #: includes/docs.php:189
 msgid "Select any slider from the dropdown. Live ServerSideRender instantly displays the real slides and navigation inside the editor!"
-msgstr ""
+msgstr "ड्रॉपडाउन से कोई भी स्लाइडर चुनें. लाइव सर्वरसाइडरेंडर तुरंत संपादक के अंदर वास्तविक स्लाइड और नेविगेशन प्रदर्शित करता है!"
 
-#: admin/settings.php:1186
+#: admin/settings.php:1401
 msgid "Select corner radius / shape for arrows and fullscreen button."
-msgstr ""
+msgstr "तीरों और फ़ुलस्क्रीन बटन के लिए कोने की त्रिज्या/आकार का चयन करें।"
 
-#: admin/settings.php:373
+#: admin/settings.php:387
 msgid "Select criterion for sorting dynamic slides."
-msgstr ""
+msgstr "गतिशील स्लाइडों को क्रमबद्ध करने के लिए मानदंड का चयन करें।"
 
-#: admin/settings.php:472
+#: admin/settings.php:486
 msgid "Select from 5 responsive visual architectures. Click any card to apply the layout immediately."
-msgstr ""
+msgstr "5 रिस्पॉन्सिव विज़ुअल आर्किटेक्चर में से चुनें। लेआउट को तुरंत लागू करने के लिए किसी भी कार्ड पर क्लिक करें।"
 
-#: admin/settings.php:2824 includes/global-settings.php:1272
+#: includes/docs.php:160
+msgid "Select Layout"
+msgstr "लेआउट चुनें"
+
+#: includes/global-settings.php:1383
 msgid "Select or Upload Font File (.woff2, .woff, .ttf, .otf)"
-msgstr ""
+msgstr "फ़ॉन्ट फ़ाइल चुनें या अपलोड करें (.woff2, .woff, .ttf, .otf)"
 
-#: admin/settings.php:223 init.php:898
+#: admin/settings.php:225 init.php:913
 msgid "Select slide"
-msgstr ""
+msgstr "स्लाइड का चयन करें"
 
-#: includes/global-settings.php:903
+#: includes/global-settings.php:1057
 msgid "Select the sliders you want to export into a portable JSON backup file."
-msgstr ""
+msgstr "उन स्लाइडर्स का चयन करें जिन्हें आप पोर्टेबल JSON बैकअप फ़ाइल में निर्यात करना चाहते हैं।"
 
-#: includes/global-settings.php:513
-msgid "Select the visual animation style for the frontend loading icon."
-msgstr ""
-
-#: admin/settings.php:859
+#: admin/settings.php:1008
 msgid "Select typography for slide titles and descriptions, choose accessibility presets, or upload a custom font."
-msgstr ""
+msgstr "स्लाइड शीर्षक और विवरण के लिए टाइपोग्राफी चुनें, एक्सेसिबिलिटी प्रीसेट चुनें, या एक कस्टम फ़ॉन्ट अपलोड करें।"
 
-#: admin/settings.php:311
+#: init.php:1616
+msgid "Select Ultimate Responsive Image Slider Shortcode To Insert Into Content"
+msgstr "सामग्री में डालने के लिए अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर शॉर्टकोड का चयन करें"
+
+#: init.php:1572
+msgid "Select Ultimate Responsive Image Slider Shortcode to insert into post"
+msgstr "पोस्ट में डालने के लिए अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर शॉर्टकोड चुनें"
+
+#: admin/settings.php:325
 msgid "Select which post type to pull featured images and titles from."
-msgstr ""
+msgstr "चुनें कि किस पोस्ट प्रकार से चुनिंदा चित्र और शीर्षक निकाले जाएं।"
 
-#: admin/settings.php:1368
+#: includes/global-settings.php:1067 includes/global-settings.php:1290
+msgid "selected"
+msgstr "चयनित"
+
+#: admin/settings.php:1566
 msgid "Selected Thumbnail Border / Active Color"
-msgstr ""
+msgstr "चयनित थंबनेल बॉर्डर/सक्रिय रंग"
 
-#: admin/settings.php:1639
-msgid "Self-Hosted (MP4 / WebM)"
-msgstr ""
+#: admin/settings.php:2930
+msgid "Self-Hosted is a Pro Feature:"
+msgstr "सेल्फ-होस्टेड एक प्रो फीचर है:"
 
-#: admin/settings.php:1671
+#: admin/settings.php:2390
+msgid "Self-Hosted MP4 / WebM (Pro Only)"
+msgstr "स्व-होस्टेड MP4 / WebM (केवल प्रो)"
+
+#: admin/settings.php:2166 admin/upgrade-to-pro.php:284
+msgid "Self-Hosted MP4 / WebM / OGG Video Slider"
+msgstr "स्व-होस्टेड MP4 / WebM / OGG वीडियो स्लाइडर"
+
+#: init.php:1178
+msgid "Self-Hosted MP4 / WebM video integration is available in Ultimate Responsive Image Slider Pro. Free version supports Vimeo only."
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो में सेल्फ-होस्टेड MP4/WebM वीडियो इंटीग्रेशन उपलब्ध है। मुफ़्त संस्करण केवल Vimeo का समर्थन करता है।"
+
+#: admin/settings.php:3166
+msgid "Self-Hosted Video is a Pro Feature:"
+msgstr "स्व-होस्ट किया गया वीडियो एक प्रो फ़ीचर है:"
+
+#: admin/settings.php:2422
 msgid "Self-hosted video plays directly inside a native responsive HTML5 player with controls. Your uploaded slide image serves as the video cover."
-msgstr ""
+msgstr "स्व-होस्ट किया गया वीडियो नियंत्रण के साथ सीधे देशी प्रतिक्रियाशील HTML5 प्लेयर के अंदर चलता है। आपकी अपलोड की गई स्लाइड छवि वीडियो कवर के रूप में कार्य करती है।"
 
-#: includes/global-settings.php:1415
+#: includes/global-settings.php:1534
+msgid "Server Error"
+msgstr "सर्वर त्रुटि"
+
+#: includes/global-settings.php:1531
 msgid "Server error while deleting font."
-msgstr ""
+msgstr "फ़ॉन्ट हटाते समय सर्वर त्रुटि."
 
-#: admin/settings.php:2877
-msgid "Server error while saving font."
-msgstr ""
-
-#: includes/docs.php:521
+#: includes/docs.php:517
 msgid "Server-Side Caching"
-msgstr ""
+msgstr "सर्वर-साइड कैशिंग"
 
-#: admin/settings.php:925
+#: admin/settings.php:2246 admin/upgrade-to-pro.php:364
+msgid "Server-Side Dynamic Text & Logo Watermarking"
+msgstr "सर्वर-साइड डायनेमिक टेक्स्ट और लोगो वॉटरमार्किंग"
+
+#: admin/settings.php:1075
 msgid "Set font size for the slide title and description overlay text."
-msgstr ""
+msgstr "स्लाइड शीर्षक और विवरण ओवरले टेक्स्ट के लिए फ़ॉन्ट आकार सेट करें।"
 
-#: admin/settings.php:612
+#: admin/settings.php:646
 msgid "Set the gap between slides in pixels."
-msgstr ""
+msgstr "स्लाइडों के बीच का अंतर पिक्सेल में सेट करें."
 
-#: admin/settings.php:1034
+#: admin/settings.php:1237
 msgid "Set the transparency level of the text backgrounds."
-msgstr ""
+msgstr "टेक्स्ट पृष्ठभूमि का पारदर्शिता स्तर सेट करें।"
 
-#: admin/settings.php:1277
+#: admin/settings.php:1503
 msgid "Set width and height for individual thumbnail images."
-msgstr ""
+msgstr "अलग-अलग थंबनेल छवियों के लिए चौड़ाई और ऊंचाई सेट करें।"
 
 #: includes/docs.php:362
 msgid "Setting Name"
-msgstr ""
+msgstr "सेटिंग नाम"
 
-#: includes/global-settings.php:823
-msgid "Shared across all sliders on this site"
-msgstr ""
+#: admin/settings.php:3504
+msgid "Settings Reset"
+msgstr "सेटिंग्स रीसेट करें"
 
-#: admin/settings.php:1197
+#: admin/settings.php:1412
 msgid "Sharp"
-msgstr ""
+msgstr "तीखा"
 
-#: includes/global-settings.php:937 init.php:346
+#: includes/global-settings.php:1079 init.php:262
 msgid "Shortcode"
-msgstr ""
+msgstr "लघु कूट संख्या"
 
 #: includes/docs.php:251
 msgid "Shortcode (Standard)"
-msgstr ""
+msgstr "शॉर्टकोड (मानक)"
 
 #: includes/docs.php:191
 msgid "Shortcode Block:"
-msgstr ""
+msgstr "शॉर्टकोड ब्लॉक:"
 
-#: includes/docs.php:591
+#: includes/docs.php:586
 msgid "Shortcode Cheatsheet & Developer API"
-msgstr ""
+msgstr "शॉर्टकोड चीटशीट और डेवलपर एपीआई"
 
-#: includes/docs.php:593
-msgid "Shortcode Parameters"
-msgstr ""
+#: init.php:585
+msgid "Shortcode copied to clipboard!"
+msgstr "शॉर्टकोड क्लिपबोर्ड पर कॉपी किया गया!"
 
-#: shortcode.php:21
+#: shortcode.php:36
 msgid "Shortcode not added properly, Slider ID is missing into shortcode."
-msgstr ""
+msgstr "शॉर्टकोड ठीक से नहीं जोड़ा गया, शॉर्टकोड में स्लाइडर आईडी गायब है।"
+
+#: includes/docs.php:588
+msgid "Shortcode Parameters"
+msgstr "शॉर्टकोड पैरामीटर्स"
 
 #: includes/docs.php:255
 msgid "Shortcode with Layout Override"
-msgstr ""
+msgstr "लेआउट ओवरराइड के साथ शॉर्टकोड"
 
 #: includes/docs.php:117
 msgid "Shortcodes & Dev API"
-msgstr ""
+msgstr "शॉर्टकोड और डेव एपीआई"
 
-#: admin/settings.php:444
+#: admin/settings.php:1110 admin/settings.php:1143
+msgid "Show"
+msgstr "दिखाएँ"
+
+#: admin/settings.php:458
 msgid "Show Add to Cart / View Button"
-msgstr ""
+msgstr "कार्ट में जोड़ें/देखें बटन दिखाएं"
 
-#: admin/settings.php:1115
+#: includes/global-settings.php:662
+msgid "Show an animated spinner while the slider initializes on the frontend."
+msgstr "जब स्लाइडर फ्रंटएंड पर आरंभ होता है तो एक एनिमेटेड स्पिनर दिखाएं।"
+
+#: admin/settings.php:1327
 msgid "Show Link / Button On Slide Text"
-msgstr ""
+msgstr "स्लाइड टेक्स्ट पर लिंक/बटन दिखाएं"
 
-#: admin/settings.php:1175
+#: admin/settings.php:1389
 msgid "Show Navigation Arrows"
-msgstr ""
+msgstr "नेविगेशन तीर दिखाएँ"
 
-#: admin/settings.php:1151
+#: admin/settings.php:1364
 msgid "Show Navigation Bullets"
 msgstr "नेविगेशन बुलेट दिखाएँ"
 
-#: admin/settings.php:434
+#: admin/settings.php:448
 msgid "Show On-Sale Badge"
-msgstr ""
+msgstr "ऑन-सेल बैज दिखाएँ"
 
-#: admin/settings.php:424
+#: admin/settings.php:438
 msgid "Show Product Price"
-msgstr ""
+msgstr "उत्पाद की कीमत दिखाएँ"
 
-#: admin/settings.php:766
+#: admin/settings.php:794
 msgid "Show Slide Description"
-msgstr ""
+msgstr "स्लाइड विवरण दिखाएँ"
 
-#: admin/settings.php:756
+#: admin/settings.php:783
 msgid "Show Slide Title inside Slider"
-msgstr ""
+msgstr "स्लाइडर के अंदर स्लाइड शीर्षक दिखाएँ"
 
-#: admin/settings.php:1141
+#: admin/settings.php:1353
 msgid "Show Slider Navigation"
-msgstr ""
+msgstr "स्लाइडर नेविगेशन दिखाएँ"
 
-#: admin/settings.php:746
+#: admin/settings.php:772
 msgid "Show Slider Title"
-msgstr ""
+msgstr "स्लाइडर शीर्षक दिखाएँ"
 
-#: includes/global-settings.php:502
-msgid "Show an animated spinner while the slider initializes on the frontend."
-msgstr ""
+#: includes/global-settings.php:847
+msgid "Site-wide custom CSS rules injected across all slider instances."
+msgstr "साइट-व्यापी कस्टम सीएसएस नियम सभी स्लाइडर इंस्टेंसेस में शामिल किए गए हैं।"
 
-#: includes/analytics.php:858
-msgid "Showing top %d sliders"
-msgstr ""
-
-#: admin/settings.php:1162
+#: admin/settings.php:1376
 msgid "Size:"
-msgstr ""
+msgstr "आकार:"
 
-#: includes/global-settings.php:490
+#: includes/global-settings.php:730
 msgid "Skeleton Shimmer Loading"
-msgstr ""
+msgstr "कंकाल शिमर लोड हो रहा है"
 
-#: admin/settings.php:521
+#: admin/settings.php:546
 msgid "Skin Preset"
-msgstr ""
+msgstr "त्वचा पूर्व निर्धारित"
 
 #: includes/docs.php:396
 msgid "Skin Presets"
-msgstr ""
+msgstr "त्वचा प्रीसेट"
 
-#: includes/slide-loader.php:388
-msgid "Slide %1$d of %2$d"
-msgstr ""
-
-#: admin/settings.php:1704
+#: admin/settings.php:2455
 msgid "Slide Alt Text"
-msgstr ""
+msgstr "ऑल्ट टेक्स्ट को स्लाइड करें"
 
-#: admin/settings.php:659
+#: admin/settings.php:693
 msgid "Slide Animation"
-msgstr ""
+msgstr "स्लाइड एनीमेशन"
 
 #: includes/docs.php:377
 msgid "Slide Animation (horizontal translate) or Fade Animation (smooth cross-dissolve opacity)."
-msgstr ""
+msgstr "स्लाइड एनीमेशन (क्षैतिज अनुवाद) या फ़ेड एनीमेशन (सुचारू क्रॉस-विघटित अपारदर्शिता)।"
 
 #: includes/docs.php:411
 msgid "Slide Captions, Titles & CTA Buttons"
-msgstr ""
+msgstr "स्लाइड कैप्शन, शीर्षक और सीटीए बटन"
 
 #: includes/docs.php:326
 msgid "Slide Count & Ordering:"
-msgstr ""
+msgstr "स्लाइड गणना एवं क्रम:"
 
-#: admin/settings.php:1682
+#: admin/settings.php:2433
 msgid "Slide Description"
 msgstr "स्लाइड विवरण"
 
-#: admin/settings.php:611
+#: admin/settings.php:645
 msgid "Slide Distance"
 msgstr "स्लाइड दूरी"
 
+#: admin/settings.php:1194
+msgid "Slide From Down"
+msgstr "नीचे से स्लाइड करें"
+
+#: admin/settings.php:1197
+msgid "Slide From Left [PRO]"
+msgstr "बाईं ओर से स्लाइड [प्रो]"
+
+#: admin/settings.php:1198
+msgid "Slide From Right [PRO]"
+msgstr "दाईं ओर से स्लाइड करें [प्रो]"
+
+#: admin/settings.php:1193
+msgid "Slide From Up"
+msgstr "ऊपर से स्लाइड करें"
+
+#: includes/analytics.php:62
+msgid "Slide Impressions"
+msgstr "स्लाइड इंप्रेशन"
+
 #: includes/docs.php:417
 msgid "Slide Link Behavior:"
-msgstr ""
+msgstr "स्लाइड लिंक व्यवहार:"
 
-#: admin/settings.php:1700
+#: includes/analytics.php:67
+msgid "Slide Link Clicks"
+msgstr "स्लाइड लिंक क्लिक"
+
+#: admin/settings.php:2451
 msgid "Slide Link URL"
 msgstr "स्लाइड लिंक यूआरएल"
 
-#: admin/settings.php:1620
+#: admin/settings.php:2371
 msgid "Slide Media Type"
-msgstr ""
+msgstr "स्लाइड मीडिया प्रकार"
 
-#: admin/settings.php:592
+#: admin/settings.php:626
 msgid "Slide Order"
-msgstr "स्लाइड आदेश"
+msgstr "स्लाइड क्रम"
 
 #: includes/docs.php:388
 msgid "Slide Ordering"
-msgstr ""
+msgstr "स्लाइड क्रम"
 
-#: admin/settings.php:924
+#: admin/settings.php:1074
 msgid "Slide Overlay Font Sizes"
-msgstr ""
+msgstr "स्लाइड ओवरले फ़ॉन्ट आकार"
 
-#: includes/docs.php:486
+#: includes/docs.php:482
 msgid "Slide Overlay Font Sizes:"
-msgstr ""
+msgstr "स्लाइड ओवरले फ़ॉन्ट आकार:"
 
 #: includes/docs.php:317
 msgid "Slide Reordering:"
-msgstr ""
+msgstr "स्लाइड पुन: व्यवस्थित करना:"
 
-#: admin/settings.php:1677
+#: admin/settings.php:2428
 msgid "Slide Title"
-msgstr "शीर्षक स्लाइड"
+msgstr "स्लाइड शीर्षक"
 
-#: includes/docs.php:582
+#: includes/docs.php:577
 msgid "Slide Transitions:"
-msgstr ""
+msgstr "स्लाइड संक्रमण:"
 
-#: admin/settings.php:1006
+#: admin/settings.php:1213
 msgid "Slide Typography Colors"
-msgstr ""
+msgstr "स्लाइड टाइपोग्राफी रंग"
 
-#: includes/analytics.php:805
-msgid "Slide Views"
-msgstr ""
+#: includes/global-settings.php:1023
+msgid "Slider Backup, Migration & JSON Import/Export"
+msgstr "स्लाइडर बैकअप, माइग्रेशन और JSON आयात/निर्यात"
 
-#: includes/analytics.php:761 includes/analytics.php:882
-msgid "Slider #%d"
-msgstr ""
-
-#: includes/analytics.php:1024
-msgid "Slider #%d (Slide %d)"
-msgstr ""
-
-#: admin/settings.php:50
+#: admin/settings.php:51
 msgid "Slider Configuration Panel"
-msgstr ""
+msgstr "स्लाइडर कॉन्फ़िगरेशन पैनल"
 
-#: admin/settings.php:117
+#: admin/settings.php:131
 msgid "Slider Content Source"
-msgstr ""
+msgstr "स्लाइडर सामग्री स्रोत"
 
-#: admin/settings.php:781
-msgid "Slider Dimensions"
-msgstr ""
+#: admin/settings.php:806
+msgid "Slider Dimensions & Responsive Engine"
+msgstr "स्लाइडर आयाम और उत्तरदायी इंजन"
 
-#: admin/settings.php:777
-msgid "Slider Dimensions & Scaling"
-msgstr ""
+#. translators: %d: Cloned slider post ID
+#: init.php:1432
+msgid "Slider duplicated in draft successfully! Cloned ID: %d"
+msgstr "ड्राफ्ट में स्लाइडर सफलतापूर्वक दोहराया गया! क्लोन आईडी: %d"
 
-#: admin/settings.php:471
+#: init.php:1452
+msgid "Slider duplicated successfully in draft!"
+msgstr "स्लाइडर को ड्राफ्ट में सफलतापूर्वक डुप्लिकेट किया गया!"
+
+#: init.php:172
+msgid "Slider duplicated successfully in draft."
+msgstr "स्लाइडर को ड्राफ्ट में सफलतापूर्वक डुप्लिकेट किया गया।"
+
+#: admin/settings.php:485
 msgid "Slider Layout"
 msgstr "स्लाइडर लेआउट"
 
-#: includes/analytics.php:639
-msgid "Slider Performance & Analytics"
-msgstr ""
+#: admin/settings.php:2077 admin/upgrade-to-pro.php:195
+msgid "Slider Layouts & Responsive Architectures"
+msgstr "स्लाइडर लेआउट और रिस्पॉन्सिव आर्किटेक्चर"
 
-#: includes/elementor-widget.php:84
+#: includes/elementor-widget.php:72
 msgid "Slider Settings"
-msgstr ""
+msgstr "स्लाइडर सेटिंग्स"
 
-#: includes/analytics.php:867 includes/global-settings.php:936 init.php:345
+#: admin/settings.php:811
+msgid "Slider Sizing Mode"
+msgstr "स्लाइडर साइज़िंग मोड"
+
+#: includes/global-settings.php:1078 init.php:261
 msgid "Slider Title"
-msgstr ""
+msgstr "स्लाइडर शीर्षक"
 
-#: admin/settings.php:653
+#: admin/settings.php:687
 msgid "Slider Transition Effect"
-msgstr ""
+msgstr "स्लाइडर संक्रमण प्रभाव"
 
-#: init.php:266
-msgid "Slider duplicated in draft successfully! Cloned ID: %d"
-msgstr ""
-
-#: init.php:1156
-msgid "Slider duplicated successfully in draft!"
-msgstr ""
-
-#: admin/settings.php:177 init.php:126
-msgid "Slider duplicated successfully in draft."
-msgstr ""
-
-#: includes/analytics.php:754
-msgid "Slider:"
-msgstr ""
-
-#: admin/settings.php:812
-msgid "Sliders are fully responsive and automatically adapt down to tablet and mobile screens."
-msgstr ""
-
-#: includes/analytics.php:797
-msgid "Sliders loaded by visitors"
-msgstr ""
-
-#: includes/global-settings.php:938 init.php:348
+#: includes/global-settings.php:1080 init.php:264
 msgid "Slides"
-msgstr ""
+msgstr "स्लाइड्स"
 
-#: includes/analytics.php:807
-msgid "Slides actively observed"
-msgstr ""
-
-#: admin/settings.php:299
+#: admin/settings.php:313
 msgid "Slides are automatically fetched from published WordPress posts or custom post types using their Featured Images and Titles."
-msgstr ""
+msgstr "स्लाइड स्वचालित रूप से प्रकाशित वर्डप्रेस पोस्ट या कस्टम पोस्ट प्रकारों से उनकी फीचर्ड छवियों और शीर्षकों का उपयोग करके प्राप्त की जाती हैं।"
 
-#: admin/settings.php:669
+#: admin/settings.php:979
 msgid "Sliding Direction (Layout 5)"
-msgstr ""
+msgstr "स्लाइडिंग दिशा (लेआउट 5)"
 
-#: admin/settings.php:551
+#: admin/settings.php:580
 msgid "Soft tactile shadows"
-msgstr ""
+msgstr "नरम स्पर्शनीय छाया"
 
-#: admin/settings.php:166
+#: admin/settings.php:174
 msgid "Sort Ascending"
-msgstr ""
+msgstr "छोटे से बड़े क्रम में क्रमबद्ध करें"
 
-#: admin/settings.php:167
+#: admin/settings.php:175
 msgid "Sort Descending"
-msgstr ""
+msgstr "अवरोही छांट"
 
-#: admin/settings.php:391
+#: admin/settings.php:405
 msgid "Sort order direction."
-msgstr ""
+msgstr "क्रमबद्ध क्रम दिशा."
 
-#: init.php:152
+#: init.php:1352
 msgid "Source slider could not be found."
-msgstr ""
+msgstr "स्रोत स्लाइडर नहीं मिल सका."
 
-#: admin/settings.php:1159
+#: admin/settings.php:1373
 msgid "Square Bullets"
-msgstr ""
+msgstr "चौकोर गोलियाँ"
+
+#: admin/settings.php:1192
+msgid "Standard (Free)"
+msgstr "मानक (मुक्त)"
+
+#: admin/settings.php:755
+msgid "Standard balanced (50px threshold)"
+msgstr "मानक संतुलित (50px सीमा)"
 
 #: includes/docs.php:280
 msgid "Standard Hero Slider with Detailed Navigation Tabs"
-msgstr ""
+msgstr "विस्तृत नेविगेशन टैब के साथ मानक हीरो स्लाइडर"
 
-#: init.php:841
+#: init.php:854
 msgid "Standard Shortcode"
-msgstr ""
+msgstr "मानक शॉर्टकोड"
 
-#: admin/settings.php:731
-msgid "Standard balanced (50px threshold)"
-msgstr ""
-
-#: admin/settings.php:1687
+#: admin/settings.php:2438
 msgid "Strikethrough"
-msgstr ""
+msgstr "स्ट्राइकथ्रू"
 
 #: includes/docs.php:444
 msgid "Styles: Chevron, Angle, Caret, Arrow-Long, Triangle, and Modern Dot. Shapes: Circle, Curved (rounded rectangle), or Sharp (square)."
-msgstr ""
+msgstr "शैलियाँ: शेवरॉन, एंगल, कैरेट, एरो-लॉन्ग, ट्रायंगल और मॉडर्न डॉट। आकृतियाँ: वृत्त, घुमावदार (गोल आयत), या नुकीला (चौकोर)।"
 
-#: admin/settings.php:705
-msgid "Subtle (1.06x)"
-msgstr ""
-
-#: includes/global-settings.php:1339
+#: includes/global-settings.php:1450
 msgid "Success:"
-msgstr ""
+msgstr "सफलता:"
 
-#: includes/global-settings.php:432
-msgid "Successfully imported %d slider(s) and restored %d slide(s)!"
-msgstr ""
+#: admin/settings.php:1899 admin/upgrade-to-pro.php:17
+msgid "Supercharge Your Sliders with Ultimate Responsive Image Slider Pro"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो के साथ अपने स्लाइडर्स को सुपरचार्ज करें"
 
 #: includes/docs.php:339
 msgid "Supported Video Formats:"
-msgstr ""
+msgstr "समर्थित वीडियो प्रारूप:"
 
-#: includes/global-settings.php:762
-msgid "Supported formats: <strong>.woff2</strong> (recommended), <strong>.woff</strong>, <strong>.ttf</strong>, <strong>.otf</strong>."
-msgstr ""
-
-#: includes/global-settings.php:1027
-msgid "Supports .json files generated by Ultimate Responsive Image Slider Pro"
-msgstr ""
+#: includes/global-settings.php:1168
+msgid "Supports .json files generated by Ultimate Responsive Image Slider (v3.5.x or v4.x)"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर (v3.5.x या v4.x) द्वारा उत्पन्न .json फ़ाइलों का समर्थन करता है"
 
 #: includes/docs.php:242
 msgid "Syntax / Instruction"
-msgstr ""
+msgstr "सिंटेक्स/निर्देश"
 
 #: includes/docs.php:102
 msgid "Table of Contents"
-msgstr ""
+msgstr "विषयसूची"
+
+#: admin/settings.php:1102
+msgid "Tablet Caption Box (≤ 1000px)"
+msgstr "टैबलेट कैप्शन बॉक्स (≤ 1000px)"
+
+#: includes/dynamic-source.php:44
+msgid "Tags (Pro)"
+msgstr "टैग (प्रो)"
 
 #: includes/docs.php:325
 msgid "Taxonomy Filtering:"
-msgstr ""
+msgstr "वर्गीकरण फ़िल्टरिंग:"
 
-#: admin/settings.php:350
+#: admin/settings.php:364
 msgid "Taxonomy Terms / Slugs"
-msgstr ""
+msgstr "वर्गीकरण शर्तें / स्लग"
 
-#: admin/settings.php:1518
+#: admin/settings.php:1804
 msgid "Text Font Size"
-msgstr ""
+msgstr "टेक्स्ट फ़ॉन्ट आकार"
 
-#: admin/settings.php:1070 admin/settings.php:1736
+#: admin/settings.php:1267
 msgid "Text Only"
-msgstr ""
+msgstr "केवल पाठ"
 
-#: admin/settings.php:1496
+#: admin/settings.php:1782
 msgid "Text Watermark"
-msgstr ""
+msgstr "टेक्स्ट वॉटरमार्क"
 
-#: includes/docs.php:513
+#: includes/docs.php:509
 msgid "Text Watermarks"
-msgstr ""
+msgstr "टेक्स्ट वॉटरमार्क"
 
 #: includes/docs.php:106
 msgid "The 5 Slider Layouts"
-msgstr ""
+msgstr "5 स्लाइडर लेआउट"
 
 #: includes/docs.php:274
 msgid "The 5 Slider Layouts Explained"
-msgstr ""
+msgstr "5 स्लाइडर लेआउट की व्याख्या"
 
 #: includes/docs.php:327
 msgid "The featured image becomes the slide background, post title becomes slide title, excerpt becomes description, and the post permalink becomes the slide link."
-msgstr ""
+msgstr "चित्रित छवि स्लाइड पृष्ठभूमि बन जाती है, पोस्ट शीर्षक स्लाइड शीर्षक बन जाता है, अंश विवरण बन जाता है, और पोस्ट स्थायी लिंक स्लाइड लिंक बन जाता है।"
 
 #: includes/docs.php:311
 msgid "The first tab in your slider editor allows switching seamlessly between manual uploads and automated WordPress dynamic feeds."
-msgstr ""
+msgstr "आपके स्लाइडर संपादक का पहला टैब मैन्युअल अपलोड और स्वचालित वर्डप्रेस डायनामिक फ़ीड के बीच सहजता से स्विच करने की अनुमति देता है।"
 
-#: includes/global-settings.php:787
-msgid "These carefully curated typography styles are pre-configured and automatically embedded when selected in any slider:"
-msgstr ""
+#: includes/global-settings.php:713
+msgid "The following advanced animations, analytics tracking, user permissions, and custom styling features are available exclusively in the Pro version."
+msgstr "निम्नलिखित उन्नत एनिमेशन, एनालिटिक्स ट्रैकिंग, उपयोगकर्ता अनुमतियाँ और कस्टम स्टाइलिंग सुविधाएँ विशेष रूप से प्रो संस्करण में उपलब्ध हैं।"
 
-#: admin/settings.php:1223
+#: admin/settings.php:1440
 msgid "Thin"
-msgstr ""
+msgstr "पतला"
 
-#: includes/global-settings.php:744
-msgid "This name will appear in slider dropdowns and CSS font-family rules."
-msgstr ""
+#: admin/settings.php:2623
+msgid "This layout is available exclusively in Ultimate Responsive Image Slider Pro. Would you like to view Pro features?"
+msgstr "यह लेआउट विशेष रूप से अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो में उपलब्ध है। क्या आप प्रो सुविधाएँ देखना चाहेंगे?"
 
-#: admin/settings.php:1292
+#: admin/settings.php:1518
 msgid "Thumbnail Active Style"
-msgstr ""
+msgstr "थंबनेल सक्रिय शैली"
 
-#: admin/settings.php:1364
+#: admin/settings.php:1562
 msgid "Thumbnail BG Color"
-msgstr ""
+msgstr "थंबनेल बीजी रंग"
 
-#: admin/settings.php:1376
+#: admin/settings.php:1574
 msgid "Thumbnail Description Color"
-msgstr ""
+msgstr "थंबनेल विवरण रंग"
 
-#: admin/settings.php:1276
+#: admin/settings.php:1502
 msgid "Thumbnail Dimensions"
-msgstr ""
+msgstr "थंबनेल आयाम"
 
-#: admin/settings.php:1257
+#: layouts/layout-3.php:210
+msgid "Thumbnail for slide"
+msgstr "स्लाइड के लिए थंबनेल"
+
+#: admin/settings.php:1483
 msgid "Thumbnail Navigation Settings (Layout 3 & Layout 5)"
-msgstr ""
+msgstr "थंबनेल नेविगेशन सेटिंग्स (लेआउट 3 और लेआउट 5)"
 
-#: admin/settings.php:1261
+#: admin/settings.php:1487
 msgid "Thumbnail Position"
 msgstr "थंबनेल स्थिति"
 
-#: admin/settings.php:1372
+#: admin/settings.php:1570
 msgid "Thumbnail Title Color"
-msgstr ""
+msgstr "थंबनेल शीर्षक रंग"
 
-#: layouts/layout-1.php:161 layouts/layout-2.php:150 layouts/layout-3.php:175
-#: layouts/layout-4.php:150 layouts/layout-5.php:165
-msgid "Thumbnail for slide"
-msgstr ""
-
-#: admin/settings.php:1331
+#: admin/settings.php:1621
 msgid "Thumbnails"
-msgstr ""
+msgstr "थंबनेल"
 
-#: admin/settings.php:379
+#: admin/settings.php:393
 msgid "Title"
-msgstr ""
+msgstr "शीर्षक"
 
-#: admin/settings.php:1328
+#: admin/settings.php:1618
 msgid "Title & Description"
-msgstr ""
+msgstr "शीर्षक एवं विवरण"
+
+#: admin/settings.php:1227
+msgid "Title & Description BG Color"
+msgstr "शीर्षक एवं विवरण बीजी रंग"
 
 #: includes/docs.php:413
 msgid "Title & Description Toggles:"
-msgstr ""
+msgstr "शीर्षक और विवरण टॉगल:"
 
-#: admin/settings.php:742
+#: admin/settings.php:1187
+msgid "Title & Description Transition Effect"
+msgstr "शीर्षक एवं विवरण संक्रमण प्रभाव"
+
+#: admin/settings.php:768
 msgid "Title & Description Visibility"
-msgstr ""
+msgstr "शीर्षक एवं विवरण दृश्यता"
 
-#: admin/settings.php:1016
-msgid "Title BG Color"
-msgstr ""
-
-#: admin/settings.php:1012
+#: admin/settings.php:1219
 msgid "Title Color"
-msgstr ""
+msgstr "शीर्षक रंग"
 
-#: admin/settings.php:1329
+#: admin/settings.php:1619
 msgid "Title Only"
-msgstr ""
+msgstr "केवल शीर्षक"
 
-#: admin/settings.php:930
+#: admin/settings.php:1080
 msgid "Title Size:"
-msgstr ""
+msgstr "शीर्षक आकार:"
 
-#: admin/settings.php:971
-msgid "Title Transition Effect"
-msgstr "शीर्षक संक्रमण प्रभाव"
-
-#: includes/docs.php:485
+#: includes/docs.php:481
 msgid "Title text color, Description text color, Title background, Description background, and Background Opacity (from 0.0 transparent to 1.0 solid)."
-msgstr ""
+msgstr "शीर्षक पाठ रंग, विवरण पाठ रंग, शीर्षक पृष्ठभूमि, विवरण पृष्ठभूमि, और पृष्ठभूमि अस्पष्टता (0.0 पारदर्शी से 1.0 ठोस तक)।"
+
+#: admin/settings.php:1113 admin/settings.php:1146
+msgid "Title:"
+msgstr "शीर्षक:"
 
 #: includes/docs.php:110
 msgid "Titles, Captions & CTAs"
-msgstr ""
+msgstr "शीर्षक, कैप्शन और सीटीए"
 
-#: layouts/layout-1.php:148 layouts/layout-2.php:137 layouts/layout-3.php:162
-#: layouts/layout-4.php:137 layouts/layout-5.php:152
+#: layouts/layout-3.php:197
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "संपूर्ण स्क्रीन टॉगल करें"
 
 #: includes/docs.php:190
 msgid "Toolbar Controls:"
-msgstr ""
+msgstr "टूलबार नियंत्रण:"
 
 #: includes/docs.php:215
 msgid "Toolbar Media Button:"
-msgstr ""
+msgstr "टूलबार मीडिया बटन:"
 
-#: admin/settings.php:1267 admin/settings.php:1315
+#: admin/settings.php:1605
 msgid "Top"
-msgstr "ऊपर"
+msgstr "शीर्ष"
 
-#: admin/settings.php:957 admin/settings.php:1576
+#: admin/settings.php:1493
+msgid "Top [PRO]"
+msgstr "शीर्ष [प्रो]"
+
+#: admin/settings.php:1173 admin/settings.php:1862
 msgid "Top Center"
-msgstr "केंद्र से ऊपर"
+msgstr "शीर्ष केंद्र"
 
-#: admin/settings.php:956 admin/settings.php:1577
+#: admin/settings.php:1172 admin/settings.php:1863
 msgid "Top Left"
-msgstr "शीर्ष से बाएं"
+msgstr "बाएं से बाएं"
 
-#: includes/analytics.php:855
-msgid "Top Performing Sliders"
-msgstr ""
-
-#: admin/settings.php:958 admin/settings.php:1575
+#: admin/settings.php:1174 admin/settings.php:1861
 msgid "Top Right"
-msgstr "दायां शीर्ष"
+msgstr "ठीक तरह से ऊपर"
 
-#: includes/analytics.php:795
-msgid "Total Impressions"
-msgstr ""
+#: includes/analytics.php:57
+msgid "Total Slider Views"
+msgstr "कुल स्लाइडर दृश्य"
 
-#: includes/global-settings.php:908
+#. translators: %d: Total number of sliders
+#: includes/global-settings.php:1051
 msgid "Total Sliders: %d"
-msgstr ""
+msgstr "कुल स्लाइडर: %d"
 
-#: admin/settings.php:716 includes/docs.php:451
+#: admin/settings.php:740 includes/docs.php:451
 msgid "Touch Swipe Sensitivity"
-msgstr ""
+msgstr "स्वाइप संवेदनशीलता को स्पर्श करें"
 
-#: includes/global-settings.php:547
+#: includes/global-settings.php:782
 msgid "Track slider impressions, individual slide views, and CTA button clicks with GDPR-compliant IP anonymization."
-msgstr ""
+msgstr "जीडीपीआर-संगत आईपी गुमनामीकरण के साथ स्लाइडर इंप्रेशन, व्यक्तिगत स्लाइड दृश्य और सीटीए बटन क्लिक को ट्रैक करें।"
+
+#: includes/analytics.php:41
+msgid "Track Slider Impressions, Views & Click-Through Rates"
+msgstr "स्लाइडर इंप्रेशन, दृश्य और क्लिक-थ्रू दरें ट्रैक करें"
 
 #: includes/docs.php:376
 msgid "Transition Effect"
-msgstr ""
+msgstr "संक्रमण प्रभाव"
 
-#: admin/settings.php:632 includes/docs.php:372
+#: admin/settings.php:666 includes/docs.php:372
 msgid "Transition Speed"
-msgstr ""
+msgstr "संक्रमण गति"
 
 #: includes/docs.php:118
 msgid "Troubleshooting & FAQs"
-msgstr ""
+msgstr "समस्या निवारण एवं अक्सर पूछे जाने वाले प्रश्न"
 
-#: includes/docs.php:620
+#: includes/docs.php:605
 msgid "Troubleshooting & Frequently Asked Questions"
-msgstr ""
+msgstr "समस्या निवारण एवं अक्सर पूछे जाने वाले प्रश्न"
 
-#: admin/settings.php:854
+#: admin/settings.php:1003
 msgid "Typography & Alignment"
-msgstr ""
+msgstr "टाइपोग्राफी और संरेखण"
 
-#: admin/settings.php:69
+#: admin/settings.php:78
 msgid "Typography & Buttons"
-msgstr ""
+msgstr "टाइपोग्राफी और बटन"
 
-#: includes/global-settings.php:714
-msgid "Typography Library: Custom Fonts & Accessibility Presets"
-msgstr ""
-
-#: init.php:295
-msgid "UR Image Slider"
-msgstr "कोई स्लाइडर नहीं मिला"
-
-#: includes/docs.php:275
-msgid "UR Image Slider includes 5 pre-built layout architectures designed for different web presentation needs:"
-msgstr ""
-
-#: includes/docs.php:176
-msgid "UR Image Slider integrates seamlessly with modern WordPress block workflows, popular drag-and-drop page builders, and classic editors alike:"
-msgstr ""
-
-#: includes/elementor-widget.php:57 includes/elementor-widget.php:124
+#: includes/elementor-widget.php:45 includes/elementor-widget.php:112
+#: init.php:194 init.php:195 init.php:889
 msgid "Ultimate Responsive Image Slider"
-msgstr ""
-
-#: init.php:283 init.php:284 init.php:876
-msgid "Ultimate Responsive Image Slider Pro"
-msgstr "छवि स्लाइडर पर अंतिम उत्तरदायी सेटिंग लागू करें"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर"
 
 #: includes/docs.php:463
-msgid "Ultimate Responsive Image Slider Pro gives you total control over typography and color styling, with native support for proprietary font file uploads and pre-configured accessibility/dyslexia-friendly typography."
-msgstr ""
+msgid "Ultimate Responsive Image Slider gives you total control over typography and color styling, with native support for proprietary font file uploads and pre-configured accessibility/dyslexia-friendly typography."
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर आपको मालिकाना फ़ॉन्ट फ़ाइल अपलोड और पूर्व-कॉन्फ़िगर पहुंच/डिस्लेक्सिया-अनुकूल टाइपोग्राफी के लिए मूल समर्थन के साथ, टाइपोग्राफी और रंग स्टाइल पर पूर्ण नियंत्रण प्रदान करता है।"
+
+#: includes/docs.php:275
+msgid "Ultimate Responsive Image Slider includes pre-built layout architectures designed for different web presentation needs:"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर में विभिन्न वेब प्रस्तुति आवश्यकताओं के लिए डिज़ाइन किए गए पूर्व-निर्मित लेआउट आर्किटेक्चर शामिल हैं:"
+
+#: includes/global-settings.php:708
+msgid "Ultimate Responsive Image Slider Pro Features"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो सुविधाएँ"
+
+#: init.php:1578
+msgid "Ultimate Responsive Image Slider Shortcode"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर शॉर्टकोड"
 
 #: includes/docs.php:57
-msgid "Ultimate Responsive Image Slider Pro — Documentation"
-msgstr ""
+msgid "Ultimate Responsive Image Slider — Documentation"
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर - दस्तावेज़ीकरण"
 
-#: includes/analytics.php:602
-msgid "Unauthorized access."
-msgstr ""
-
-#: includes/analytics.php:461 includes/analytics.php:537
-#: includes/global-settings.php:44 includes/global-settings.php:133
-#: includes/global-settings.php:236 includes/global-settings.php:361
+#: includes/global-settings.php:44 includes/global-settings.php:77
+#: includes/global-settings.php:203 includes/global-settings.php:432
 msgid "Unauthorized user"
-msgstr ""
+msgstr "अनधिकृत उपयोगकर्ता"
 
-#: init.php:142 init.php:1124 init.php:1173
+#: init.php:1154 init.php:1342
 msgid "Unauthorized user."
-msgstr ""
+msgstr "अनधिकृत उपयोगकर्ता."
 
-#: includes/docs.php:496
+#: includes/docs.php:492
 msgid "Under the Advanced Settings tab, configure fullscreen presentation options:"
-msgstr ""
+msgstr "Under the Advanced Settings tab, configure fullscreen presentation options:"
 
-#: admin/settings.php:1686
+#: admin/settings.php:2437
 msgid "Underline"
-msgstr ""
+msgstr "रेखांकन"
 
-#: includes/global-settings.php:758
-msgid "Upload / Browse"
-msgstr ""
+#: admin/settings.php:2198 admin/settings.php:2201 admin/upgrade-to-pro.php:316
+#: admin/upgrade-to-pro.php:319
+msgid "Unlimited"
+msgstr "असीमित"
 
-#: admin/settings.php:125
-msgid "Upload Images / Manual"
-msgstr ""
+#: includes/analytics.php:84
+msgid "Unlock 7-day, 30-day, and all-time interactive charts with date-filtering in Pro."
+msgstr "प्रो में दिनांक-फ़िल्टरिंग के साथ 7-दिन, 30-दिन और सर्वकालिक इंटरैक्टिव चार्ट अनलॉक करें।"
 
-#: admin/settings.php:1540
-msgid "Upload Logo"
-msgstr ""
+#: admin/settings.php:1903 admin/upgrade-to-pro.php:21
+msgid "Unlock all 5 responsive architectures, YouTube & self-hosted MP4 video sliders, automated WooCommerce product feeds, server-side watermarking, custom font uploaders, and real-time impression analytics."
+msgstr "सभी 5 रिस्पॉन्सिव आर्किटेक्चर, यूट्यूब और सेल्फ-होस्टेड MP4 वीडियो स्लाइडर, स्वचालित WooCommerce उत्पाद फ़ीड, सर्वर-साइड वॉटरमार्किंग, कस्टम फ़ॉन्ट अपलोडर और रीयल-टाइम इंप्रेशन एनालिटिक्स अनलॉक करें।"
 
-#: includes/global-settings.php:730
-msgid "Upload New Custom Font"
-msgstr ""
+#: includes/analytics.php:86
+msgid "Unlock Analytics Dashboard"
+msgstr "Unlock Analytics Dashboard"
 
-#: admin/settings.php:138
-msgid "Upload Slide"
-msgstr ""
+#: admin/settings.php:535 admin/settings.php:732 admin/settings.php:973
+#: admin/settings.php:1591 admin/settings.php:1655 admin/settings.php:1672
+#: admin/settings.php:1695
+msgid "Unlock in Pro"
+msgstr "प्रो में अनलॉक करें"
 
-#: includes/global-settings.php:1015
+#: includes/global-settings.php:735 includes/global-settings.php:758
+#: includes/global-settings.php:783 includes/global-settings.php:805
+#: includes/global-settings.php:848
+msgid "Unlock in Pro &rarr;"
+msgstr "प्रो&rarr;में अनलॉक करें"
+
+#: admin/settings.php:95 admin/settings.php:306 admin/settings.php:1738
+#: includes/global-settings.php:718 includes/global-settings.php:919
+msgid "Upgrade to Pro"
+msgstr "प्रो में अपग्रेड"
+
+#: includes/analytics.php:49
+msgid "Upgrade to Pro Analytics"
+msgstr "प्रो एनालिटिक्स में अपग्रेड करें"
+
+#: admin/settings.php:1908 admin/upgrade-to-pro.php:26
+msgid "Upgrade to Pro Now"
+msgstr "अभी प्रो में अपग्रेड करें"
+
+#: includes/global-settings.php:1161
 msgid "Upload a previously exported JSON backup file to restore sliders and configurations."
-msgstr ""
+msgstr "स्लाइडर्स और कॉन्फ़िगरेशन को पुनर्स्थापित करने के लिए पहले से निर्यात की गई JSON बैकअप फ़ाइल अपलोड करें।"
 
 #: includes/docs.php:468
 msgid "Upload custom web fonts (.woff2, .woff, .ttf, .otf) directly in Global Settings or via the \"+ Upload Font\" shortcut in any slider. The plugin handles secure MIME whitelisting, storage, and automatic CSS @font-face generation."
-msgstr ""
+msgstr "कस्टम वेब फ़ॉन्ट (.woff2, .woff, .ttf, .otf) सीधे ग्लोबल सेटिंग्स में या किसी भी स्लाइडर में \"+ अपलोड फ़ॉन्ट\" शॉर्टकट के माध्यम से अपलोड करें। प्लगइन सुरक्षित MIME व्हाइटलिस्टिंग, स्टोरेज और स्वचालित CSS @ फ़ॉन्ट-फेस जेनरेशन को संभालता है।"
 
-#: includes/docs.php:518
+#: admin/settings.php:139
+msgid "Upload Images / Manual"
+msgstr "छवियाँ/मैनुअल अपलोड करें"
+
+#: admin/settings.php:1826
+msgid "Upload Logo"
+msgstr "लोगो अपलोड करें"
+
+#: includes/global-settings.php:930
+msgid "Upload New Custom Font"
+msgstr "नया कस्टम फ़ॉन्ट अपलोड करें"
+
+#: includes/global-settings.php:914
+msgid "Upload proprietary .woff2, .woff, and .ttf web font files or leverage pre-configured dyslexia and accessibility typography (OpenDyslexic, Atkinson Hyperlegible, Lexend). Seamlessly apply your brand typography to slide titles, descriptions, and button links."
+msgstr "Upload proprietary .woff2, .woff, and .ttf web font files or leverage pre-configured dyslexia and accessibility typography (OpenDyslexic, Atkinson Hyperlegible, Lexend). Seamlessly apply your brand typography to slide titles, descriptions, and button links."
+
+#: admin/settings.php:152
+msgid "Upload Slide"
+msgstr "स्लाइड अपलोड करें"
+
+#: includes/docs.php:514
 msgid "Upload transparent PNG or SVG brand logos with auto-scaling to keep watermarks proportional across images."
-msgstr ""
+msgstr "छवियों में वॉटरमार्क को आनुपातिक रखने के लिए ऑटो-स्केलिंग के साथ पारदर्शी पीएनजी या एसवीजी ब्रांड लोगो अपलोड करें।"
 
-#: includes/global-settings.php:717
-msgid "Upload your proprietary brand font files (.woff2, .woff, .ttf, .otf) or leverage pre-configured accessibility and dyslexia-friendly typography. All uploaded fonts become instantly selectable in the Typography settings of every slider without needing extra code."
-msgstr ""
+#: admin/settings.php:2010 admin/upgrade-to-pro.php:128
+msgid "Upload your own .woff2 and .ttf brand typography files, or enable 1-click accessibility reading fonts like OpenDyslexic and Lexend for inclusive websites."
+msgstr "अपनी खुद की .woff2 और .ttf ब्रांड टाइपोग्राफी फ़ाइलें अपलोड करें, या समावेशी वेबसाइटों के लिए OpenDyslexic और Lexend जैसे 1-क्लिक एक्सेसिबिलिटी रीडिंग फ़ॉन्ट सक्षम करें।"
 
-#: admin/settings.php:808 admin/settings.php:1866
+#: init.php:206
+msgid "UR Image Slider"
+msgstr "UR Image Slider"
+
+#: includes/docs.php:176
+msgid "UR Image Slider integrates seamlessly with modern WordPress block workflows, popular drag-and-drop page builders, and classic editors alike:"
+msgstr "यूआर इमेज स्लाइडर आधुनिक वर्डप्रेस ब्लॉक वर्कफ़्लो, लोकप्रिय ड्रैग-एंड-ड्रॉप पेज बिल्डर्स और क्लासिक संपादकों के साथ सहजता से एकीकृत होता है:"
+
+#: admin/settings.php:2610
 msgid "Use 1280x720"
-msgstr ""
+msgstr "Use 1280x720"
 
-#: admin/settings.php:808 admin/settings.php:1863
+#: admin/settings.php:887
+msgid "Use 1280×720"
+msgstr "1280×720 का उपयोग करें"
+
+#: admin/settings.php:2607
 msgid "Use 480x320"
-msgstr ""
+msgstr "480x320 का प्रयोग करें"
 
-#: admin/settings.php:2825 includes/global-settings.php:1273
-msgid "Use Selected Font"
-msgstr ""
+#: admin/settings.php:887
+msgid "Use 480×320"
+msgstr "480×320 का उपयोग करें"
 
 #: includes/docs.php:204
 msgid "Use any HTML, Code, or Shortcode element to embed seamlessly."
-msgstr ""
+msgstr "Use any HTML, Code, or Shortcode element to embed seamlessly."
 
-#: admin/settings.php:2576
-msgid "Use as Watermark"
-msgstr ""
-
-#: init.php:858
+#: init.php:871
 msgid "Use in theme template files (e.g. header.php, front-page.php):"
-msgstr ""
+msgstr "थीम टेम्प्लेट फ़ाइलों में उपयोग करें (उदा. हेडर.php, फ्रंट-पेज.php):"
 
-#: includes/global-settings.php:832 includes/global-settings.php:1402
+#: includes/global-settings.php:1384
+msgid "Use Selected Font"
+msgstr "चयनित फ़ॉन्ट का उपयोग करें"
+
+#: includes/global-settings.php:1510
 msgid "Use the uploader above to add your first custom font file."
-msgstr ""
+msgstr "अपनी पहली कस्टम फ़ॉन्ट फ़ाइल जोड़ने के लिए उपरोक्त अपलोडर का उपयोग करें।"
 
-#: includes/global-settings.php:600
+#: includes/global-settings.php:814
 msgid "User Role"
-msgstr ""
+msgstr "उपयोगकर्ता भूमिका"
 
-#: admin/settings.php:674
+#: admin/settings.php:928
+msgid "Variable Slide Widths"
+msgstr "परिवर्तनीय स्लाइड चौड़ाई"
+
+#: admin/settings.php:984
 msgid "Vertical"
-msgstr ""
+msgstr "खड़ा"
 
-#: admin/settings.php:495
+#: admin/settings.php:509
 msgid "Vertical / side-docked thumbnails filmstrip layout"
-msgstr ""
+msgstr "Vertical / side-docked thumbnails filmstrip layout"
 
-#: admin/settings.php:545
+#: admin/settings.php:573
 msgid "Vibrant"
-msgstr ""
+msgstr "जीवंत"
 
-#: admin/settings.php:1626
+#: admin/settings.php:2377
 msgid "Video"
-msgstr ""
+msgstr "वीडियो"
 
-#: admin/settings.php:232 admin/settings.php:2199 layouts/layout-1.php:724
+#: admin/settings.php:234 admin/settings.php:3011
 msgid "Video Slide"
-msgstr ""
+msgstr "वीडियो स्लाइड"
 
 #: includes/docs.php:108 includes/docs.php:335
 msgid "Video Slide Integration"
-msgstr ""
+msgstr "वीडियो स्लाइड एकीकरण"
 
-#: admin/settings.php:1634
+#: admin/settings.php:2139 admin/upgrade-to-pro.php:257
+msgid "Video Sliders & Media Integration"
+msgstr "Video Sliders & Media Integration"
+
+#: admin/settings.php:2385
 msgid "Video Type"
-msgstr ""
+msgstr "वीडियो प्रकार"
 
-#: admin/settings.php:1645
+#: admin/settings.php:2396
 msgid "Video URL"
-msgstr ""
+msgstr "वीडियो URL"
 
 #: includes/docs.php:351
 msgid "Videos feature a play icon badge and overlay. Clicking play automatically pauses the slider autoplay and starts the video directly within the slide frame with responsive aspect ratio."
-msgstr ""
+msgstr "वीडियो में प्ले आइकन बैज और ओवरले की सुविधा है। प्ले पर क्लिक करने से स्लाइडर ऑटोप्ले स्वचालित रूप से रुक जाता है और रिस्पॉन्सिव पहलू अनुपात के साथ सीधे स्लाइड फ्रेम के भीतर वीडियो शुरू हो जाता है।"
 
-#: includes/defaults.php:502
+#: includes/defaults.php:733 includes/global-settings.php:816
 msgid "View Analytics"
-msgstr ""
+msgstr "विश्लेषिकी देखें"
 
-#: init.php:289
+#: admin/settings.php:1912 admin/upgrade-to-pro.php:30
+msgid "View Full Comparison Table"
+msgstr "पूर्ण तुलना तालिका देखें"
+
+#: init.php:200
 msgid "View Image Slider"
 msgstr "छवि स्लाइडर देखें"
 
-#: init.php:870
+#: admin/settings.php:2631
+msgid "View Pro Features"
+msgstr "प्रो सुविधाएँ देखें"
+
+#: init.php:883
 msgid "View Publishing Guide in Docs &rarr;"
-msgstr ""
+msgstr "दस्तावेज़&rarr;में प्रकाशन मार्गदर्शिका देखें"
 
-#: includes/defaults.php:503
+#: includes/defaults.php:734
 msgid "View visitor impressions, CTR, and export CSV reports."
-msgstr ""
+msgstr "विज़िटर इंप्रेशन, सीटीआर देखें और सीएसवी रिपोर्ट निर्यात करें।"
 
-#: includes/analytics.php:870
-msgid "Views"
-msgstr ""
+#: admin/settings.php:2388
+msgid "Vimeo (Active in Free)"
+msgstr "Vimeo (Active in Free)"
+
+#: init.php:1217
+msgid "Vimeo is active in the Free version. YouTube, Dailymotion, and Self-Hosted MP4 video sliders are available in Ultimate Responsive Image Slider Pro."
+msgstr "Vimeo is active in the Free version. YouTube, Dailymotion, and Self-Hosted MP4 video sliders are available in Ultimate Responsive Image Slider Pro."
+
+#: admin/settings.php:2180 admin/upgrade-to-pro.php:298
+msgid "Vimeo Only"
+msgstr "केवल वीमियो"
+
+#: admin/settings.php:2144 admin/upgrade-to-pro.php:262
+msgid "Vimeo Video Support (Direct & Channels)"
+msgstr "Vimeo वीडियो समर्थन (प्रत्यक्ष और चैनल)"
+
+#: admin/settings.php:2281 admin/upgrade-to-pro.php:399
+msgid "Visual FX, Analytics & Priority Support"
+msgstr "विज़ुअल एफएक्स, एनालिटिक्स और प्राथमिकता समर्थन"
+
+#: admin/settings.php:2297 admin/upgrade-to-pro.php:415
+msgid "Visual Skin Presets (Glassmorphism, Neumorphic, Vibrant)"
+msgstr "दृश्य त्वचा प्रीसेट (ग्लासमोर्फिज्म, न्यूमॉर्फिक, वाइब्रेंट)"
+
+#: admin/settings.php:90
+msgid "Watermark"
+msgstr "वाटर-मार्क"
+
+#: admin/settings.php:1870
+msgid "Watermark Opacity"
+msgstr "वॉटरमार्क पारदर्शिता"
+
+#: admin/settings.php:1851
+msgid "Watermark Position"
+msgstr "वॉटरमार्क स्थिति"
+
+#: includes/docs.php:114
+msgid "Watermark Protection"
+msgstr "वॉटरमार्क सुरक्षा"
+
+#: admin/settings.php:1746
+msgid "Watermark Protection Engine"
+msgstr "वॉटरमार्क सुरक्षा इंजन"
+
+#: admin/settings.php:2241 admin/upgrade-to-pro.php:359
+msgid "Watermark Security & Custom Typography"
+msgstr "वॉटरमार्क सुरक्षा और कस्टम टाइपोग्राफी"
+
+#: admin/settings.php:1794
+msgid "Watermark Text"
+msgstr "वॉटरमार्क पाठ"
+
+#: admin/settings.php:1776
+msgid "Watermark Type"
+msgstr "वॉटरमार्क प्रकार"
+
+#: includes/docs.php:518
+msgid "Watermarked versions are generated via PHP GD and cached in wp-content/uploads/urisp-watermarks/ for zero performance impact."
+msgstr "Watermarked versions are generated via PHP GD and cached in wp-content/uploads/urisp-watermarks/ for zero performance impact."
 
 #: includes/docs.php:448
 msgid "WCAG 2.1 AA compliant. Visitors can navigate slides using Left and Right Arrow keys, and activate buttons using Enter or Space."
-msgstr ""
+msgstr "WCAG 2.1 AA के अनुरूप। विज़िटर बाएँ और दाएँ तीर कुंजियों का उपयोग करके स्लाइड नेविगेट कर सकते हैं, और Enter या स्पेस का उपयोग करके बटन सक्रिय कर सकते हैं।"
 
-#: admin/settings.php:77
-msgid "Watermark"
-msgstr ""
+#: includes/global-settings.php:969
+msgid "WCAG AAA"
+msgstr "WCAG AAA"
 
-#: admin/settings.php:1584
-msgid "Watermark Opacity"
-msgstr ""
-
-#: admin/settings.php:1565
-msgid "Watermark Position"
-msgstr ""
-
-#: admin/settings.php:1753 includes/docs.php:114
-msgid "Watermark Protection"
-msgstr ""
-
-#: admin/settings.php:1460
-msgid "Watermark Protection Engine"
-msgstr ""
-
-#: admin/settings.php:1508
-msgid "Watermark Text"
-msgstr ""
-
-#: admin/settings.php:1490
-msgid "Watermark Type"
-msgstr ""
-
-#: init.php:1129
-msgid "Watermark cache purged successfully (%d files deleted)."
-msgstr ""
-
-#: admin/settings.php:2615
-msgid "Watermark cache purged successfully!"
-msgstr ""
-
-#: admin/settings.php:2653
-msgid "Watermark setting updated for selected slides. Click Update/Save to persist changes."
-msgstr ""
-
-#: admin/settings.php:240 admin/settings.php:2193 admin/settings.php:2649
-msgid "Watermark: Disabled"
-msgstr ""
-
-#: admin/settings.php:162
-msgid "Watermark: Force Disable"
-msgstr ""
-
-#: admin/settings.php:161
-msgid "Watermark: Force Enable"
-msgstr ""
-
-#: admin/settings.php:238 admin/settings.php:2191 admin/settings.php:2647
-msgid "Watermark: Force Enabled"
-msgstr ""
-
-#: admin/settings.php:160
-msgid "Watermark: Slider Default"
-msgstr ""
-
-#: includes/docs.php:522
-msgid "Watermarked versions are generated via PHP GD and cached in wp-content/uploads/urisp-watermarks/ for zero performance impact."
-msgstr ""
-
-#: includes/class-urisp-fonts.php:100
+#: includes/global-settings.php:980
 msgid "Weighted bottoms prevent letter rotation and confusion for readers with dyslexia."
-msgstr ""
-
-#: includes/analytics.php:938
-msgid "When visitors view your sliders and click Call-To-Action buttons on the frontend, performance metrics will automatically populate here."
-msgstr ""
+msgstr "भारित बॉटम्स डिस्लेक्सिया से पीड़ित पाठकों के लिए अक्षरों के घूमने और भ्रम को रोकते हैं।"
 
 #: includes/docs.php:348
 msgid "When you paste a YouTube or Vimeo link and click \"Fetch Cover Thumbnail\", the plugin connects to the provider API, downloads the high-definition video cover, and sets it as the slide poster image."
-msgstr ""
+msgstr "जब आप YouTube या Vimeo लिंक पेस्ट करते हैं और \"फ़ेच कवर थंबनेल\" पर क्लिक करते हैं, तो प्लगइन प्रदाता एपीआई से जुड़ जाता है, हाई-डेफिनिशन वीडियो कवर डाउनलोड करता है, और इसे स्लाइड पोस्टर छवि के रूप में सेट करता है।"
+
+#: admin/settings.php:1922 admin/upgrade-to-pro.php:40
+msgid "Why Upgrade? Explore What Pro Unlocks"
+msgstr "अपग्रेड क्यों? जानें कि प्रो क्या अनलॉक करता है"
 
 #: includes/docs.php:380
 msgid "Width & Height Modes"
-msgstr ""
+msgstr "चौड़ाई और ऊंचाई मोड"
 
-#: admin/settings.php:413
-msgid "WooCommerce Product Display Options"
-msgstr ""
+#: admin/settings.php:858
+msgid "Width:"
+msgstr "चौड़ाई:"
 
-#: admin/settings.php:417
+#: admin/settings.php:2190 admin/upgrade-to-pro.php:308
+msgid "WooCommerce & Dynamic Content Feeds"
+msgstr "WooCommerce और गतिशील सामग्री फ़ीड"
+
+#: admin/settings.php:1980 admin/upgrade-to-pro.php:98
+msgid "WooCommerce & Dynamic Sliders"
+msgstr "WooCommerce और गतिशील स्लाइडर"
+
+#: admin/settings.php:431
 msgid "WooCommerce is not active"
-msgstr ""
+msgstr "WooCommerce सक्रिय नहीं है"
 
-#: admin/settings.php:579
+#: admin/settings.php:2206 admin/upgrade-to-pro.php:324
+msgid "WooCommerce Live Product Carousel (Price + Cart Button)"
+msgstr "WooCommerce लाइव उत्पाद हिंडोला (मूल्य + कार्ट बटन)"
+
+#: admin/settings.php:427
+msgid "WooCommerce Product Display Options"
+msgstr "WooCommerce Product Display Options"
+
+#: includes/dynamic-source.php:34
+msgid "WooCommerce Products (Pro)"
+msgstr "WooCommerce Products (Pro)"
+
+#: admin/settings.php:613
 msgid "Yes"
 msgstr "हाँ"
 
-#: includes/docs.php:644
+#: includes/docs.php:629
 msgid "Yes! Open the slider editor, go to the Advanced tab, and click \"Reset to Default Settings\". This will safely reset all configuration options back to defaults while keeping all your uploaded slides and captions untouched."
-msgstr ""
+msgstr "हाँ! स्लाइडर संपादक खोलें, उन्नत टैब पर जाएं, और \"डिफ़ॉल्ट सेटिंग्स पर रीसेट करें\" पर क्लिक करें। यह आपकी सभी अपलोड की गई स्लाइडों और कैप्शन को अछूता रखते हुए सभी कॉन्फ़िगरेशन विकल्पों को सुरक्षित रूप से डिफ़ॉल्ट पर रीसेट कर देगा।"
 
 #: includes/docs.php:336
 msgid "You can mix image slides and video slides in the same gallery seamlessly."
-msgstr ""
+msgstr "आप एक ही गैलरी में छवि स्लाइड और वीडियो स्लाइड को सहजता से मिला सकते हैं।"
 
 #: includes/docs.php:42
 msgid "You do not have sufficient permissions to access this page."
-msgstr ""
+msgstr "You do not have sufficient permissions to access this page."
 
-#: includes/global-settings.php:783
-msgid "Zero Setup"
-msgstr ""
+#: admin/settings.php:1952 admin/upgrade-to-pro.php:70
+msgid "YouTube & Self-Hosted MP4"
+msgstr "YouTube & Self-Hosted MP4"
 
-#: includes/analytics.php:1016
-msgid "ago"
-msgstr ""
+#: admin/settings.php:2155 admin/upgrade-to-pro.php:273
+msgid "YouTube & YouTube Shorts Video Integration"
+msgstr "YouTube & YouTube Shorts Video Integration"
 
-#: admin/settings.php:1720
-msgid "e.g. Learn More, Shop Now"
-msgstr ""
+#: admin/settings.php:2389
+msgid "YouTube (Pro Only)"
+msgstr "YouTube (केवल प्रो)"
 
-#: includes/global-settings.php:742
-msgid "e.g. MyBrand Sans or Proxima Soft"
-msgstr ""
+#: admin/settings.php:2962
+msgid "YouTube and Self-Hosted videos are available in Ultimate Responsive Image Slider Pro. Free version supports Vimeo only."
+msgstr "YouTube and Self-Hosted videos are available in Ultimate Responsive Image Slider Pro. Free version supports Vimeo only."
 
-#: admin/settings.php:177
-msgid "page to edit duplicated slider."
-msgstr ""
+#: admin/settings.php:2932 admin/settings.php:3159
+msgid "YouTube is a Pro Feature:"
+msgstr "YouTube is a Pro Feature:"
 
-#: includes/analytics.php:976
-msgid "per impression"
-msgstr ""
+#: init.php:1173
+msgid "YouTube video integration is available in Ultimate Responsive Image Slider Pro. Free version supports Vimeo only."
+msgstr "अल्टीमेट रिस्पॉन्सिव इमेज स्लाइडर प्रो में यूट्यूब वीडियो इंटीग्रेशन उपलब्ध है। मुफ़्त संस्करण केवल Vimeo का समर्थन करता है।"
 
-#: admin/settings.php:797 admin/settings.php:803
-msgid "px"
-msgstr ""
+#: admin/settings.php:1527
+msgid "Zoom Active [PRO]"
+msgstr "Zoom Active [PRO]"
 
-#: includes/global-settings.php:925 includes/global-settings.php:1133
-msgid "selected"
-msgstr ""
+#: admin/settings.php:1200
+msgid "Zoom In [PRO]"
+msgstr "Zoom In [PRO]"
 
-#: admin/settings.php:883
-msgid "♿ Dyslexia & Accessibility Presets"
-msgstr ""
+#: admin/settings.php:1028
+msgid "♿ Dyslexia & Accessibility Presets (Pro)"
+msgstr "♿ Dyslexia & Accessibility Presets (Pro)"
 
-#: admin/settings.php:872 admin/settings.php:878
-msgid "🌟 Uploaded Custom Fonts"
-msgstr ""
+#: admin/settings.php:1037 admin/settings.php:1043
+msgid "🌟 Uploaded Custom Fonts (Pro)"
+msgstr "🌟 Uploaded Custom Fonts (Pro)"
 
-#: admin/settings.php:891
+#: admin/settings.php:1020
 msgid "🔤 Standard System Fonts"
-msgstr ""
+msgstr "🔤 मानक सिस्टम फ़ॉन्ट्स"

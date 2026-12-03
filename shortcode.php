@@ -64,6 +64,12 @@ function uris_shortcode( $Id ) {
 	$RISP_Slide_In_Title_Size       = ! empty( $settings['slide_in_title_size'] ) ? intval( $settings['slide_in_title_size'] ) : ( ! empty( $settings['title_font_size'] ) ? intval( $settings['title_font_size'] ) : 16 );
 	$RISP_Slide_In_Desc_Color       = ! empty( $settings['slide_in_desc_color'] ) ? $settings['slide_in_desc_color'] : ( ! empty( $settings['slide_desc_color'] ) ? $settings['slide_desc_color'] : '#FFFFFF' );
 	$RISP_Slide_In_Desc_Size        = ! empty( $settings['slide_in_desc_size'] ) ? intval( $settings['slide_in_desc_size'] ) : ( ! empty( $settings['desc_font_size'] ) ? intval( $settings['desc_font_size'] ) : 13 );
+	$RISP_Show_Caption_Tablet       = isset( $settings['show_caption_tablet'] ) ? (int) $settings['show_caption_tablet'] : 1;
+	$RISP_Tablet_Title_Size         = ! empty( $settings['tablet_title_size'] ) ? absint( $settings['tablet_title_size'] ) : 15;
+	$RISP_Tablet_Desc_Size          = ! empty( $settings['tablet_desc_size'] ) ? absint( $settings['tablet_desc_size'] ) : 13;
+	$RISP_Show_Caption_Mobile       = isset( $settings['show_caption_mobile'] ) ? (int) $settings['show_caption_mobile'] : 1;
+	$RISP_Mobile_Title_Size         = ! empty( $settings['mobile_title_size'] ) ? absint( $settings['mobile_title_size'] ) : 13;
+	$RISP_Mobile_Desc_Size          = ! empty( $settings['mobile_desc_size'] ) ? absint( $settings['mobile_desc_size'] ) : 11;
 	$RISP_Thumbnail_BG_Color        = ! empty( $settings['thumbnail_bg_color'] ) ? $settings['thumbnail_bg_color'] : '#0080FF';
 	$RISP_Thumbnail_Title_Color     = ! empty( $settings['thumbnail_title_color'] ) ? $settings['thumbnail_title_color'] : '#FFFFFF';
 	$RISP_Thumbnail_Desc_Color      = ! empty( $settings['thumbnail_desc_color'] ) ? $settings['thumbnail_desc_color'] : '#FFFFFF';

@@ -1,15 +1,18 @@
 <?php
-/*
-Plugin Name: Ultimate Responsive Image Slider
-Plugin URI:  https://wpfrank.com/
-Description: Ultimate Responsive Image Slider is a fully responsive WordPress image slider plugin with clean touch navigation, thumbnail carousel, and full backward compatibility.
-Version:     4.0.1
-Author:      WP Frank
-Author URI:  https://wpfrank.com/
-Text Domain: ultimate-responsive-image-slider
-Domain Path: /languages
-License:     GPL2
-*/
+/**
+ * Plugin Name:       Ultimate Responsive Image Slider
+ * Plugin URI:        https://wpfrank.com/wordpress-plugins/ultimate-responsive-image-slider-pro/
+ * Description:       Ultimate Responsive Image Slider is a fully responsive WordPress image slider plugin with clean touch navigation, thumbnail carousel, and full backward compatibility.
+ * Version:           4.0.2
+ * Requires at least: 5.6
+ * Requires PHP:      7.4
+ * Author:            FARAZFRANK
+ * Author URI:        https://wpfrank.com/
+ * License:           GPL-2.0+
+ * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
+ * Text Domain:       ultimate-responsive-image-slider
+ * Domain Path:       /languages
+ */
  
 if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
  
@@ -19,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 define( "URIS_TD", "ultimate-responsive-image-slider" );
 define( "URIS_PLUGIN_URL", plugin_dir_url(__FILE__) );
 define( "URIS_PLUGIN_DIR_PATH", plugin_dir_path(__FILE__) );
-define( "URIS_PLUGIN_VER", "4.0.1" );
+define( "URIS_PLUGIN_VER", "4.0.2" );
 
 // Compatibility aliases for shared components
 if ( ! defined( 'RISP_PLUGIN_URL' ) ) {
@@ -113,7 +116,7 @@ require_once( URIS_PLUGIN_DIR_PATH . 'shortcode.php' );
  * the Gutenberg block and the Elementor widget.
  */
 function uris_register_frontend_assets() {
-	$ver = defined( 'URIS_PLUGIN_VER' ) ? URIS_PLUGIN_VER : '4.0.1';
+	$ver = defined( 'URIS_PLUGIN_VER' ) ? URIS_PLUGIN_VER : '4.0.2';
 	$js_file = URIS_PLUGIN_DIR_PATH . 'assets/js/jquery.sliderPro.js';
 	$js_ver  = file_exists( $js_file ) ? filemtime( $js_file ) : $ver;
 	$fe_css  = URIS_PLUGIN_DIR_PATH . 'assets/css/urisp-frontend.css';

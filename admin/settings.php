@@ -1096,6 +1096,72 @@ if ( ! function_exists( 'urisp_toggle_html' ) ) {
             </div>
         </div>
 
+        <!-- Tablet Caption Box Controls -->
+        <div class="urisp-setting-row">
+            <div class="urisp-setting-label">
+                <h5><i class="dashicons dashicons-tablet"></i> <?php esc_html_e('Tablet Caption Box (≤ 1000px)', 'ultimate-responsive-image-slider'); ?></h5>
+                <p><?php esc_html_e('Control whether the caption box appears on tablets and set custom tablet font sizes.', 'ultimate-responsive-image-slider'); ?></p>
+            </div>
+            <div class="urisp-setting-field">
+                <div style="display:flex; gap:18px; align-items:center; flex-wrap:wrap;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <?php // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Pre-escaped HTML toggle markup.
+                        echo urisp_toggle_html('show_caption_tablet', isset($settings['show_caption_tablet']) ? (int)$settings['show_caption_tablet'] : 1); ?>
+                        <span style="font-size:13px; font-weight:600; color:var(--urisp-text);"><?php esc_html_e('Show', 'ultimate-responsive-image-slider'); ?></span>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <span style="font-size:13px; font-weight:600; color:var(--urisp-text);"><?php esc_html_e('Title:', 'ultimate-responsive-image-slider'); ?></span>
+                        <select name="urisp_settings[tablet_title_size]" style="padding:6px 25px 6px 10px !important;">
+                            <?php foreach(range(10, 28) as $tts): ?>
+                            <option value="<?php echo absint($tts); ?>" <?php selected(isset($settings['tablet_title_size']) ? (int)$settings['tablet_title_size'] : 15, $tts); ?>><?php echo absint($tts); ?> px</option>
+                            <?php endforeach; ?>
+                        </select>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <span style="font-size:13px; font-weight:600; color:var(--urisp-text);"><?php esc_html_e('Desc:', 'ultimate-responsive-image-slider'); ?></span>
+                        <select name="urisp_settings[tablet_desc_size]" style="padding:6px 25px 6px 10px !important;">
+                            <?php foreach(range(8, 20) as $tds): ?>
+                            <option value="<?php echo absint($tds); ?>" <?php selected(isset($settings['tablet_desc_size']) ? (int)$settings['tablet_desc_size'] : 13, $tds); ?>><?php echo absint($tds); ?> px</option>
+                            <?php endforeach; ?>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile & Narrow Container Caption Box Controls -->
+        <div class="urisp-setting-row">
+            <div class="urisp-setting-label">
+                <h5><i class="dashicons dashicons-smartphone"></i> <?php esc_html_e('Mobile & Sidebar Caption Box (≤ 500px)', 'ultimate-responsive-image-slider'); ?></h5>
+                <p><?php esc_html_e('Control whether the caption box appears on mobile screens or narrow sidebar/footer widgets, and set custom font sizes.', 'ultimate-responsive-image-slider'); ?></p>
+            </div>
+            <div class="urisp-setting-field">
+                <div style="display:flex; gap:18px; align-items:center; flex-wrap:wrap;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <?php // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Pre-escaped HTML toggle markup.
+                        echo urisp_toggle_html('show_caption_mobile', isset($settings['show_caption_mobile']) ? (int)$settings['show_caption_mobile'] : 1); ?>
+                        <span style="font-size:13px; font-weight:600; color:var(--urisp-text);"><?php esc_html_e('Show', 'ultimate-responsive-image-slider'); ?></span>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <span style="font-size:13px; font-weight:600; color:var(--urisp-text);"><?php esc_html_e('Title:', 'ultimate-responsive-image-slider'); ?></span>
+                        <select name="urisp_settings[mobile_title_size]" style="padding:6px 25px 6px 10px !important;">
+                            <?php foreach(range(9, 24) as $mts): ?>
+                            <option value="<?php echo absint($mts); ?>" <?php selected(isset($settings['mobile_title_size']) ? (int)$settings['mobile_title_size'] : 13, $mts); ?>><?php echo absint($mts); ?> px</option>
+                            <?php endforeach; ?>
+                        </select>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <span style="font-size:13px; font-weight:600; color:var(--urisp-text);"><?php esc_html_e('Desc:', 'ultimate-responsive-image-slider'); ?></span>
+                        <select name="urisp_settings[mobile_desc_size]" style="padding:6px 25px 6px 10px !important;">
+                            <?php foreach(range(8, 18) as $mds): ?>
+                            <option value="<?php echo absint($mds); ?>" <?php selected(isset($settings['mobile_desc_size']) ? (int)$settings['mobile_desc_size'] : 11, $mds); ?>><?php echo absint($mds); ?> px</option>
+                            <?php endforeach; ?>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <div class="urisp-setting-row" data-layouts="1,2,3,4,5">
             <div class="urisp-setting-label">
                 <h5><i class="dashicons dashicons-editor-alignleft"></i> <?php esc_html_e('Caption Position', 'ultimate-responsive-image-slider'); ?></h5>
@@ -2319,8 +2385,8 @@ if ( ! function_exists( 'urisp_toggle_html' ) ) {
                             <?php esc_html_e('Video Type', 'ultimate-responsive-image-slider'); ?>
                         </label>
                         <select id="urisp-modal-video-provider" class="urisp-input-styled" style="width: 100%; padding: 7px 10px; font-size: 13px;">
-                            <option value="vimeo" selected="selected">Vimeo (Active in Free)</option>
-                            <option value="youtube" disabled>YouTube (Pro Only)</option>
+                            <option value="vimeo" selected="selected"><?php esc_html_e('Vimeo (Active in Free)', 'ultimate-responsive-image-slider'); ?></option>
+                            <option value="youtube" disabled><?php esc_html_e('YouTube (Pro Only)', 'ultimate-responsive-image-slider'); ?></option>
                             <option value="self_hosted" disabled><?php esc_html_e('Self-Hosted MP4 / WebM (Pro Only)', 'ultimate-responsive-image-slider'); ?></option>
                         </select>
                     </div>

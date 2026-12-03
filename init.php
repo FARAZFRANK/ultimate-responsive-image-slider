@@ -48,6 +48,8 @@ class URIS_Free {
 			
 			// only for admin dashboard clone slider ajax JS
 			add_action( 'admin_enqueue_scripts', array(&$this, 'uris_scripts'));
+			add_action( 'wp_ajax_uris_clone_slider', array(&$this, 'uris_clone_slider') );
+			add_action( 'admin_notices', array(&$this, 'urisp_admin_notices') );
 			
 				add_action('wp_ajax_urisp_render_preview', array(&$this, 'urisp_render_preview'));
 			add_action('wp_ajax_urisp_ajax_save_settings', array(&$this, 'urisp_ajax_save_settings'));
@@ -77,7 +79,7 @@ class URIS_Free {
 		}
 
 		$post_id = ( isset( $post ) && isset( $post->ID ) ) ? $post->ID : 0;
-		$ver = defined( 'RISP_PLUGIN_VER' ) ? RISP_PLUGIN_VER : '4.0.1';
+		$ver = defined( 'RISP_PLUGIN_VER' ) ? RISP_PLUGIN_VER : '4.0.2';
 		$css_file = defined( 'RISP_PLUGIN_DIR_PATH' ) ? RISP_PLUGIN_DIR_PATH . 'assets/css/urisp-modern.css' : '';
 		$modern_ver = ( $css_file && file_exists( $css_file ) ) ? filemtime( $css_file ) : $ver;
 		wp_enqueue_style( 'wpfrank-urisp-admin-css', RISP_PLUGIN_URL . 'assets/css/urisp-admin.css', array(), $ver );
@@ -122,20 +124,28 @@ class URIS_Free {
 			}
 			.post-type-ris_gallery .wp-list-table th.column-layout,
 			.post-type-ris_gallery .wp-list-table td.column-layout {
-				width: 18% !important;
-				min-width: 150px !important;
+				width: 15% !important;
+				min-width: 140px !important;
 				padding: 10px 16px !important;
 			}
 			.post-type-ris_gallery .wp-list-table th.column-slides,
 			.post-type-ris_gallery .wp-list-table td.column-slides {
-				width: 14% !important;
-				min-width: 100px !important;
+				width: 11% !important;
+				min-width: 90px !important;
 				padding: 10px 16px !important;
+			}
+			.post-type-ris_gallery .wp-list-table th.column-actions,
+			.post-type-ris_gallery .wp-list-table td.column-actions {
+				width: 110px !important;
+				min-width: 110px !important;
+				white-space: nowrap !important;
+				text-align: center !important;
+				padding: 10px 8px !important;
 			}
 			.post-type-ris_gallery .wp-list-table th.column-date,
 			.post-type-ris_gallery .wp-list-table td.column-date {
-				width: 18% !important;
-				min-width: 130px !important;
+				width: 14% !important;
+				min-width: 120px !important;
 				padding: 10px 16px !important;
 			}
 		";
@@ -158,6 +168,12 @@ class URIS_Free {
 			'post_id'       => $post_id,
 			'i18n'          => array(
 				'config_error'  => __( 'Configuration error: Slider AJAX parameters are not loaded.', 'ultimate-responsive-image-slider' ),
+				'clone_confirm' => __( 'Are you sure you want to duplicate this slider?', 'ultimate-responsive-image-slider' ),
+				'clone_success' => __( 'Slider duplicated successfully in draft.', 'ultimate-responsive-image-slider' ),
+				'cloning'       => __( 'Duplicating...', 'ultimate-responsive-image-slider' ),
+				'edit_cloned'   => __( 'Edit Duplicated Slider', 'ultimate-responsive-image-slider' ),
+				'all_sliders'   => __( 'All Sliders', 'ultimate-responsive-image-slider' ),
+				'clone_error'   => __( 'An unexpected server error occurred while duplicating the slider.', 'ultimate-responsive-image-slider' ),
 				'preview_error' => __( 'Failed to update live preview. Please update the post manually.', 'ultimate-responsive-image-slider' ),
 			),
 		) );
@@ -246,6 +262,7 @@ class URIS_Free {
 			'shortcode' => __( 'Shortcode', 'ultimate-responsive-image-slider' ),
 			'layout'    => __( 'Layout', 'ultimate-responsive-image-slider' ),
 			'slides'    => __( 'Slides', 'ultimate-responsive-image-slider' ),
+			'actions'   => __( 'Actions', 'ultimate-responsive-image-slider' ),
 			'date'      => __( 'Date', 'ultimate-responsive-image-slider' ),
 		);
 		return $columns;
@@ -263,11 +280,13 @@ class URIS_Free {
 		}
 
 		$preview_btn = '<a href="#" class="urisp-row-preview-link" data-post-id="' . $post->ID . '">' . __( 'Live Preview', 'ultimate-responsive-image-slider' ) . '</a>';
+		$clone_btn   = '<a href="#" class="urisp-row-clone-link" onclick="uris_clone_run(' . $post->ID . ', this); return false;">' . __( 'Duplicate', 'ultimate-responsive-image-slider' ) . '</a>';
 
 		$new_actions = array();
 		if ( isset( $actions['edit'] ) ) $new_actions['edit'] = $actions['edit'];
 		if ( isset( $actions['inline hide-if-no-js'] ) ) $new_actions['inline hide-if-no-js'] = $actions['inline hide-if-no-js'];
 		$new_actions['urisp_preview'] = $preview_btn;
+		$new_actions['urisp_clone']   = $clone_btn;
 		if ( isset( $actions['trash'] ) ) $new_actions['trash'] = $actions['trash'];
 
 		return $new_actions;
@@ -346,6 +365,17 @@ class URIS_Free {
 					echo esc_html( sprintf( _n( '%s Image', '%s Images', $count, 'ultimate-responsive-image-slider' ), number_format_i18n( $count ) ) );
 					?>
 				</span>
+				<?php
+				break;
+
+			case 'actions' :
+				?>
+				<div class="urisp-actions-cell" style="display: flex; align-items: center; gap: 6px;">
+					<button type="button" class="button button-small urisp-clone-btn" onclick="uris_clone_run(<?php echo absint( $post_id ); ?>, this); return false;" title="<?php esc_attr_e( 'Duplicate this slider in draft', 'ultimate-responsive-image-slider' ); ?>" style="display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 28px; padding: 0 10px; border-radius: 6px; font-weight: 500; font-size: 11px; border-color: #cbd5e1; background: #ffffff; color: #334155; transition: all 0.2s; cursor: pointer;">
+						<span class="dashicons dashicons-admin-page" style="font-size: 14px; width: 14px; height: 14px; line-height: 1; color: #6366f1; margin: 0;"></span>
+						<span><?php esc_html_e( 'Duplicate', 'ultimate-responsive-image-slider' ); ?></span>
+					</button>
+				</div>
 				<?php
 				break;
 
@@ -1022,6 +1052,8 @@ class URIS_Free {
 				'slide_title',
 				'show_slide_title',
 				'show_slide_desc',
+				'show_caption_tablet',
+				'show_caption_mobile',
 				'detailed_navigation',
 				'navigation_button',
 				'sliding_arrow',
@@ -1299,6 +1331,133 @@ class URIS_Free {
 			'is_reused'     => $is_reused,
 			'message'       => $success_msg,
 		) );
+	}
+
+	/**
+	 * Clone slider callback - creates an exact replica in Draft status
+	 */
+	public function uris_clone_slider() {
+		check_ajax_referer( 'urisp_ajax_nonce', 'nonce' );
+		if ( ! urisp_current_user_can( 'manage_urisp_sliders' ) ) {
+			wp_send_json_error( array( 'message' => __( 'Unauthorized user.', 'ultimate-responsive-image-slider' ) ) );
+		}
+		if ( isset( $_POST['ursi_clone_post_id'] ) ) {
+			$ursi_clone_post_id = absint( $_POST['ursi_clone_post_id'] );
+			if ( ! $ursi_clone_post_id || get_post_type( $ursi_clone_post_id ) !== 'ris_gallery' ) {
+				wp_send_json_error( array( 'message' => __( 'Invalid slider ID.', 'ultimate-responsive-image-slider' ) ) );
+			}
+
+			$orig_post = get_post( $ursi_clone_post_id );
+			if ( ! $orig_post ) {
+				wp_send_json_error( array( 'message' => __( 'Source slider could not be found.', 'ultimate-responsive-image-slider' ) ) );
+			}
+
+			// Get all required post data for cloning into Draft
+			$post_title  = get_the_title( $ursi_clone_post_id ) . ' - ' . __( 'Duplicate', 'ultimate-responsive-image-slider' );
+			$post_type   = 'ris_gallery';
+			$post_status = 'draft';
+
+			$uris_cloning_post_array = array(
+				'post_title'     => $post_title,
+				'post_type'      => $post_type,
+				'post_status'    => $post_status,
+				'post_content'   => $orig_post->post_content,
+				'post_excerpt'   => $orig_post->post_excerpt,
+				'comment_status' => $orig_post->comment_status,
+				'ping_status'    => $orig_post->ping_status,
+			);
+
+			$cloned_post_id = wp_insert_post( $uris_cloning_post_array );
+
+			if ( is_wp_error( $cloned_post_id ) ) {
+				wp_send_json_error( array( 'message' => $cloned_post_id->get_error_message() ) );
+			}
+
+			// 1. Clone all slides and complete image details (exact replica)
+			$URIS_All_Slide_Ids = get_post_meta( $ursi_clone_post_id, 'ris_all_photos_details', true );
+			if ( is_array( $URIS_All_Slide_Ids ) ) {
+				update_post_meta( $cloned_post_id, 'ris_all_photos_details', $URIS_All_Slide_Ids );
+				update_post_meta( $cloned_post_id, 'ris_total_images_count', count( $URIS_All_Slide_Ids ) );
+			} else {
+				update_post_meta( $cloned_post_id, 'ris_all_photos_details', array() );
+				update_post_meta( $cloned_post_id, 'ris_total_images_count', 0 );
+			}
+
+			// 2. Clone unified settings and legacy settings
+			require_once( RISP_PLUGIN_DIR_PATH . 'includes/defaults.php' );
+			$orig_unified = get_post_meta( $ursi_clone_post_id, 'urisp_settings_' . $ursi_clone_post_id, true );
+			$orig_legacy  = get_post_meta( $ursi_clone_post_id, 'WRIS_Gallery_Settings_' . $ursi_clone_post_id, true );
+
+			if ( ( empty( $orig_unified ) || ! is_array( $orig_unified ) ) && ! empty( $orig_legacy ) && is_array( $orig_legacy ) ) {
+				require_once( RISP_PLUGIN_DIR_PATH . 'includes/migration.php' );
+				$orig_unified = uris_convert_legacy_to_unified( $orig_legacy );
+			}
+
+			if ( ! empty( $orig_unified ) && is_array( $orig_unified ) ) {
+				$orig_unified['slider_layout']       = 3;
+				$orig_unified['navigation_position'] = 'bottom';
+				update_post_meta( $cloned_post_id, 'urisp_settings_' . $cloned_post_id, $orig_unified );
+			}
+			if ( ! empty( $orig_legacy ) && is_array( $orig_legacy ) ) {
+				$orig_legacy['RISP_Slider_Layout']         = 3;
+				$orig_legacy['RISP_L3_Navigation_Position'] = 'bottom';
+				update_post_meta( $cloned_post_id, 'WRIS_Gallery_Settings_' . $cloned_post_id, $orig_legacy );
+			}
+
+			// 3. Clone any other custom meta fields (excluding WP internal locks and post ID specific keys)
+			$all_custom_meta = get_post_custom( $ursi_clone_post_id );
+			if ( is_array( $all_custom_meta ) ) {
+				$excluded_meta = array(
+					'_edit_lock',
+					'_edit_last',
+					'ris_all_photos_details',
+					'ris_total_images_count',
+					'urisp_settings_' . $ursi_clone_post_id,
+					'WRIS_Gallery_Settings_' . $ursi_clone_post_id,
+				);
+				foreach ( $all_custom_meta as $meta_key => $meta_values ) {
+					if ( in_array( $meta_key, $excluded_meta, true ) ) {
+						continue;
+					}
+					foreach ( $meta_values as $meta_val ) {
+						add_post_meta( $cloned_post_id, $meta_key, maybe_unserialize( $meta_val ) );
+					}
+				}
+			}
+
+			wp_send_json_success( array(
+				'cloned_id'    => $cloned_post_id,
+				'redirect_url' => admin_url( 'post.php?action=edit&post=' . $cloned_post_id ),
+				/* translators: %d: Cloned slider post ID */
+				'message'      => sprintf( __( 'Slider duplicated in draft successfully! Cloned ID: %d', 'ultimate-responsive-image-slider' ), $cloned_post_id ),
+			) );
+		}
+
+		wp_send_json_error( array( 'message' => __( 'Missing slider ID.', 'ultimate-responsive-image-slider' ) ) );
+	}
+
+	/**
+	 * Admin notice after duplicating a slider
+	 */
+	public function urisp_admin_notices() {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only status flag after redirect.
+		if ( isset( $_GET['urisp_duplicated'] ) ) {
+			// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only status flag after redirect.
+			$dup_id = absint( $_GET['urisp_duplicated'] );
+			if ( $dup_id > 0 && 'ris_gallery' === get_post_type( $dup_id ) ) {
+				$edit_url = admin_url( 'post.php?action=edit&post=' . $dup_id );
+				?>
+				<div class="notice notice-success is-dismissible" style="border-left-color: #22c55e;">
+					<p>
+						<strong><?php esc_html_e( 'Slider duplicated successfully in draft!', 'ultimate-responsive-image-slider' ); ?></strong>
+						<a href="<?php echo esc_url( $edit_url ); ?>" class="button button-small button-primary" style="margin-left: 8px;">
+							<?php esc_html_e( 'Edit Duplicated Slider', 'ultimate-responsive-image-slider' ); ?>
+						</a>
+					</p>
+				</div>
+				<?php
+			}
+		}
 	}
 }
 

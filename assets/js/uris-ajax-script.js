@@ -1,3 +1,80 @@
+function uris_clone_run(post_id, triggerEl) {
+	var i18n = (typeof uris_ajax_object !== 'undefined' && uris_ajax_object.i18n) ? uris_ajax_object.i18n : {};
+	if (typeof uris_ajax_object === 'undefined' || !uris_ajax_object.ajax_url) {
+		var cfgErr = i18n.config_error || 'Configuration error: Slider AJAX parameters are not loaded.';
+		if (window.urispModal && typeof window.urispModal.alert === 'function') {
+			window.urispModal.alert({ title: 'Error', message: cfgErr, type: 'danger' });
+		} else {
+			alert(cfgErr);
+		}
+		return false;
+	}
+	var confirmMsg = i18n.clone_confirm || 'Are you sure you want to duplicate this slider?';
+
+	var executeClone = function() {
+		var $btn = triggerEl ? jQuery(triggerEl) : jQuery('.urisp-clone-btn');
+		var origHtml = $btn.length ? $btn.html() : '';
+		if ($btn.length) {
+			$btn.prop('disabled', true).addClass('urisp-loading');
+			if ($btn.is('button')) {
+				$btn.find('span:last').text(i18n.cloning || 'Duplicating...');
+			} else if ($btn.is('a')) {
+				$btn.text(i18n.cloning || 'Duplicating...');
+			}
+		}
+
+		jQuery.ajax({
+			type: 'post',
+			dataType: 'json',
+			url: uris_ajax_object.ajax_url,
+			data: {
+				action: 'uris_clone_slider',
+				ursi_clone_post_id: post_id,
+				nonce: uris_ajax_object.nonce
+			},
+			success: function(response) {
+				if ($btn.length) {
+					$btn.prop('disabled', false).removeClass('urisp-loading').html(origHtml);
+				}
+				if (response.success) {
+					var dupId = (response.data && response.data.cloned_id) ? response.data.cloned_id : '';
+					window.location.href = 'edit.php?post_type=ris_gallery&urisp_duplicated=' + dupId;
+				} else {
+					var msg = (response.data && response.data.message) ? response.data.message : 'Error duplicating slider.';
+					if (window.urispModal && typeof window.urispModal.alert === 'function') {
+						window.urispModal.alert({ title: 'Error', message: msg, type: 'danger' });
+					} else {
+						alert(msg);
+					}
+				}
+			},
+			error: function() {
+				if ($btn.length) {
+					$btn.prop('disabled', false).removeClass('urisp-loading').html(origHtml);
+				}
+				var errMsg = i18n.clone_error || 'An unexpected server error occurred while duplicating the slider.';
+				if (window.urispModal && typeof window.urispModal.alert === 'function') {
+					window.urispModal.alert({ title: 'Error', message: errMsg, type: 'danger' });
+				} else {
+					alert(errMsg);
+				}
+			}
+		});
+	};
+
+	if (window.urispModal && typeof window.urispModal.confirm === 'function') {
+		window.urispModal.confirm({
+			title: 'Duplicate Slider',
+			message: confirmMsg,
+			confirmText: 'Duplicate',
+			type: 'info'
+		}, executeClone);
+	} else if (confirm(confirmMsg)) {
+		executeClone();
+	}
+	return false;
+}
+
 var urisp_form_is_dirty = false;
 var urisp_preview_loaded = false;
 
